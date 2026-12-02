@@ -1,9 +1,9 @@
 ---
 title: "A regra 3-2-1 de backup: o que o concurseiro precisa saber"
-description: "A regra 3-2-1 de backup para concursos: 3 cópias, 2 mídias, 1 local externo. Entenda a lógica por trás de cada número e evite as armadilhas."
+description: "Regra 3-2-1 de backup: entenda o que significam as 3 cópias, 2 mídias e 1 local externo e veja a pegadinha que pode cair na sua prova."
 category: "Segurança"
 date: 2026-08-20T13:32:48-03:00
-updated: 2026-08-20T17:37:50Z
+updated: 2026-12-02T09:01:00-03:00
 readingTime: "5 min"
 image: "./images/regra321.webp"
 imageAlt: "Regra321 backup"
@@ -31,6 +31,8 @@ Repare que essa distribuição não é aleatória. Cada elemento da regra neutra
 ### Regra 3-2-1
 
 Mantenha **3** cópias dos dados, em **2** tipos de mídia diferentes, com **1** cópia armazenada em local externo (fora do prédio ou na nuvem). Dessa forma, você reduz o risco de perder tudo em um único incidente, como incêndio ou roubo.
+
+![Infográfico da regra 3-2-1: três cópias dos dados em duas mídias diferentes, com uma cópia fora do local](./images/regra-3-2-1-infografico.svg)
 
 3 **cópias**
 

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">Regra 3-2-1 de backup</title>
+  <desc id="desc">Três cópias dos dados distribuídas em duas mídias diferentes, com uma cópia fora do local.</desc>
+  <rect width="1200" height="560" rx="28" fill="#f4f8fc"/>
+  <text x="600" y="74" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#12304a">Regra 3-2-1 de backup</text>
+  <text x="600" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#456176">Uma estratégia simples para reduzir o risco de perder seus dados</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="58" y="158" width="324" height="300" rx="22" fill="#fff" stroke="#cad9e5" stroke-width="2"/>
+    <circle cx="220" cy="213" r="37" fill="#dceeff"/>
+    <text x="220" y="225" text-anchor="middle" font-size="38" font-weight="700" fill="#1267a5">3</text>
+    <text x="220" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#12304a">CÓPIAS</text>
+    <rect x="100" y="310" width="240" height="46" rx="10" fill="#eaf4fb"/>
+    <text x="220" y="340" text-anchor="middle" font-size="18" fill="#23465e">1 original + 2 backups</text>
+    <text x="220" y="398" text-anchor="middle" font-size="17" fill="#456176">Tenha cópias suficientes</text>
+    <text x="220" y="423" text-anchor="middle" font-size="17" fill="#456176">para recuperar os arquivos.</text>
+
+    <rect x="438" y="158" width="324" height="300" rx="22" fill="#fff" stroke="#cad9e5" stroke-width="2"/>
+    <circle cx="600" cy="213" r="37" fill="#e5f5e9"/>
+    <text x="600" y="225" text-anchor="middle" font-size="38" font-weight="700" fill="#258044">2</text>
+    <text x="600" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#12304a">MÍDIAS</text>
+    <rect x="478" y="310" width="244" height="46" rx="10" fill="#edf7ef"/>
+    <text x="600" y="340" text-anchor="middle" font-size="18" fill="#23465e">HD externo + nuvem</text>
+    <text x="600" y="398" text-anchor="middle" font-size="17" fill="#456176">Use tipos diferentes de</text>
+    <text x="600" y="423" text-anchor="middle" font-size="17" fill="#456176">armazenamento.</text>
+
+    <rect x="818" y="158" width="324" height="300" rx="22" fill="#fff" stroke="#cad9e5" stroke-width="2"/>
+    <circle cx="980" cy="213" r="37" fill="#fff0dc"/>
+    <text x="980" y="225" text-anchor="middle" font-size="38" font-weight="700" fill="#bc6413">1</text>
+    <text x="980" y="280" text-anchor="middle" font-size="24" font-weight="700" fill="#12304a">FORA DO LOCAL</text>
+    <rect x="858" y="310" width="244" height="46" rx="10" fill="#fff5e8"/>
+    <text x="980" y="340" text-anchor="middle" font-size="18" fill="#23465e">nuvem ou outro endereço</text>
+    <text x="980" y="398" text-anchor="middle" font-size="17" fill="#456176">Mantenha ao menos uma</text>
+    <text x="980" y="423" text-anchor="middle" font-size="17" fill="#456176">cópia em outro lugar.</text>
+  </g>
+  <text x="600" y="510" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#23465e">Dica de prova: a regra define quantidade e distribuição das cópias, não um tipo obrigatório de tecnologia.</text>
+</svg>
