@@ -1,0 +1,83 @@
+{
+  "title": "Windows 10 para Concursos",
+  "description": "Revise Menu Iniciar, Central de Ações, Explorador de Arquivos, atalhos e comandos do Windows 10. Depois, pratique com 10 questões no estilo Cebraspe.",
+  "date": "2026-12-09T00:00:00-03:00",
+  "post": "windows-10-para-concursos",
+  "poster": "./images/windows-10-para-concursos/poster.jpg",
+  "cover": "../blog/images/Windows-10.webp",
+  "coverText": "Seu edital pede Windows 10? Revise os recursos e os atalhos que a banca pode trocar na prova.",
+  "pages": [
+    {
+      "id": "menu-iniciar",
+      "label": "Interface",
+      "title": "O que são os Live Tiles?",
+      "text": "São os blocos do Menu Iniciar que podem mostrar clima, fotos e compromissos sem abrir o aplicativo.",
+      "image": "./images/sistema-windows-7-10-11-para-concursos/menu-windows-10.webp",
+      "imageAlt": "Ilustração dos blocos coloridos do Menu Iniciar do Windows 10",
+      "light": true
+    },
+    {
+      "id": "central-de-acoes",
+      "label": "Notificações",
+      "title": "Win + A abre a Central de Ações",
+      "text": "A Central reúne notificações e ações rápidas, como ativar o Bluetooth ou o modo avião.",
+      "image": "../blog/images/Atalhos-do-Windows-10-1-1024x683.webp",
+      "imageAlt": "Teclado com os principais atalhos do Windows 10"
+    },
+    {
+      "id": "configuracoes",
+      "label": "Certo ou errado?",
+      "title": "O Painel de Controle sumiu?",
+      "text": "Errado. Ele continua disponível. Win + I abre as Configurações. Para abrir o Painel de Controle, digite control no Executar.",
+      "image": "../blog/images/Comandos-do-Windows-10-1024x683.webp",
+      "imageAlt": "Quadro de comandos com control associado ao Painel de Controle",
+      "light": true
+    },
+    {
+      "id": "visao-de-tarefas",
+      "label": "Multitarefa",
+      "title": "Win + Tab ou Alt + Tab?",
+      "text": "Win + Tab abre a Visão de Tarefas, onde você pode criar áreas de trabalho virtuais. Alt + Tab alterna entre janelas abertas.",
+      "image": "../blog/images/Atalhos-do-Windows-10-1-1024x683.webp",
+      "imageAlt": "Teclado com combinações de teclas do Windows 10"
+    },
+    {
+      "id": "explorador",
+      "label": "Arquivos e pastas",
+      "title": "O arquivo vai para a Lixeira?",
+      "text": "Win + E abre o Explorador de Arquivos. Para excluir um arquivo sem passar pela Lixeira, use Shift + Delete.",
+      "image": "../blog/images/Organizacao-de-Arquivos.webp",
+      "imageAlt": "Pessoa usando um notebook com a indicação de organização de arquivos, pastas e permissões",
+      "light": true
+    },
+    {
+      "id": "executar",
+      "label": "Comandos",
+      "title": "O que abre no Executar?",
+      "text": "Use Win + R para abrir o Executar. Digite msconfig para abrir a Configuração do Sistema ou regedit para abrir o Editor do Registro.",
+      "image": "../blog/images/Comandos-do-Windows-10-1024x683.webp",
+      "imageAlt": "Quadro com os comandos msconfig e regedit e suas respectivas funções"
+    },
+    {
+      "id": "seguranca",
+      "label": "Proteção de dados",
+      "title": "Windows Hello ou BitLocker?",
+      "text": "O Windows Hello permite entrar com rosto, impressão digital ou PIN. O BitLocker criptografa unidades de armazenamento.",
+      "image": "../blog/images/seguranca.webp",
+      "imageAlt": "Ilustração de um escudo digital diante de um notebook",
+      "light": true
+    },
+    {
+      "id": "fim-do-suporte",
+      "label": "Certo ou errado?",
+      "title": "O Windows 10 parou de funcionar?",
+      "text": "Errado. O suporte regular da versão 22H2 Home e Pro terminou em 14 de outubro de 2025. O sistema continua funcionando.",
+      "image": "../blog/images/Cebraspe.webp",
+      "imageAlt": "Candidato preenchendo uma prova do Cebraspe"
+    }
+  ],
+  "closing": {
+    "title": "Pratique com 10 questões",
+    "text": "Abra o guia completo e teste o que aprendeu com questões no estilo Certo ou Errado do Cebraspe."
+  }
+}
