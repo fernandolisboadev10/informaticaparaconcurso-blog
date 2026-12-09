@@ -88,7 +88,7 @@ Se faltar uma visão geral de como montar a rotina, o artigo [como estudar para 
 
 ## E quem quer um concurso mais próximo?
 
-A PM de Alagoas também tem inscrições abertas, com banca Cebraspe: o período foi reaberto, de 14 de setembro a 16 de outubro de 2026, com prova prevista para 17 de janeiro de 2027. Como a prova é no estilo Certo ou Errado, o treino é diferente do exigido pela AOCP. Quem fez a PM MA pode aproveitar o que estudou e conferir o [gabarito extraoficial da PM MA com Informática comentada](/gabarito-extraoficial-pm-ma-soldado/) para ver o estilo da banca.
+A PM de Alagoas também tem inscrições abertas, com banca Cebraspe: o período foi reaberto, de 14 de setembro a 16 de outubro de 2026, com prova prevista para 17 de janeiro de 2027. Como a prova é no estilo Certo ou Errado, o treino é diferente do exigido pela AOCP. Quem fez a PM MA pode aproveitar o que estudou e revisar [como o Cebraspe cobra Informática](/cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica/).
 
 Confirme sempre os prazos no site de cada banca, porque as datas podem ser retificadas.
 

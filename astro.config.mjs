@@ -24,8 +24,9 @@ for (const file of readdirSync(blogDir)) {
 // https://astro.build/config
 export default defineConfig({
   site: 'https://informaticaparaconcurso.com.br',
-  // URLs herdadas do WordPress (feed, sitemaps do Yoast, autor e contato)
   redirects: {
+    '/gabarito-extraoficial-pm-ma-soldado': { status: 301, destination: '/' },
+    // URLs herdadas do WordPress (feed, sitemaps do Yoast, autor e contato)
     '/apostila-ibge-recenseador-2026': { status: 301, destination: '/conteudo-programatico-ibge-recenseador-2026/' },
     '/category/sem-categoria': '/blog',
     '/category/noticias': '/category/concursos',
@@ -67,7 +68,7 @@ export default defineConfig({
     sitemap({
       // Category pages with fewer than 2 posts are noindex, so keep them out of the sitemap.
       filter(page) {
-        if (new URL(page).pathname.replace(/\/$/, '') === '/apostila-ibge-recenseador-2026') return false;
+        if (/^\/(?:apostila-ibge-recenseador-2026|gabarito-extraoficial-pm-ma-soldado)\/?$/.test(new URL(page).pathname)) return false;
         if (/^\/apostila\/(?:pagamento|teste-pagamento)\/?$/.test(new URL(page).pathname)) return false;
         const m = new URL(page).pathname.match(/^\/categoria\/([^/]+)\/?$/);
         if (!m) return true;

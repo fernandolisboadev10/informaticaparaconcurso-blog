@@ -3,6 +3,7 @@ title: "Gabarito PM MA 2026 Soldado: Definitivo da Cebraspe (120 Questões)"
 description: "Confira o gabarito oficial definitivo da PM MA 2026 para Soldado, os seis itens anulados e os comentários de Informática."
 category: "Concursos"
 date: 2026-10-12T09:30:00-03:00
+draft: true
 updated: 2026-11-21T12:41:00-03:00
 readingTime: "12 min"
 tags: ["Gabarito Definitivo", "PM MA 2026", "Soldado", "Cebraspe", "Noções de Informática"]

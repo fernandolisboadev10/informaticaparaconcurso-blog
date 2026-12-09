@@ -134,7 +134,7 @@ Guarde esta ideia: a RAM é volátil e perde os dados quando o computador deslig
 O mesmo guia serve para concursos muito diferentes, mas cada tipo tem as suas particularidades. Veja o que aparece nos principais:
 
 -   **Tribunais (TRT, TRF, TJ):** cargos de nível médio e superior, normalmente com banca FCC ou Vunesp. O TRT 8 cobra Windows 10 e 11, Google Workspace, redes, navegadores, buscadores, arquivos e segurança. Já a cobertura do TRF 3 indica um programa que inclui Inteligência Artificial e ferramentas como Microsoft 365 e Teams, então confirme no Anexo do edital;
--   **Polícias e bombeiros:** nível médio, com Cebraspe, AOCP e outras bancas, e foco em Windows, Office, redes e segurança. Veja os exemplos de [PM PE](/concurso-pm-pe-2026/) e [PM MA](/gabarito-extraoficial-pm-ma-soldado/);
+-   **Polícias e bombeiros:** nível médio, com Cebraspe, AOCP e outras bancas, e foco em Windows, Office, redes e segurança. Veja os exemplos de [PM PE](/concurso-pm-pe-2026/) e [PM MA](/informatica-cebraspe-pm-ma-2026/);
 -   **Legislativo (Câmara dos Deputados, assembleias):** nível superior, em geral com Cebraspe, e com programa de conhecimentos básicos definido no edital de cada cargo;
 -   **Estatais (Petrobras, Transpetro):** banca Cesgranrio. Nos editais da Transpetro, os conhecimentos gerais são Português, Matemática e Inglês, sem Informática. Nesses concursos, ela pesa nos cargos de TI. O resumo está em [concurso Petrobras 2026](/concurso-petrobras-2026/);
 -   **Fazenda e tribunais de contas:** nível superior, com bancas como FCC e Cebraspe, em que a informática costuma ser uma disciplina curta ao lado de Direito e Contabilidade;
