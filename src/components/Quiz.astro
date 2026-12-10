@@ -60,7 +60,7 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
       <li class="q" data-answer={q.answer} data-module={q.module}>
         <div class="q-head">
           <span class="q-num">Questão {i + 1}</span>
-          {q.banca && <span class="q-banca">{q.banca}</span>}
+          {(q.banca ?? q.module) && <span class="q-banca">{q.banca ?? q.module}</span>}
         </div>
         <p class="q-text">{q.text}</p>
         <div class="q-opts" role="group" aria-label={`Alternativas da questão ${i + 1}`}>
