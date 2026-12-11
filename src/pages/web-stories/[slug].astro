@@ -17,6 +17,9 @@ interface Props {
 const { id, data } = Astro.props.story;
 const { title, description, date, post, poster, coverText, pages, closing } = data;
 const cover = await getImage({ src: data.cover, width: 760, height: 416, fit: 'cover', format: 'webp' });
+const closingImage = closing.visual
+  ? await getImage({ src: closing.visual.image, width: 760, height: 416, fit: 'cover', format: 'webp' })
+  : undefined;
 const canonical = new URL(storyHref(id), Astro.site).href;
 const posterUrl = new URL(poster.src, Astro.site).href;
 const logoPath = '/web-stories/publisher-logo.png';
@@ -181,10 +184,16 @@ const schema = {
       <amp-story-page id="guia-completo" class="screen">
         <amp-story-grid-layer template="vertical" class="slide closing">
           <h2>{closing.title}</h2>
-          <div class="visual site-card">
-            <p class="brand"><amp-img src={logoPath} width="36" height="36" alt=""></amp-img>{publisher}</p>
-            <span>{Astro.site?.hostname}</span>
-          </div>
+          {closingImage && closing.visual ? (
+            <div class="visual">
+              <amp-img src={closingImage.src} width="760" height="416" layout="responsive" alt={closing.visual.alt}></amp-img>
+            </div>
+          ) : (
+            <div class="visual site-card">
+              <p class="brand"><amp-img src={logoPath} width="36" height="36" alt=""></amp-img>{publisher}</p>
+              <span>{Astro.site?.hostname}</span>
+            </div>
+          )}
           <p class="caption">{closing.text}</p>
         </amp-story-grid-layer>
         <amp-story-page-outlink layout="nodisplay" theme="dark">

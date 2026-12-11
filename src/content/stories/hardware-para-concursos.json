@@ -1,0 +1,87 @@
+{
+  "title": "Hardware para Concursos",
+  "description": "Revise CPU, memórias, armazenamento, placa-mãe, periféricos e unidades de medida. Teste se você sabe diferenciar SSD M.2 de NVMe.",
+  "date": "2026-12-11T00:00:00-03:00",
+  "post": "hardware-para-concursos",
+  "poster": "./images/hardware-para-concursos/poster.jpg",
+  "cover": "../blog/images/hardware.webp",
+  "coverText": "A RAM guarda dados sem energia? Todo SSD M.2 é NVMe? Revise as diferenças que a banca pode cobrar.",
+  "pages": [
+    {
+      "id": "hardware-e-firmware",
+      "label": "Conceitos básicos",
+      "title": "Peça física ou programa?",
+      "text": "A placa-mãe é hardware. O firmware é o software gravado em um chip que controla funções básicas, como a inicialização do computador.",
+      "image": "./images/hardware-para-concursos/firmware.webp",
+      "imageAlt": "Diagrama identifica o chip de memória como hardware e o firmware nele gravado como software",
+      "light": true
+    },
+    {
+      "id": "processador",
+      "label": "CPU",
+      "title": "Quem comanda e quem calcula?",
+      "text": "A Unidade de Controle coordena a execução das instruções. A Unidade Lógica e Aritmética (ULA) faz cálculos e comparações.",
+      "image": "./images/hardware-para-concursos/processador.webp",
+      "imageAlt": "Mão segura um processador ao lado de um computador aberto"
+    },
+    {
+      "id": "memorias",
+      "label": "Hierarquia",
+      "title": "Cache, RAM ou armazenamento?",
+      "text": "A cache guarda dados de acesso rápido para a CPU. A RAM mantém os programas em uso e perde o conteúdo sem energia. SSDs e HDs preservam os arquivos.",
+      "image": "../blog/images/memorias.webp",
+      "imageAlt": "Ilustração com componentes da hierarquia de memória de um computador",
+      "light": true
+    },
+    {
+      "id": "hd-e-ssd",
+      "label": "Armazenamento",
+      "title": "Como o HD e o SSD gravam dados?",
+      "text": "O HD usa discos magnéticos giratórios. O SSD usa memória flash e dispensa partes móveis.",
+      "image": "../blog/images/hd-ssd-nvme-armazenamento-concursos.webp",
+      "imageAlt": "Disco rígido aberto ao lado de um SSD M.2 e um pendrive"
+    },
+    {
+      "id": "placa-mae",
+      "label": "Conexões internas",
+      "title": "Para que serve a placa-mãe?",
+      "text": "Ela interliga os componentes. PCI Express conecta placas de vídeo e SSDs NVMe. SATA conecta HDs e SSDs compatíveis.",
+      "image": "./images/hardware-para-concursos/placa-mae.webp",
+      "imageAlt": "Detalhe de uma placa-mãe com conectores em uma bancada",
+      "light": true
+    },
+    {
+      "id": "perifericos",
+      "label": "Entrada e saída",
+      "title": "Por que a tela de toque é híbrida?",
+      "text": "Ela envia informações ao receber um toque e apresenta informações ao exibir imagens. A multifuncional também é híbrida porque digitaliza e imprime.",
+      "image": "../blog/images/perifericos-multifuncional-touchscreen.webp",
+      "imageAlt": "Impressora multifuncional com scanner ao lado de uma tela sensível ao toque"
+    },
+    {
+      "id": "bits-e-bytes",
+      "label": "Unidades de medida",
+      "title": "Quanto vale 1 byte?",
+      "text": "Um byte reúne 8 bits. Divida por 8 para converter Mbps em MB/s. Na conversão, 100 Mbps equivalem a 12,5 MB/s.",
+      "image": "./images/hardware-para-concursos/bits-e-bytes.webp",
+      "imageAlt": "Oito células contêm zeros ou uns e representam os oito bits de um byte",
+      "light": true
+    },
+    {
+      "id": "ssd-m2",
+      "label": "Certo ou errado?",
+      "title": "Todo SSD M.2 é NVMe?",
+      "text": "Errado. M.2 descreve o formato físico. Há SSDs M.2 que usam SATA e outros que usam o protocolo NVMe sobre PCI Express.",
+      "image": "./images/como-estudar-informatica-para-concurso/hardware.webp",
+      "imageAlt": "Comparativo ilustrado de HD, SSD SATA e SSD NVMe"
+    }
+  ],
+  "closing": {
+    "title": "Pratique com 10 questões",
+    "text": "Abra o guia completo e responda às questões de Certo ou Errado. Confira o gabarito e o comentário após cada resposta.",
+    "visual": {
+      "image": "./images/hardware-para-concursos/componentes-de-hardware.webp",
+      "alt": "Placa-mãe, processador, módulos de memória RAM, SSD M.2, HD e placa de vídeo sobre uma bancada"
+    }
+  }
+}

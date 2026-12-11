@@ -44,6 +44,10 @@ const stories = defineCollection({
     closing: z.object({
       title: z.string(),
       text: z.string(),
+      visual: z.object({
+        image: image(),
+        alt: z.string(),
+      }).optional(),
     }),
   }),
 });
