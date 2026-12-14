@@ -1,0 +1,87 @@
+{
+  "title": "Microsoft Office para concursos",
+  "description": "Revise Word, Excel, PowerPoint, Outlook e Access, acerte as pegadinhas e pratique com 50 questões interativas comentadas.",
+  "date": "2026-12-14T00:00:00-03:00",
+  "post": "microsoft-office-para-concursos",
+  "poster": "./images/microsoft-office-para-concursos/poster.jpg",
+  "cover": "../blog/images/microsoft-office-para-concursos.webp",
+  "coverText": "O que a banca pode cobrar de Word, Excel, PowerPoint, Outlook e Access? Revise os pontos certos e teste seus conhecimentos.",
+  "pages": [
+    {
+      "id": "office-microsoft-365",
+      "label": "Versões do pacote",
+      "title": "Qual versão o edital cobra?",
+      "text": "O Office 2024 é vendido como compra única. O Microsoft 365 tem planos por assinatura. Confira a versão do edital antes de revisar menus, atalhos e funções.",
+      "image": "./images/microsoft-office-para-concursos/edicoes.webp",
+      "imageAlt": "Notebook, caixa de software e nuvem azul com seta de atualização",
+      "light": true
+    },
+    {
+      "id": "word",
+      "label": "Word",
+      "title": "Quebra de página ou de seção?",
+      "text": "A quebra de página inicia outra página. Para mudar a orientação de apenas uma parte do documento, delimite o trecho com quebras de seção.",
+      "image": "../blog/images/microsoft-office-para-concursos-word.webp",
+      "imageAlt": "Ícone do Word ao lado de documentos com títulos e marcas de revisão"
+    },
+    {
+      "id": "excel",
+      "label": "Excel",
+      "title": "O que o cifrão fixa na fórmula?",
+      "text": "A1 é relativa. $A$1 fixa coluna e linha. $A1 fixa só a coluna. A$1 fixa só a linha.",
+      "image": "../blog/images/microsoft-office-para-concursos-excel.webp",
+      "imageAlt": "Ícone do Excel ao lado de uma planilha com células destacadas",
+      "light": true
+    },
+    {
+      "id": "powerpoint",
+      "label": "PowerPoint",
+      "title": "Transição ou animação?",
+      "text": "A transição acontece entre slides. A animação atua sobre um objeto do slide, como texto ou imagem. O Slide Mestre ajuda a padronizar a apresentação.",
+      "image": "../blog/images/microsoft-office-para-concursos-powerpoint.webp",
+      "imageAlt": "Ícone do PowerPoint ao lado de três slides com layouts diferentes"
+    },
+    {
+      "id": "outlook",
+      "label": "Outlook",
+      "title": "Qual campo oculta os destinatários?",
+      "text": "O Cc envia cópia visível aos demais destinatários. Com Cco, cada destinatário dessa cópia fica oculto para os demais.",
+      "image": "../blog/images/microsoft-office-para-concursos-outlook.webp",
+      "imageAlt": "Ícone do Outlook ao lado de um envelope e um calendário",
+      "light": true
+    },
+    {
+      "id": "access",
+      "label": "Access",
+      "title": "Para que serve a chave primária?",
+      "text": "Ela identifica cada registro de forma exclusiva. Uma chave estrangeira referencia uma chave em outra tabela e permite relacionar os dados.",
+      "image": "../blog/images/microsoft-office-para-concursos-access.webp",
+      "imageAlt": "Ícone do Access ao lado de duas tabelas relacionadas"
+    },
+    {
+      "id": "extensoes",
+      "label": "Formatos de arquivo",
+      "title": "Associe a extensão ao aplicativo",
+      "text": ".docx é do Word, .xlsx é do Excel e .pptx é do PowerPoint. O Access usa .accdb como formato padrão de banco de dados.",
+      "image": "../blog/images/tipos-de-arquivos.webp",
+      "imageAlt": "Ilustração sobre tipos de arquivo e suas extensões",
+      "light": true
+    },
+    {
+      "id": "pegadinha-excel",
+      "label": "Questão rápida",
+      "title": "O que muda ao copiar a fórmula?",
+      "text": "Copie =B2*$F$1 de C2 para C3. A fórmula vira =B3*$F$1. B2 acompanha a nova linha, e $F$1 permanece fixa.",
+      "image": "./images/microsoft-office-para-concursos/referencias.webp",
+      "imageAlt": "Planilha do Excel com células destacadas e um cadeado para representar a referência fixa"
+    }
+  ],
+  "closing": {
+    "title": "Pratique com 50 questões",
+    "text": "São 10 questões por aplicativo. Marque uma alternativa para ver a resposta certa e a explicação na hora.",
+    "visual": {
+      "image": "./images/microsoft-office-para-concursos/simulado.webp",
+      "alt": "Celular com um simulado interativo ao lado dos ícones do Word, Excel, PowerPoint, Outlook e Access"
+    }
+  }
+}
