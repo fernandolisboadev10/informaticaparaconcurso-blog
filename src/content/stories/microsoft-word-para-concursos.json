@@ -1,0 +1,87 @@
+{
+  "title": "Microsoft Word para Concursos",
+  "description": "Revise guias, formatação, quebras, revisão e atalhos do Word. Depois, pratique com 10 questões comentadas de Certo ou Errado.",
+  "date": "2026-12-15T00:00:00-03:00",
+  "post": "microsoft-word-para-concursos",
+  "poster": "./images/microsoft-word-para-concursos/poster.jpg",
+  "cover": "../blog/images/Word.webp",
+  "coverText": "Ctrl + S salva o arquivo? E qual guia muda a orientação da página? Revise essas pegadinhas antes da prova.",
+  "pages": [
+    {
+      "id": "guias",
+      "label": "Faixa de opções",
+      "title": "Inserir ou Layout?",
+      "text": "Em Inserir, você adiciona tabelas, imagens e cabeçalhos. Em Layout, você ajusta margens, orientação e tamanho do papel.",
+      "image": "./images/microsoft-word-para-concursos/guias.webp",
+      "imageAlt": "Dois painéis associam Inserir a uma tabela e Layout a uma página com margens",
+      "light": true
+    },
+    {
+      "id": "formatacao",
+      "label": "Página Inicial",
+      "title": "Fonte ou parágrafo?",
+      "text": "Negrito, tamanho e cor mudam os caracteres. Alinhamento, recuo e espaçamento entre linhas mudam o parágrafo.",
+      "image": "./images/microsoft-word-para-concursos/formatacao.webp",
+      "imageAlt": "Uma letra em negrito e um bloco de texto alinhado representam os dois tipos de formatação"
+    },
+    {
+      "id": "quebras",
+      "label": "Configuração da página",
+      "title": "Uma página em paisagem?",
+      "text": "Use quebras de seção para isolar a página e mudar sua orientação. Ctrl + Enter apenas inicia a próxima página.",
+      "image": "./images/microsoft-word-para-concursos/quebras.webp",
+      "imageAlt": "Sequência de folhas em retrato, paisagem e retrato, com divisões entre as seções",
+      "light": true
+    },
+    {
+      "id": "revisao",
+      "label": "Trabalho em equipe",
+      "title": "Quem mudou o texto?",
+      "text": "O Controle de Alterações registra inserções e exclusões que você pode aceitar ou rejeitar. Os comentários servem para deixar observações.",
+      "image": "./images/microsoft-word-para-concursos/revisao.webp",
+      "imageAlt": "Trecho revisado com uma exclusão em vermelho, uma inserção em verde e um comentário lateral"
+    },
+    {
+      "id": "sumario",
+      "label": "Estilos e referências",
+      "title": "Como criar o sumário?",
+      "text": "Aplique estilos como Título 1 e Título 2. Depois, insira o sumário automático na guia Referências.",
+      "image": "./images/microsoft-word-para-concursos/sumario.webp",
+      "imageAlt": "Um título e um subtítulo alimentam as entradas de um sumário automático",
+      "light": true
+    },
+    {
+      "id": "atalhos",
+      "label": "Word para Windows em português",
+      "title": "Ctrl + S salva?",
+      "text": "Em versões com atalhos localizados em português, Ctrl + S aplica sublinhado e Ctrl + B salva. Confira o idioma e a versão do edital.",
+      "image": "./images/microsoft-word-para-concursos/atalhos.webp",
+      "imageAlt": "Teclas Ctrl + S ligadas à função Sublinhar e Ctrl + B à função Salvar"
+    },
+    {
+      "id": "colagem",
+      "label": "Opções de colagem",
+      "title": "A formatação vem junto?",
+      "text": "Você pode manter a formatação original, mesclá-la com a do destino ou colar apenas o texto.",
+      "image": "./images/microsoft-word-para-concursos/colagem.webp",
+      "imageAlt": "Três cartões representam manter a origem, mesclar a formatação e colar texto sem formatação",
+      "light": true
+    },
+    {
+      "id": "formatos",
+      "label": "Extensões de arquivo",
+      "title": "Qual formato é do Word?",
+      "text": "O Word usa .docx como padrão nas versões atuais. O .doc é o formato antigo do Word. O LibreOffice Writer usa .odt.",
+      "image": "./images/microsoft-word-para-concursos/formatos.webp",
+      "imageAlt": "Três arquivos identificados com as extensões .docx, .doc e .odt"
+    }
+  ],
+  "closing": {
+    "title": "Teste com 10 questões",
+    "text": "Marque Certo ou Errado no artigo e veja o gabarito comentado após cada resposta.",
+    "visual": {
+      "image": "./images/microsoft-word-para-concursos/questoes.webp",
+      "alt": "Folha de simulado com as opções Certo e Errado"
+    }
+  }
+}
