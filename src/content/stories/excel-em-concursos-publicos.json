@@ -1,0 +1,91 @@
+{
+  "title": "Excel para Concursos",
+  "description": "Revise referências, fórmulas, filtros e atalhos do Excel. Teste uma pegadinha de prova e pratique com 10 questões comentadas.",
+  "date": "2026-12-16T00:00:00-03:00",
+  "post": "excel-em-concursos-publicos",
+  "poster": "./images/excel-em-concursos-publicos/poster.jpg",
+  "cover": "../blog/images/excel.webp",
+  "coverText": "O que acontece com =$B$2+C2 quando você copia a fórmula uma linha para baixo? Veja como resolver essa e outras pegadinhas.",
+  "pages": [
+    {
+      "id": "pasta-e-planilha",
+      "label": "Conceitos básicos",
+      "title": "Pasta de trabalho ou planilha?",
+      "text": "A pasta de trabalho é o arquivo do Excel. Cada aba contém uma planilha. Na célula B2, a letra indica a coluna e o número indica a linha.",
+      "image": "./images/excel-em-concursos-publicos/pasta-e-planilha.webp",
+      "imageAlt": "O arquivo Notas.xlsx contém as abas Turma A e Turma B. A célula B2 está selecionada.",
+      "light": true
+    },
+    {
+      "id": "interface",
+      "label": "Interface",
+      "title": "Onde vejo a fórmula?",
+      "text": "A caixa de nome identifica a célula ativa. A barra de fórmulas mostra o conteúdo dessa célula. As guias da faixa de opções agrupam os comandos.",
+      "image": "./images/excel-em-concursos-publicos/interface.webp",
+      "imageAlt": "A caixa de nome mostra D2. A barra de fórmulas mostra =SOMA(B2:C2).",
+      "light": false
+    },
+    {
+      "id": "referencias",
+      "label": "Cópia de fórmulas",
+      "title": "O que o cifrão fixa?",
+      "text": "Ao descer uma linha, =$B$2+C2 vira =$B$2+C3. B2 fica fixa, C2 é relativa. Nas referências mistas, B$2 fixa a linha e $B2 fixa a coluna.",
+      "image": "./images/excel-em-concursos-publicos/referencias.webp",
+      "imageAlt": "Ao copiar de D2 para D3, $B$2 fica igual e C2 passa a C3.",
+      "light": true
+    },
+    {
+      "id": "funcoes",
+      "label": "Funções básicas",
+      "title": "SOMA ou MÉDIA?",
+      "text": "Se B2:B4 contém 6, 8 e 10, =SOMA(B2:B4) retorna 24 e =MÉDIA(B2:B4) retorna 8. B2:B4 inclui as três células.",
+      "image": "./images/excel-em-concursos-publicos/funcoes.webp",
+      "imageAlt": "B2 vale 6, B3 vale 8 e B4 vale 10. A soma é 24 e a média é 8.",
+      "light": false
+    },
+    {
+      "id": "criterios",
+      "label": "Funções com condição",
+      "title": "Quando usar SE ou CONT.SE?",
+      "text": "SE escolhe entre dois resultados. CONT.SE conta as células que atendem a um critério. Com as notas 6, 8 e 10, há duas notas maiores ou iguais a 8.",
+      "image": "./images/excel-em-concursos-publicos/criterios.webp",
+      "imageAlt": "Com a nota 8 em B3, SE(B3>=8;\u0022Aprovado\u0022;\u0022Revisão\u0022) retorna Aprovado. CONT.SE(B2:B4;\u0022>=8\u0022) retorna 2.",
+      "light": true
+    },
+    {
+      "id": "filtro-e-ordenacao",
+      "label": "Guia Dados",
+      "title": "Filtrar ou classificar?",
+      "text": "Filtrar mostra só as linhas que atendem ao critério. Classificar muda a ordem das linhas, por exemplo, da menor nota para a maior.",
+      "image": "./images/excel-em-concursos-publicos/filtro-e-ordenacao.webp",
+      "imageAlt": "Na lista 8, 6, 10, o filtro de notas a partir de 8 exibe 8 e 10. A classificação crescente exibe 6, 8 e 10.",
+      "light": false
+    },
+    {
+      "id": "atalhos",
+      "label": "Excel para Windows",
+      "title": "O que fazem F2, F4 e Alt + =?",
+      "text": "F2 edita a célula ativa. Na edição da fórmula, F4 alterna o tipo da referência selecionada. Alt + = insere a AutoSoma.",
+      "image": "./images/excel-em-concursos-publicos/atalhos.webp",
+      "imageAlt": "Atalhos F2 para editar a célula, F4 para alternar referências e Alt + = para AutoSoma.",
+      "light": true
+    },
+    {
+      "id": "pegadinha",
+      "label": "Certo ou errado?",
+      "title": "A formatação condicional muda a nota?",
+      "text": "Errado. Uma regra pode pintar de verde as notas a partir de 8. A célula muda de aparência e continua com o mesmo valor.",
+      "image": "./images/excel-em-concursos-publicos/pegadinha.webp",
+      "imageAlt": "A nota 8 aparece primeiro sem destaque e depois com fundo verde. O valor é 8 nos dois casos.",
+      "light": false
+    }
+  ],
+  "closing": {
+    "title": "Pratique com 10 questões",
+    "text": "Abra o guia, responda às questões de Certo ou Errado e confira o comentário de cada resposta.",
+    "visual": {
+      "image": "./images/excel-em-concursos-publicos/questoes.webp",
+      "alt": "Cartão do simulado de Excel com as opções Certo e Errado e a indicação de 10 questões."
+    }
+  }
+}
