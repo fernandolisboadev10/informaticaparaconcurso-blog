@@ -1,0 +1,87 @@
+{
+  "title": "PowerPoint para Concursos",
+  "description": "Revise atalhos, modos de exibição, formatos, transições e Slide Mestre. Depois, pratique com 10 questões comentadas.",
+  "date": "2026-12-17T00:00:00-03:00",
+  "post": "powerpoint-o-que-cai-nos-concursos",
+  "poster": "./images/powerpoint-o-que-cai-nos-concursos/poster.jpg",
+  "cover": "../blog/images/slide.webp",
+  "coverText": "Você está no slide 4. Qual atalho começa a apresentação dali? Revise essa e outras pegadinhas antes da prova.",
+  "pages": [
+    {
+      "id": "guias",
+      "label": "Faixa de opções",
+      "title": "Inserir ou Design?",
+      "text": "Use Inserir para adicionar imagens, formas e gráficos. Em Design, escolha um tema para definir cores, fontes e efeitos da apresentação.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/guias.webp",
+      "imageAlt": "A guia Inserir aparece com um ícone de imagem. A guia Design aparece com uma amostra de cores.",
+      "light": true
+    },
+    {
+      "id": "layout",
+      "label": "Estrutura do slide",
+      "title": "O que o layout organiza?",
+      "text": "O layout define a disposição dos espaços reservados. Em Título e Conteúdo, há um espaço para o título e outro para texto, imagem ou gráfico.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/layout.webp",
+      "imageAlt": "Um slide tem espaço para o título no topo e uma área maior para conteúdo logo abaixo."
+    },
+    {
+      "id": "efeitos",
+      "label": "Efeitos visuais",
+      "title": "Transição ou animação?",
+      "text": "Se o efeito acontece na passagem de um slide para outro, é transição. Se uma imagem, forma ou texto se move dentro do slide, é animação.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/efeitos.webp",
+      "imageAlt": "Uma seta liga dois slides para indicar transição. Dentro de outro slide, uma seta indica o deslocamento de um círculo.",
+      "light": true
+    },
+    {
+      "id": "exibicao",
+      "label": "Modos de exibição",
+      "title": "Como reorganizar os slides?",
+      "text": "Use a Classificação de Slides para arrastar as miniaturas e mudar a ordem. O modo Normal é usado para editar o conteúdo.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/exibicao.webp",
+      "imageAlt": "Na Classificação de Slides, as miniaturas mudam da ordem 1, 2, 3 para 1, 3, 2."
+    },
+    {
+      "id": "atalhos",
+      "label": "PowerPoint para Windows",
+      "title": "F5 ou Shift + F5?",
+      "text": "Se o slide 4 estiver selecionado, F5 começa pelo slide 1 e Shift + F5 começa pelo slide 4. Use Esc para encerrar a apresentação.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/atalhos.webp",
+      "imageAlt": "Com o slide 4 selecionado, F5 leva ao slide 1 e Shift + F5 leva ao slide 4.",
+      "light": true
+    },
+    {
+      "id": "formatos",
+      "label": "Extensões de arquivo",
+      "title": "Qual abre direto em exibição?",
+      "text": "O .ppsx abre em modo de apresentação. O .pptx é o formato padrão para edição. Use .potx como modelo e .pptm para arquivos com macros.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/formatos.webp",
+      "imageAlt": "Quatro cartões associam .pptx à edição, .ppsx à exibição, .potx a modelos e .pptm a macros."
+    },
+    {
+      "id": "slide-mestre",
+      "label": "Padronização visual",
+      "title": "Onde definir a fonte dos slides?",
+      "text": "O Slide Mestre define padrões como fontes e cores para os layouts vinculados. Se você adicionar um espaço reservado a um layout, reaplique-o aos slides existentes.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/slide-mestre.webp",
+      "imageAlt": "O Slide Mestre se conecta a dois layouts que usam a mesma cor de título.",
+      "light": true
+    },
+    {
+      "id": "modo-apresentador",
+      "label": "Certo ou errado?",
+      "title": "O público vê suas anotações?",
+      "text": "Errado. No Modo de Exibição do Apresentador, você vê as anotações e o próximo slide. Na tela do público aparece o slide atual.",
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/modo-apresentador.webp",
+      "imageAlt": "A tela do apresentador mostra o slide atual, o próximo e as anotações. A tela do público mostra só o slide atual."
+    }
+  ],
+  "closing": {
+    "title": "Pratique com 10 questões",
+    "text": "Abra o guia, marque Certo ou Errado nas questões e confira o comentário de cada resposta.",
+    "visual": {
+      "image": "./images/powerpoint-o-que-cai-nos-concursos/questoes.webp",
+      "alt": "Cartão do simulado de PowerPoint com 10 questões de Certo ou Errado."
+    }
+  }
+}
