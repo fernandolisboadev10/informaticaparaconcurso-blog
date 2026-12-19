@@ -11,6 +11,7 @@ import LatestList from "../components/LatestList.astro";
 import SubjectGrid from '../components/SubjectGrid.astro';
 import CompactList from '../components/CompactList.astro';
 import StoryCards from '../components/StoryCards.astro';
+import ApostilaBanner from '../../monetização/src/components/ApostilaBanner.astro';
 import { categories, categoryHref } from '../data/categories';
 import { isPublished, sortByActivity } from '../utils/posts';
 import { questionBankCount, questionCount } from '../utils/quizzes';
@@ -81,6 +82,9 @@ const trilha = trilhaSlugs
           <LatestList posts={latest} />
         </aside>
       </section>
+      <div class="home-banner">
+        <ApostilaBanner slot="home" variant="wide" />
+      </div>
     </>
   )}
 
@@ -192,7 +196,8 @@ const trilha = trilhaSlugs
 
   /* Larguras do design: conteúdo em 1180px com 24px de margem. */
   .hero,
-  .block {
+  .block,
+  .home-banner {
     max-width: 1180px;
     margin-inline: auto;
     padding-inline: 24px;

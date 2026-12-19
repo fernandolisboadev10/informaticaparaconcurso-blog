@@ -5,7 +5,7 @@ import ApostilaSample from '../../components/ApostilaSample.astro';
 import SalesArrow from '../../components/SalesArrow.astro';
 import StudyOffer from '../../components/StudyOffer.astro';
 import StudyOfferTracking from '../../components/StudyOfferTracking.astro';
-import { APOSTILA_CHECKOUT_URL, APOSTILA_COVER, APOSTILA_PRICE, APOSTILA_QUESTIONS } from '../../data/apostila';
+import { APOSTILA_CHECKOUT_URL, APOSTILA_COVER, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_URL } from '../../data/apostila';
 import { apostilaModules } from '../../data/apostila-samples';
 import sistemas from '../../assets/apostila/pagina-3.webp';
 import documentos from '../../assets/apostila/pagina-39.webp';
@@ -21,7 +21,7 @@ const bookSchema = {
   author: { '@type': 'Person', name: 'Fernando Lisboa' },
   bookFormat: 'https://schema.org/EBook', numberOfPages: 206, inLanguage: 'pt-BR',
   image: new URL(APOSTILA_COVER, Astro.site).href,
-  url: new URL('/apostila/', Astro.site).href,
+  url: new URL(APOSTILA_URL, Astro.site).href,
   isAccessibleForFree: false,
 };
 const faqs = [

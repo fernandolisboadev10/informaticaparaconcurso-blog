@@ -1,5 +1,5 @@
 // A compra da apostila é concluída na Hotmart.
-export const APOSTILA_URL = '/apostila/';
+export const APOSTILA_URL = '/apostilacebraspe/';
 export const APOSTILA_CHECKOUT_URL = 'https://pay.hotmart.com/U108363176U?bid=1794334575403';
 export const APOSTILA_PRICE = 'R$ 19,90';
 export const APOSTILA_QUESTIONS = 552;
