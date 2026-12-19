@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { categories } from '../data/categories';
 import { isPublished } from '../utils/posts';
+import { QUESTOES_URL } from '../../monetização/src/data/questoes';
 
 // Todas as questões comentadas do site (src/data/quizzes/<slug>.json), reunidas em um treino único.
 const blockSize = 5;
@@ -91,7 +92,11 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
         </div>
         <section id="q-complete" class="panel" aria-labelledby="q-summary" hidden>
           <h2 id="q-summary" aria-live="polite"></h2>
-          <button type="button" class="btn-ghost btn-small" id="btn-restart">Fazer outro bloco grátis</button>
+          <p>Quer continuar praticando? Encontre mais questões no Gerador.</p>
+          <a class="continue-practice" href={QUESTOES_URL}>
+            Responder mais questões
+            <span class="continue-arrow" aria-hidden="true">→</span>
+          </a>
         </section>
       </section>
 
@@ -129,7 +134,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     cat: $('q-cat'), kind: $('q-kind'), text: $('q-text'), options: $('q-options'),
     feedback: $('q-feedback'), verdict: $('q-verdict'), comment: $('q-comment'), lesson: $('q-lesson') as HTMLAnchorElement,
     prev: $<HTMLButtonElement>('btn-prev'), next: $<HTMLButtonElement>('btn-next'), grid: $('q-grid'),
-    ok: $('s-ok'), done: $('s-done'), complete: $('q-complete'), summary: $('q-summary'), restart: $('btn-restart'),
+    ok: $('s-ok'), done: $('s-done'), complete: $('q-complete'), summary: $('q-summary'),
   };
   const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.chip'));
 
@@ -267,7 +272,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     idx = Math.min(block.length - 1, idx + 1);
     render();
   });
-  els.restart.addEventListener('click', newBlock);
 
   player.hidden = false;
   const wanted = new URL(location.href).searchParams.get('materia') || '';
@@ -603,13 +607,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     cursor: default;
   }
 
-  .page .btn-small {
-    min-height: 44px;
-    border-radius: 10px;
-    font-size: 0.9375rem;
-    padding: 0 16px;
-  }
-
   .page .btn-next {
     min-height: 52px;
     padding: 0 28px;
@@ -737,7 +734,74 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     color: var(--ink-soft);
   }
 
+  .page #q-complete {
+    --practice-bg: #5eead4;
+    --practice-hover: #99f6e4;
+    --practice-ink: #04201d;
+    gap: 10px;
+    border-color: color-mix(in srgb, var(--teal) 48%, var(--line));
+    background: linear-gradient(145deg, color-mix(in srgb, var(--teal) 12%, var(--surface)), var(--surface) 70%);
+  }
+
+  :root[data-theme='light'] .page #q-complete {
+    --practice-bg: #0f766e;
+    --practice-hover: #115e59;
+    --practice-ink: #fff;
+  }
+
   .page #q-complete[hidden] { display: none; }
+
+  .page #q-summary {
+    font-size: 1.125rem;
+    font-weight: 800;
+    letter-spacing: normal;
+    text-transform: none;
+    color: var(--ink-strong);
+  }
+
+  .page #q-complete p { margin: 0 0 6px; }
+
+  .page .continue-practice {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 54px;
+    padding: 10px clamp(16px, 3vw, 24px);
+    border-radius: 12px;
+    background: var(--practice-bg);
+    color: var(--practice-ink);
+    font-family: var(--font-display);
+    font-size: 1.0625rem;
+    font-weight: 800;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  .page .continue-practice:hover { background: var(--practice-hover); }
+
+  .page .continue-practice:focus-visible {
+    outline: 2px solid var(--practice-bg);
+    outline-offset: 4px;
+  }
+
+  .page .continue-arrow {
+    flex: none;
+    font-size: 1.35em;
+    line-height: 1;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .page #q-complete:not([hidden]) { animation: practice-reveal 360ms ease-out both; }
+    .page .continue-practice { transition: background-color 160ms ease; }
+    .page .continue-arrow { transition: transform 160ms ease; }
+    .page .continue-practice:is(:hover, :focus-visible) .continue-arrow { transform: translateX(4px); }
+  }
+
+  @keyframes practice-reveal {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
 
   .page .nojs {
     color: var(--ink-soft);
