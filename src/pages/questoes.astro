@@ -95,7 +95,9 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
           <p>Quer continuar praticando? Encontre mais questões no Gerador.</p>
           <a class="continue-practice" href={QUESTOES_URL}>
             Responder mais questões
-            <span class="continue-arrow" aria-hidden="true">→</span>
+            <svg class="continue-arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
           </a>
         </section>
       </section>
@@ -735,67 +737,73 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   .page #q-complete {
-    --practice-bg: #5eead4;
-    --practice-hover: #99f6e4;
-    --practice-ink: #04201d;
-    gap: 10px;
-    border-color: color-mix(in srgb, var(--teal) 48%, var(--line));
-    background: linear-gradient(145deg, color-mix(in srgb, var(--teal) 12%, var(--surface)), var(--surface) 70%);
-  }
-
-  :root[data-theme='light'] .page #q-complete {
-    --practice-bg: #0f766e;
-    --practice-hover: #115e59;
-    --practice-ink: #fff;
+    --practice-bg: #ffda44;
+    --practice-hover: #ffe36b;
+    gap: 12px;
+    padding: clamp(18px, 3vw, 26px);
+    border-color: #ffffff26;
+    background: #101c34;
+    box-shadow: 0 8px 26px #0002;
+    font-family: var(--f-inter, Arial), sans-serif;
   }
 
   .page #q-complete[hidden] { display: none; }
 
   .page #q-summary {
-    font-size: 1.125rem;
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.3rem;
     font-weight: 800;
-    letter-spacing: normal;
+    line-height: 1.18;
+    letter-spacing: -0.035em;
     text-transform: none;
-    color: var(--ink-strong);
+    color: #fff;
   }
 
-  .page #q-complete p { margin: 0 0 6px; }
+  .page #q-complete p {
+    margin: 0 0 8px;
+    color: #bfcbe0;
+    font-size: 0.9375rem;
+    line-height: 1.75;
+  }
 
   .page .continue-practice {
-    display: flex;
+    display: inline-flex;
+    align-self: flex-start;
     align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    min-height: 54px;
-    padding: 10px clamp(16px, 3vw, 24px);
-    border-radius: 12px;
+    justify-content: center;
+    gap: 14px;
+    min-height: 50px;
+    padding: 12px 22px;
+    border-radius: 9px;
     background: var(--practice-bg);
-    color: var(--practice-ink);
-    font-family: var(--font-display);
-    font-size: 1.0625rem;
-    font-weight: 800;
-    line-height: 1.35;
+    color: #182238;
+    box-shadow: inset 0 1px 0 #fff5, 0 4px 14px #0002;
+    font-size: 0.94rem;
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
     text-decoration: none;
   }
 
-  .page .continue-practice:hover { background: var(--practice-hover); }
+  .page .continue-practice:is(:hover, :focus-visible) {
+    background: var(--practice-hover);
+    box-shadow: inset 0 1px 0 #fff6, 0 7px 22px #ffda4438;
+  }
 
   .page .continue-practice:focus-visible {
-    outline: 2px solid var(--practice-bg);
-    outline-offset: 4px;
+    outline: 3px solid var(--practice-bg);
+    outline-offset: 5px;
   }
 
-  .page .continue-arrow {
-    flex: none;
-    font-size: 1.35em;
-    line-height: 1;
-  }
+  .page .continue-arrow { flex: none; }
 
   @media (prefers-reduced-motion: no-preference) {
     .page #q-complete:not([hidden]) { animation: practice-reveal 360ms ease-out both; }
-    .page .continue-practice { transition: background-color 160ms ease; }
-    .page .continue-arrow { transition: transform 160ms ease; }
-    .page .continue-practice:is(:hover, :focus-visible) .continue-arrow { transform: translateX(4px); }
+    .page .continue-practice { transition: background-color 200ms ease, box-shadow 200ms ease, transform 200ms ease; }
+    .page .continue-practice:is(:hover, :focus-visible) { transform: translateY(-2px); }
+    .page .continue-arrow { transition: transform 200ms ease; }
+    .page .continue-practice:is(:hover, :focus-visible) .continue-arrow { transform: translateX(3px); }
   }
 
   @keyframes practice-reveal {
@@ -808,6 +816,10 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   @media (max-width: 640px) {
+    .page .continue-practice {
+      align-self: stretch;
+    }
+
     .page .card {
       padding: 22px 18px;
     }
