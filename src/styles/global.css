@@ -236,11 +236,11 @@ img {
   margin: 28px 0 34px;
   padding: 24px 26px;
   overflow: hidden;
-  border: 1px solid #29684c;
-  border-left: 5px solid #f2c45e;
+  border: 1px solid #93c5fd;
+  border-left: 5px solid #2563eb;
   border-radius: 16px;
-  background: linear-gradient(112deg, #143c30 0%, #1c5843 56%, #23704e 100%);
-  box-shadow: 0 12px 28px rgba(20, 60, 48, 0.18);
+  background: linear-gradient(112deg, #eff6ff 0%, #dbeafe 56%, #bfdbfe 100%);
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.16);
 }
 
 .prose .post-cta--banner::before {
@@ -262,7 +262,7 @@ img {
 .prose .post-cta--banner .post-cta-kicker {
   display: block;
   margin-bottom: 7px;
-  color: #f2ce79;
+  color: #1d4ed8;
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -270,40 +270,73 @@ img {
 
 .prose .post-cta--banner .post-cta-title {
   margin: 0 0 6px;
-  color: #fffdf6;
+  color: #102a43;
   font-size: 1.1rem;
   font-weight: 750;
 }
 
 .prose .post-cta--banner .post-cta-text {
   margin: 0;
-  color: #e8f0e9;
+  color: #29445f;
 }
 
 .prose .post-cta--banner .post-cta-button {
   flex: 0 0 auto;
   padding: 13px 19px;
-  border: 1px solid #f7d98d;
+  border: 1px solid #1d4ed8;
   border-radius: 10px;
-  background: #f2c45e;
-  color: #233b2e;
+  background: linear-gradient(120deg, #1d4ed8, #2563eb);
+  color: #ffffff;
   font-weight: 750;
   text-align: center;
   text-decoration: none;
-  box-shadow: 0 4px 14px rgba(7, 29, 20, 0.18);
+  box-shadow: 0 4px 14px rgba(30, 64, 175, 0.22);
   animation: cakto-button-pulse 8s ease-in-out infinite;
   transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
 .prose .post-cta--banner .post-cta-button:hover {
   transform: translateY(-2px);
-  background: #ffda7c;
-  box-shadow: 0 8px 20px rgba(7, 29, 20, 0.25);
+  background: linear-gradient(120deg, #1e40af, #1d4ed8);
+  box-shadow: 0 8px 20px rgba(30, 64, 175, 0.3);
 }
 
 .prose .post-cta--banner .post-cta-button:focus-visible {
-  outline: 3px solid #fffdf6;
+  outline: 3px solid #1d4ed8;
   outline-offset: 4px;
+}
+
+:root[data-theme='light'] .prose .post-cta--banner {
+  border-color: #1e4f8a;
+  border-left-color: #60a5fa;
+  background: linear-gradient(112deg, #102a52 0%, #153b70 56%, #1e4f8a 100%);
+  box-shadow: 0 12px 28px rgba(10, 31, 62, 0.22);
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-kicker {
+  color: #bfdbfe;
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-title {
+  color: #ffffff;
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-text {
+  color: #dbeafe;
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-button {
+  border-color: #60a5fa;
+  background: linear-gradient(120deg, #1d4ed8, #2563eb);
+  color: #ffffff;
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-button:hover {
+  background: linear-gradient(120deg, #1e40af, #1d4ed8);
+}
+
+:root[data-theme='light'] .prose .post-cta--banner .post-cta-button:focus-visible {
+  outline-color: #bfdbfe;
 }
 
 .prose .post-cta--banner [data-cakto-placement="conteudo-programatico-contextual"],
@@ -327,11 +360,11 @@ img {
 @keyframes cakto-button-pulse {
   0%, 78%, 100% {
     transform: translateY(0);
-    box-shadow: 0 4px 14px rgba(7, 29, 20, 0.18);
+    box-shadow: 0 4px 14px rgba(30, 64, 175, 0.22);
   }
   84% {
     transform: translateY(-2px);
-    box-shadow: 0 6px 20px rgba(242, 196, 94, 0.45);
+    box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
   }
 }
 
