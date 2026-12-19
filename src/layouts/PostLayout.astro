@@ -9,7 +9,7 @@ import Quiz from '../components/Quiz.astro';
 import TableOfContents from '../components/TableOfContents.astro';
 import ReadingProgress from '../components/ReadingProgress.astro';
 import CaktoTracking from '../components/CaktoTracking.astro';
-import { IBGE_CHECKOUT_URL, IBGE_PRICE } from '../../monetização/src/data/apostila';
+import ApostilaBanner from '../../monetização/src/components/ApostilaBanner.astro';
 import type { MarkdownHeading } from 'astro';
 import { categoryHref } from '../data/categories';
 import { categoryColor } from '../utils/categoryColor';
@@ -38,7 +38,10 @@ const { title, seoTitle, description, category, date, updated, related, tags, re
 // Questões interativas ficam em src/data/quizzes/<slug>.json e são exibidas no final do artigo.
 const quiz = getArticleQuiz(Astro.props.slug);
 const story = (await getPublishedStories()).find(({ data }) => data.post === Astro.props.slug);
-const showCaktoOffer = slug === 'conteudo-programatico-ibge-recenseador-2026' || slug === 'concurso-ibge-2026';
+const showIbgeOffer = slug === 'conteudo-programatico-ibge-recenseador-2026' || slug === 'concurso-ibge-2026';
+const ibgeSections = showIbgeOffer ? (await Astro.slots.render('default'))?.split('<!--ibge-apostila-banner-->') : undefined;
+const ibgePlacement = slug === 'concurso-ibge-2026' ? 'concurso-ibge' : 'conteudo-programatico';
+const ibgeInlineSlots = [`${ibgePlacement}-banner`, `${ibgePlacement}-contextual`];
 
 const formattedDate = date.toLocaleDateString('pt-BR', {
   day: '2-digit',
@@ -141,19 +144,18 @@ const breadcrumbSchema = {
 
       <div class="post-body">
         <div class="prose">
-          <slot />
+          {ibgeSections ? ibgeSections.map((section, index) => (
+            <>
+              {index > 0 && <ApostilaBanner product="ibge-recenseador" slot={ibgeInlineSlots[index - 1]} />}
+              <Fragment set:html={section} />
+            </>
+          )) : <slot />}
         </div>
 
         {quiz && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
-        {showCaktoOffer && (
+        {showIbgeOffer && (
           <div class="prose">
-            <aside class="post-cta post-cta--banner" aria-label="Apostila do IBGE para Recenseador">
-              <span class="post-cta-kicker">REVISÃO EM PDF</span>
-              <p class="post-cta-title">Veja se este material combina com seu plano de estudos</p><p class="post-cta-text">Teoria, exemplos resolvidos e 100 questões comentadas.</p>
-              <a href={IBGE_CHECKOUT_URL} class="post-cta-button" data-cakto-checkout="ibge-recenseador" data-cakto-placement={slug + '-final'}>
-                Conhecer por {IBGE_PRICE}
-              </a>
-            </aside>
+            <ApostilaBanner product="ibge-recenseador" slot={`${slug}-final`} />
           </div>
         )}
 
@@ -164,7 +166,7 @@ const breadcrumbSchema = {
       </div>
     </article>
   </div>
-  {showCaktoOffer && <CaktoTracking />}
+  {showIbgeOffer && <CaktoTracking />}
 </BaseLayout>
 
 <script>

@@ -1,21 +1,37 @@
 ---
-import { APOSTILA_URL, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_COVER } from '../data/apostila';
+import { APOSTILA_URL, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_COVER, IBGE_CHECKOUT_URL, IBGE_PRICE } from '../data/apostila';
 
 interface Props {
   slot: string;
   variant?: 'wide' | 'side' | 'hero';
+  product?: 'cebraspe' | 'ibge-recenseador';
 }
 
-const { slot, variant = 'wide' } = Astro.props;
-const title = `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de cada resposta.`;
+const { slot, variant = 'wide', product = 'cebraspe' } = Astro.props;
+const isIbge = product === 'ibge-recenseador';
+const offer = isIbge ? {
+  label: 'Apostila digital · IBGE Recenseador',
+  title: '100 questões comentadas para o IBGE Recenseador 2026',
+  description: 'PDF com teoria e exemplos resolvidos de Português, Matemática e Conhecimentos Técnicos.',
+  cover: '/images/apostila-ibge-recenseador-banner.webp',
+  price: IBGE_PRICE,
+  href: IBGE_CHECKOUT_URL,
+} : {
+  label: 'Apostila digital · Cebraspe',
+  title: `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de cada resposta.`,
+  description: '206 páginas em PDF, cinco módulos e um comentário em cada questão. Estude no seu ritmo.',
+  cover: APOSTILA_COVER,
+  price: APOSTILA_PRICE,
+  href: APOSTILA_URL,
+};
 ---
-<aside class:list={['apostila', variant]} data-banner="apostila" data-slot={slot} aria-label="Apostila digital Cebraspe">
-  <img class="cover" src={APOSTILA_COVER} alt="" width="128" height="171" loading="lazy" decoding="async" />
+<aside class:list={['apostila', variant]} data-banner={isIbge ? product : 'apostila'} data-slot={slot} aria-label={offer.label}>
+  <img class="cover" src={offer.cover} alt="" width="128" height="171" loading="lazy" decoding="async" />
   <div class="body">
-    <div class="banner-meta"><p class="eyebrow">Apostila digital · Cebraspe</p><span class="price" aria-hidden="true">{APOSTILA_PRICE}</span></div>
-    <p class="title">{title}</p>
-    <p class="text">206 páginas em PDF, cinco módulos e um comentário em cada questão. Estude no seu ritmo.</p>
-    <a class="btn" href={APOSTILA_URL} data-banner-link><span class="label"><span class="lg">Quero a apostila por </span><span class="sm">Comprar por </span>{APOSTILA_PRICE}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+    <div class="banner-meta"><p class="eyebrow">{offer.label}</p><span class="price" aria-hidden="true">{offer.price}</span></div>
+    <p class="title">{offer.title}</p>
+    <p class="text">{offer.description}</p>
+    <a class="btn" href={offer.href} data-banner-link data-cakto-checkout={isIbge ? product : undefined} data-cakto-placement={isIbge ? slot : undefined}><span class="label"><span class="lg">Quero a apostila por </span><span class="sm">Comprar por </span>{offer.price}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
   </div>
 </aside>
 
@@ -37,11 +53,12 @@ const title = `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de ca
   }
   .cover { flex: none; width: 128px; height: auto; aspect-ratio: 3 / 4; margin: 0; max-width: none; border-radius: 4px; border: 1px solid #ffffff26; box-shadow: 5px 9px 20px #0005; }
   .body { min-width: 0; flex: 1; }
+  .apostila p { font-family: inherit; }
   .banner-meta { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 12px; }
-  .eyebrow { margin: 0; color: #c5cee2; font-size: .78rem; font-weight: 500; }
+  .eyebrow { margin: 0; color: #c5cee2; font-size: .78rem; font-weight: 500; line-height: 1.55; }
   .price { flex-shrink: 0; color: #fff; font-size: 1.2rem; font-weight: 700; letter-spacing: -.04em; line-height: 1.2; }
-  .title { margin: 0 0 12px; color: #fff; font-family: var(--f-archivo, Arial), sans-serif; font-size: 1.3rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.18; }
-  .text { margin: 0 0 20px; color: #bfcbe0; font-size: .9375rem; line-height: 1.75; max-width: 55ch; }
+  .apostila .title { margin: 0 0 12px; color: #fff; font-family: var(--f-archivo, Arial), sans-serif; font-size: 1.3rem; font-weight: 800; letter-spacing: -.035em; line-height: 1.18; }
+  .text { margin: 0 0 20px; color: #bfcbe0; font-size: .9375rem; font-weight: 400; line-height: 1.75; max-width: 55ch; }
   .btn {
     position: relative;
     overflow: hidden;
@@ -128,13 +145,14 @@ const title = `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de ca
           if (e.isIntersecting && !seen.has(e.target)) {
             seen.add(e.target);
             e.target.classList.add('is-visible');
-            send('banner_view', (e.target as HTMLElement).dataset.slot ?? '');
+            const banner = e.target as HTMLElement;
+            if (banner.dataset.banner === 'apostila') send('banner_view', banner.dataset.slot ?? '');
             io!.unobserve(e.target);
           }
         });
       }, { threshold: 0.5 })
     : null;
-  const watch = () => document.querySelectorAll('[data-banner="apostila"]').forEach((el) => io?.observe(el));
+  const watch = () => document.querySelectorAll('[data-banner="apostila"], [data-banner="ibge-recenseador"]').forEach((el) => io?.observe(el));
   watch();
   document.addEventListener('click', (ev) => {
     const a = (ev.target as HTMLElement).closest('[data-banner-link]');

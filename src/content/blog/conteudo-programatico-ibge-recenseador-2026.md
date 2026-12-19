@@ -16,13 +16,7 @@ related:
 
 O **IBGE Recenseador 2026** cobra **Língua Portuguesa, Matemática e Conhecimentos Técnicos**. A prova da Fundação Cesgranrio para o **12º Censo Agropecuário, Florestal e Aquícola** está prevista para **31 de janeiro de 2027**, das **13h às 17h** (horário de Brasília). São 60 questões de múltipla escolha, com cinco alternativas e um ponto por acerto. Conhecimentos Técnicos responde por metade dos pontos. [Edital nº 03/2026, itens 10.2 a 10.7](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf#page=31).
 
-<aside class="post-cta post-cta--banner" aria-label="Apostila IBGE Recenseador 2026">
-  <div>
-    <p class="post-cta-title">Um material de apoio para revisar o edital</p>
-    <p class="post-cta-text">PDF com teoria, exemplos resolvidos e 100 questões comentadas nas três disciplinas.</p>
-  </div>
-  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="conteudo-programatico-banner">Conhecer por R$ 14,90</a>
-</aside>
+<!--ibge-apostila-banner-->
 
 [Vá direto ao simulado interativo de 40 questões](#questoes). Marque uma alternativa para conferir na hora a resposta certa e a explicação. Veja abaixo a divisão dos exercícios autorais e das questões da prova.
 
@@ -84,14 +78,7 @@ Para cada situação, registre o procedimento descrito no documento, o detalhe q
 
 **Cai Informática?** O edital organiza a prova em Língua Portuguesa, Matemática e Conhecimentos Técnicos. O uso do DMC faz parte do trabalho de campo. Os exercícios técnicos deste guia se baseiam nas atribuições do recenseador descritas no [item 3.5 do edital](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf#page=4). Para estudar o conteúdo completo da disciplina, use a apostila indicada no Anexo III.
 
-<aside class="post-cta post-cta--banner" aria-label="Apostila com questões comentadas para o IBGE">
-  <div>
-    <span class="post-cta-kicker">QUESTÕES COMENTADAS</span>
-    <p class="post-cta-title">Continue revisando com explicações para cada resposta</p>
-    <p class="post-cta-text">Apostila digital de Português, Matemática e Conhecimentos Técnicos.</p>
-  </div>
-  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="conteudo-programatico-contextual">Conhecer por R$ 14,90</a>
-</aside>
+<!--ibge-apostila-banner-->
 
 ## Como distribuir uma semana de estudo
 
