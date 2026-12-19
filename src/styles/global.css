@@ -228,45 +228,111 @@ img {
 }
 
 .prose .post-cta--banner {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  margin: 24px 0 32px;
-  padding: 20px 22px;
-  border: 1px solid #d7e2d9;
-  border-left: 3px solid #476d57;
-  border-radius: 12px;
-  background: #f1f5f0;
+  margin: 28px 0 34px;
+  padding: 24px 26px;
+  overflow: hidden;
+  border: 1px solid #29684c;
+  border-left: 5px solid #f2c45e;
+  border-radius: 16px;
+  background: linear-gradient(112deg, #143c30 0%, #1c5843 56%, #23704e 100%);
+  box-shadow: 0 12px 28px rgba(20, 60, 48, 0.18);
+}
+
+.prose .post-cta--banner::before {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(112deg, transparent 35%, rgba(255, 255, 255, 0.1) 50%, transparent 65%);
+  background-size: 220% 100%;
+  animation: cakto-banner-shimmer 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.prose .post-cta--banner > div,
+.prose .post-cta--banner .post-cta-button {
+  position: relative;
+  z-index: 1;
+}
+
+.prose .post-cta--banner .post-cta-kicker {
+  display: block;
+  margin-bottom: 7px;
+  color: #f2ce79;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
 }
 
 .prose .post-cta--banner .post-cta-title {
-  color: #25382d;
-  font-size: 1.06rem;
+  margin: 0 0 6px;
+  color: #fffdf6;
+  font-size: 1.1rem;
+  font-weight: 750;
 }
 
 .prose .post-cta--banner .post-cta-text {
-  color: #58645b;
+  margin: 0;
+  color: #e8f0e9;
 }
 
 .prose .post-cta--banner .post-cta-button {
   flex: 0 0 auto;
-  padding: 12px 18px;
-  border-radius: 9px;
-  background: #476d57;
-  color: #ffffff;
-  font-weight: 700;
+  padding: 13px 19px;
+  border: 1px solid #f7d98d;
+  border-radius: 10px;
+  background: #f2c45e;
+  color: #233b2e;
+  font-weight: 750;
   text-align: center;
   text-decoration: none;
+  box-shadow: 0 4px 14px rgba(7, 29, 20, 0.18);
+  animation: cakto-button-pulse 8s ease-in-out infinite;
+  transition: background-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
 .prose .post-cta--banner .post-cta-button:hover {
-  background: #355442;
+  transform: translateY(-2px);
+  background: #ffda7c;
+  box-shadow: 0 8px 20px rgba(7, 29, 20, 0.25);
 }
 
 .prose .post-cta--banner .post-cta-button:focus-visible {
-  outline: 3px solid #294233;
-  outline-offset: 3px;
+  outline: 3px solid #fffdf6;
+  outline-offset: 4px;
+}
+
+.prose .post-cta--banner [data-cakto-placement="conteudo-programatico-contextual"],
+.prose .post-cta--banner [data-cakto-placement="concurso-ibge-contextual"] {
+  animation-delay: 2.6s;
+}
+
+.prose .post-cta--banner [data-cakto-placement$="-final"] {
+  animation-delay: 5.2s;
+}
+
+@keyframes cakto-banner-shimmer {
+  0%, 76%, 100% {
+    background-position: 130% 0;
+  }
+  86% {
+    background-position: -130% 0;
+  }
+}
+
+@keyframes cakto-button-pulse {
+  0%, 78%, 100% {
+    transform: translateY(0);
+    box-shadow: 0 4px 14px rgba(7, 29, 20, 0.18);
+  }
+  84% {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(242, 196, 94, 0.45);
+  }
 }
 
 @media (max-width: 680px) {
@@ -274,9 +340,17 @@ img {
     align-items: stretch;
     flex-direction: column;
     gap: 14px;
+    padding: 21px;
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .prose .post-cta--banner::before,
+  .prose .post-cta--banner .post-cta-button {
+    animation: none;
+    transition: none;
+  }
+}
 .prose h2 {
   margin-top: 67px;
   margin-bottom: 17px;

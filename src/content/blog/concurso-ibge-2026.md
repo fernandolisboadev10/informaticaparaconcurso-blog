@@ -19,10 +19,10 @@ O **concurso IBGE 2026 para recenseador** oferece 27.279 vagas temporárias para
 
 <aside class="post-cta post-cta--banner" aria-label="Apostila IBGE Recenseador 2026">
   <div>
-    <p class="post-cta-title">Um material de apoio para organizar seus estudos</p>
-    <p class="post-cta-text">PDF com teoria, exemplos resolvidos e 100 questões comentadas para Recenseador.</p>
+    <p class="post-cta-title">Uma ajuda extra para organizar sua preparação</p>
+    <p class="post-cta-text">Conteúdo em PDF, com teoria e 100 questões comentadas para Recenseador.</p>
   </div>
-  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-banner">Conhecer a apostila</a>
+  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-banner">Conhecer por R$ 14,90</a>
 </aside>
 
 O período regular de inscrições previsto no edital foi de **6 a 25 de novembro**. Para quem fez a inscrição sem pedir isenção, o prazo de pagamento indicado é **27 de novembro**. A remuneração mensal tem uma parcela fixa de **R$ 1.741** e uma parcela variável de até **R$ 2.629**, conforme a produção. [Cronograma e regras do Edital nº 03/2026](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf)
@@ -162,7 +162,14 @@ O cronograma está no Anexo IV. Consulte os comunicados da organizadora para aco
 
 Para conferir as matérias do Anexo III e fazer exercícios, acesse o [conteúdo programático do IBGE Recenseador 2026 com 30 questões comentadas](/conteudo-programatico-ibge-recenseador-2026/).
 
-Para revisar Português, Matemática e Conhecimentos Técnicos com exercícios comentados, <a href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-contextual">veja o conteúdo da apostila digital</a>.
+<aside class="post-cta post-cta--banner" aria-label="Apostila para revisar as disciplinas do IBGE">
+  <div>
+    <span class="post-cta-kicker">MATERIAL DIGITAL · PDF</span>
+    <p class="post-cta-title">Revise as disciplinas com questões comentadas</p>
+    <p class="post-cta-text">Teoria e exercícios de Português, Matemática e Conhecimentos Técnicos.</p>
+  </div>
+  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-contextual">Conhecer por R$ 14,90</a>
+</aside>
 
 ## Perguntas frequentes sobre o IBGE 2026
 

@@ -147,11 +147,11 @@ const breadcrumbSchema = {
         {quiz && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
         {showCaktoOffer && (
           <div class="prose">
-            <aside class="post-cta" aria-label="Apostila do IBGE para Recenseador">
-              <p class="post-cta-title">Um apoio para seguir com sua revisão</p>
-              <p class="post-cta-text">PDF com teoria, exemplos resolvidos e 100 questões comentadas.</p>
-              <a href={IBGE_CHECKOUT_URL} data-cakto-checkout="ibge-recenseador" data-cakto-placement={slug + '-final'}>
-                Conhecer a apostila por {IBGE_PRICE}
+            <aside class="post-cta post-cta--banner" aria-label="Apostila do IBGE para Recenseador">
+              <span class="post-cta-kicker">REVISÃO EM PDF</span>
+              <p class="post-cta-title">Veja se este material combina com seu plano de estudos</p><p class="post-cta-text">Teoria, exemplos resolvidos e 100 questões comentadas.</p>
+              <a href={IBGE_CHECKOUT_URL} class="post-cta-button" data-cakto-checkout="ibge-recenseador" data-cakto-placement={slug + '-final'}>
+                Conhecer por {IBGE_PRICE}
               </a>
             </aside>
           </div>
