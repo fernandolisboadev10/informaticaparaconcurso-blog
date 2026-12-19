@@ -17,6 +17,14 @@ related:
 
 O **concurso IBGE 2026 para recenseador** oferece 27.279 vagas temporárias para o **12º Censo Agropecuário, Florestal e Aquícola**. O Edital nº 03/2026 exige ensino fundamental completo e prevê prova em **31 de janeiro de 2027**, organizada pela Fundação Cesgranrio.
 
+<aside class="post-cta post-cta--banner" aria-label="Apostila IBGE Recenseador 2026">
+  <div>
+    <p class="post-cta-title">Um material de apoio para organizar seus estudos</p>
+    <p class="post-cta-text">PDF com teoria, exemplos resolvidos e 100 questões comentadas para Recenseador.</p>
+  </div>
+  <a class="post-cta-button" href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-banner">Conhecer a apostila</a>
+</aside>
+
 O período regular de inscrições previsto no edital foi de **6 a 25 de novembro**. Para quem fez a inscrição sem pedir isenção, o prazo de pagamento indicado é **27 de novembro**. A remuneração mensal tem uma parcela fixa de **R$ 1.741** e uma parcela variável de até **R$ 2.629**, conforme a produção. [Cronograma e regras do Edital nº 03/2026](https://ftp.ibge.gov.br/edital/PSS_Censo_Agro/2026_03/EDITAL_03_2026_PSS_RECENSEADOR_IBGE.pdf)
 
 ## Concurso IBGE 2026: resumo do edital
@@ -153,6 +161,8 @@ O cronograma está no Anexo IV. Consulte os comunicados da organizadora para aco
 - Para evitar eliminação por nota, faça **pelo menos 18 dos 60 pontos e ao menos um ponto em cada disciplina**. A classificação depende da pontuação dos candidatos na área de trabalho e na modalidade de concorrência.
 
 Para conferir as matérias do Anexo III e fazer exercícios, acesse o [conteúdo programático do IBGE Recenseador 2026 com 30 questões comentadas](/conteudo-programatico-ibge-recenseador-2026/).
+
+Para revisar Português, Matemática e Conhecimentos Técnicos com exercícios comentados, <a href="https://pay.cakto.com.br/d4b5r2g_1503457" data-cakto-checkout="ibge-recenseador" data-cakto-placement="concurso-ibge-contextual">veja o conteúdo da apostila digital</a>.
 
 ## Perguntas frequentes sobre o IBGE 2026
 

@@ -1,0 +1,21 @@
+<script>
+  declare const gtag: (...args: unknown[]) => void;
+
+  function trackCheckout(event: MouseEvent) {
+    if (!(event.target instanceof Element)) return;
+
+    const link = event.target.closest<HTMLAnchorElement>('a[data-cakto-checkout]');
+    if (!link || typeof gtag !== 'function') return;
+
+    gtag('event', 'cakto_checkout_click', {
+      product_id: link.dataset.caktoCheckout,
+      placement: link.dataset.caktoPlacement,
+      link_url: link.href,
+    });
+  }
+
+  document.addEventListener('click', trackCheckout);
+  document.addEventListener('auxclick', (event) => {
+    if (event.button === 1) trackCheckout(event);
+  });
+</script>

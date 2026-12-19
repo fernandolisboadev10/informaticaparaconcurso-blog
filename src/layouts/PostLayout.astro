@@ -31,11 +31,12 @@ interface Props {
   next?: { slug: string; title: string };
   headings?: MarkdownHeading[];
 }
-const { title, seoTitle, description, category, date, updated, related, tags, readingTime, image, imageAlt, prev, next, headings = [] } = Astro.props;
+const { title, seoTitle, description, category, date, updated, related, tags, readingTime, image, imageAlt, slug, prev, next, headings = [] } = Astro.props;
 
 // Questões interativas ficam em src/data/quizzes/<slug>.json e são exibidas no final do artigo.
 const quiz = getArticleQuiz(Astro.props.slug);
 const story = (await getPublishedStories()).find(({ data }) => data.post === Astro.props.slug);
+const showCaktoOffer = slug === 'conteudo-programatico-ibge-recenseador-2026' || slug === 'concurso-ibge-2026';
 
 const formattedDate = date.toLocaleDateString('pt-BR', {
   day: '2-digit',
@@ -142,6 +143,17 @@ const breadcrumbSchema = {
         </div>
 
         {quiz && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
+        {showCaktoOffer && (
+          <div class="prose">
+            <aside class="post-cta" aria-label="Apostila do IBGE para Recenseador">
+              <p class="post-cta-title">Um apoio para seguir com sua revisão</p>
+              <p class="post-cta-text">PDF com teoria, exemplos resolvidos e 100 questões comentadas.</p>
+              <a href={IBGE_CHECKOUT_URL} data-cakto-checkout="ibge-recenseador" data-cakto-placement={slug + '-final'}>
+                Conhecer a apostila por {IBGE_PRICE}
+              </a>
+            </aside>
+          </div>
+        )}
 
         <AuthorBio />
 
@@ -150,6 +162,7 @@ const breadcrumbSchema = {
       </div>
     </article>
   </div>
+  {showCaktoOffer && <CaktoTracking />}
 </BaseLayout>
 
 <script>

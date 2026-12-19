@@ -227,6 +227,56 @@ img {
   font-size: 0.95em;
 }
 
+.prose .post-cta--banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0 32px;
+  padding: 20px 22px;
+  border: 1px solid #d7e2d9;
+  border-left: 3px solid #476d57;
+  border-radius: 12px;
+  background: #f1f5f0;
+}
+
+.prose .post-cta--banner .post-cta-title {
+  color: #25382d;
+  font-size: 1.06rem;
+}
+
+.prose .post-cta--banner .post-cta-text {
+  color: #58645b;
+}
+
+.prose .post-cta--banner .post-cta-button {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: #476d57;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.prose .post-cta--banner .post-cta-button:hover {
+  background: #355442;
+}
+
+.prose .post-cta--banner .post-cta-button:focus-visible {
+  outline: 3px solid #294233;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .prose .post-cta--banner {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+}
+
 .prose h2 {
   margin-top: 67px;
   margin-bottom: 17px;
