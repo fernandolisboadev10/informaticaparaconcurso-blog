@@ -1,6 +1,6 @@
 ---
 import CaktoTracking from '../../../src/components/CaktoTracking.astro';
-import { APOSTILA_CHECKOUT_URL, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_COVER, IBGE_CHECKOUT_URL, IBGE_PRICE } from '../data/apostila';
+import { APOSTILA_URL, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_COVER, IBGE_CHECKOUT_URL, IBGE_PRICE } from '../data/apostila';
 
 interface Props {
   slot: string;
@@ -23,7 +23,7 @@ const offer = isIbge ? {
   description: '206 páginas em PDF, cinco módulos e um comentário em cada questão. Estude no seu ritmo.',
   cover: APOSTILA_COVER,
   price: APOSTILA_PRICE,
-  href: APOSTILA_CHECKOUT_URL,
+  href: APOSTILA_URL,
 };
 ---
 <aside class:list={['apostila', variant]} data-banner={isIbge ? product : 'apostila'} data-slot={slot} aria-label={offer.label}>
@@ -32,7 +32,7 @@ const offer = isIbge ? {
     <div class="banner-meta"><p class="eyebrow">{offer.label}</p><span class="price" aria-hidden="true">{offer.price}</span></div>
     <p class="title">{offer.title}</p>
     <p class="text">{offer.description}</p>
-    <a class="btn" href={offer.href} data-banner-link data-cakto-checkout={product} data-cakto-placement={slot}><span class="label"><span class="lg">Quero a apostila por </span><span class="sm">Comprar por </span>{offer.price}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+    <a class="btn" href={offer.href} data-banner-link data-cakto-checkout={isIbge ? product : undefined} data-cakto-placement={isIbge ? slot : undefined}><span class="label"><span class="lg">Quero a apostila por </span><span class="sm">Comprar por </span>{offer.price}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
   </div>
 </aside>
 <CaktoTracking />

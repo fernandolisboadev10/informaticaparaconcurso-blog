@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/apostila",
+      "destination": "/apostilacebraspe",
+      "permanent": true
+    },
+    {
+      "source": "/apostila/",
+      "destination": "/apostilacebraspe",
+      "permanent": true
+    }
+  ]
+}
