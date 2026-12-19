@@ -1,0 +1,65 @@
+{
+  "title": "8 questões comentadas sobre a Lixeira do Windows",
+  "questions": [
+    {
+      "type": "mc",
+      "banca": "Estilo FGV",
+      "text": "No Explorador de Arquivos do Windows 11, Ana quer excluir um arquivo selecionado do disco local sem enviá-lo à Lixeira. Qual atalho realiza essa ação?",
+      "options": ["Ctrl + D", "Shift + Delete", "Ctrl + X", "Alt + Enter"],
+      "answer": "B",
+      "comment": "Shift + Delete exclui sem passar pela Lixeira. Ctrl + D equivale à exclusão comum no Explorador, Ctrl + X recorta e Alt + Enter abre as propriedades."
+    },
+    {
+      "type": "ce",
+      "banca": "Estilo Cebraspe",
+      "text": "No Explorador de Arquivos, usar Delete em um pendrive típico garante que o arquivo apareça na Lixeira do computador.",
+      "answer": "E",
+      "comment": "A exclusão de um arquivo de um pendrive típico geralmente pula a Lixeira local. O destino da exclusão depende da unidade, mesmo quando a tecla usada é Delete."
+    },
+    {
+      "type": "mc",
+      "banca": "Estilo FCC",
+      "text": "Um arquivo excluído da pasta Documentos ainda está na Lixeira do Windows. Ao escolher Restaurar para esse item, para onde ele volta?",
+      "options": ["Área de Trabalho", "Downloads", "Acesso Rápido", "Pasta Documentos de onde foi excluído"],
+      "answer": "D",
+      "comment": "A ação Restaurar devolve o item ao local de origem. A coluna Local original ajuda a identificar a pasta associada a cada item."
+    },
+    {
+      "type": "ce",
+      "banca": "Estilo Cebraspe",
+      "text": "Com a unidade configurada para enviar itens à Lixeira, um arquivo maior que o limite pode exigir uma confirmação de exclusão sem passar pela Lixeira.",
+      "answer": "C",
+      "comment": "O limite de armazenamento ainda vale para essa unidade. Se o arquivo for grande demais, o Windows pode oferecer a exclusão direta."
+    },
+    {
+      "type": "mc",
+      "banca": "Estilo FGV",
+      "text": "Luís excluiu um arquivo somente online do OneDrive pelo Explorador. Qual é o primeiro lugar para procurar uma cópia recuperável desse item?",
+      "options": ["Lixeira do OneDrive na web", "Histórico do Explorador", "Lixeira local do Windows", "Pasta de Downloads"],
+      "answer": "A",
+      "comment": "Um item somente online, quando excluído, pode ser restaurado pela Lixeira do OneDrive. Ele não é enviado à Lixeira local do Windows."
+    },
+    {
+      "type": "ce",
+      "banca": "Estilo Cebraspe",
+      "text": "Se um arquivo foi excluído com Shift + Delete, ainda é possível recuperar uma cópia dele a partir de um backup anterior que o contenha.",
+      "answer": "C",
+      "comment": "O atalho pula a Lixeira do Windows. Um backup anterior é uma cópia separada e pode ser usado para recuperar o arquivo."
+    },
+    {
+      "type": "mc",
+      "banca": "Estilo FCC",
+      "text": "Há cinco itens na Lixeira. João quer eliminar um deles e deixar os outros quatro disponíveis para restauração. Qual ação resolve?",
+      "options": ["Esvaziar Lixeira", "Restaurar todos os itens", "Selecionar somente o item e escolher Excluir", "Selecionar somente o item e escolher Restaurar"],
+      "answer": "C",
+      "comment": "Excluir o item selecionado remove apenas esse item da Lixeira. Esvaziar Lixeira removeria os cinco."
+    },
+    {
+      "type": "ce",
+      "banca": "Estilo Cebraspe",
+      "text": "No OneDrive, a ação Liberar espaço em um arquivo sincronizado pode remover a cópia baixada do computador e manter o arquivo na nuvem.",
+      "answer": "C",
+      "comment": "Liberar espaço faz o item voltar à condição de somente online. Já Excluir remove o item do OneDrive e o envia à lixeira correspondente."
+    }
+  ]
+}
