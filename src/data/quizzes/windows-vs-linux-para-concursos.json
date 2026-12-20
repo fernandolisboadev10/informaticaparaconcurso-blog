@@ -160,6 +160,7 @@
   {
    "banca": "",
    "type": "mc",
+   "informatics": false,
    "text": "Assinale a alternativa que indica corretamente quem fundou a empresa responsável pelo desenvolvimento do Windows:",
    "options": [
     "Steve Jobs e Steve Wozniak",

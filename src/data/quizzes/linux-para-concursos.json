@@ -67,6 +67,7 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": false,
    "text": "No Linux, temas como permissões, grupos, compactação e manipulação de arquivos costumam aparecer em questões de concurso.",
    "answer": "C",
    "comment": "São os temas clássicos e recorrentes em provas da Cebraspe e de outras bancas."

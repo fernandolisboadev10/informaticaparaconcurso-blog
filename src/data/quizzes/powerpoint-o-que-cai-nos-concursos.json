@@ -66,6 +66,7 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": false,
    "text": "Em provas de concursos, o conteúdo de PowerPoint costuma cobrar mais conceitos básicos e atalhos do que recursos avançados de edição.",
    "answer": "C",
    "comment": "As bancas priorizam fundamentos, atalhos e interpretação de funções."

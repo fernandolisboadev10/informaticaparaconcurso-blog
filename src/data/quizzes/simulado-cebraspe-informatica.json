@@ -531,6 +531,7 @@
       "banca": "Nível superior",
       "module": "Evidência digital e cadeia de custódia",
       "type": "mc",
+      "informatics": false,
       "text": "Segundo o Código de Processo Penal (arts. 158-A a 158-F), a cadeia de custódia é:",
       "options": [
         "o documento que autoriza a quebra de sigilo de dados do investigado.",
@@ -546,6 +547,7 @@
       "banca": "Nível superior",
       "module": "Evidência digital e cadeia de custódia",
       "type": "mc",
+      "informatics": false,
       "text": "A sequência correta das etapas da cadeia de custódia previstas no Código de Processo Penal é:",
       "options": [
         "reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
@@ -606,6 +608,7 @@
       "banca": "Nível superior",
       "module": "LGPD",
       "type": "mc",
+      "informatics": false,
       "text": "De acordo com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018), é considerado dado pessoal sensível:",
       "options": [
         "o nome completo de uma pessoa.",
@@ -621,6 +624,7 @@
       "banca": "Nível superior",
       "module": "LGPD",
       "type": "mc",
+      "informatics": false,
       "text": "Na LGPD, a pessoa natural ou jurídica a quem competem as decisões referentes ao tratamento dos dados pessoais é o:",
       "options": [
         "controlador.",
@@ -636,6 +640,7 @@
       "banca": "Nível superior",
       "module": "LGPD",
       "type": "mc",
+      "informatics": false,
       "text": "Na LGPD, o canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD) é exercido pelo:",
       "options": [
         "operador.",
@@ -651,6 +656,7 @@
       "banca": "Nível superior",
       "module": "LGPD",
       "type": "mc",
+      "informatics": false,
       "text": "Segundo a LGPD, o tratamento de dados pessoais realizado exclusivamente para fins de segurança pública e de investigação e repressão de infrações penais:",
       "options": [
         "submete-se integralmente à LGPD, sem nenhuma exceção.",

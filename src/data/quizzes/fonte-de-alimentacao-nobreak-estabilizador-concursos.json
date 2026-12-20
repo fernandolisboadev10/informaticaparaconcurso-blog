@@ -36,6 +36,7 @@
   },
   {
    "type": "mc",
+   "informatics": false,
    "text": "Um equipamento precisa de proteção contra picos breves de tensão. Qual função deve constar nas especificações do dispositivo escolhido?",
    "options": [
     "Aumento do número de tomadas disponíveis.",
@@ -50,12 +51,14 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": false,
    "text": "É possível concluir que uma régua protege contra surtos apenas por ela ter um interruptor e várias tomadas.",
    "answer": "E",
    "comment": "O interruptor e as tomadas são recursos de distribuição e acionamento. A proteção contra surtos precisa estar indicada nas especificações do produto."
   },
   {
    "type": "mc",
+   "informatics": false,
    "text": "Qual alternativa associa corretamente as unidades usadas para especificar tensão, corrente elétrica e potência, nessa ordem?",
    "options": [
     "Volts (V), amperes (A) e watts (W).",
