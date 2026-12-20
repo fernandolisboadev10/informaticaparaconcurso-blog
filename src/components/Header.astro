@@ -217,6 +217,7 @@ const currentHref = Astro.url.pathname;
   }
 
   .nav a {
+    position: relative;
     display: inline-flex;
     align-items: center;
     min-height: 44px;
@@ -224,7 +225,7 @@ const currentHref = Astro.url.pathname;
     border-radius: 10px;
     text-decoration: none;
     font-family: var(--font-body);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 13px;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -232,9 +233,15 @@ const currentHref = Astro.url.pathname;
     white-space: nowrap;
   }
 
-  .nav a:hover {
-    color: var(--ink-strong);
-    background: var(--surface-2);
+  .nav a::after {
+    content: '';
+    position: absolute;
+    inset: auto 11px 6px;
+    height: 2px;
+    border-radius: 1px;
+    background: var(--violet);
+    transform: scaleX(0);
+    transition: transform 180ms ease;
   }
 
   .nav a.active {
@@ -392,7 +399,7 @@ const currentHref = Astro.url.pathname;
   .mobile-nav a {
     text-decoration: none;
     font-family: var(--font-body);
-    font-weight: 600;
+    font-weight: 700;
     font-size: 0.9rem;
     color: var(--ink-soft);
     padding: 14px 24px;
@@ -402,6 +409,34 @@ const currentHref = Astro.url.pathname;
   .mobile-nav a.active {
     color: var(--ink-strong);
     background: color-mix(in srgb, var(--violet) 14%, var(--bg));
+  }
+
+  :is(.nav, .mobile-nav) a {
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  :is(.nav, .mobile-nav) a:focus-visible {
+    color: var(--ink-strong);
+    outline: 2px solid var(--violet);
+    outline-offset: -2px;
+  }
+
+  @media (hover: hover) {
+    :is(.nav, .mobile-nav) a:hover {
+      color: var(--ink-strong);
+      background-color: color-mix(in srgb, var(--violet) 24%, var(--bg));
+    }
+
+    .nav a:hover::after {
+      transform: scaleX(1);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    :is(.nav, .mobile-nav) a,
+    .nav a::after {
+      transition: none;
+    }
   }
 
   @media (max-width: 1260px) {
