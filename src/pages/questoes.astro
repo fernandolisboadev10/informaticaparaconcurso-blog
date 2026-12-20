@@ -61,42 +61,41 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   title="Questões comentadas de Informática para concursos"
   description={`Treine Informática para concursos com um bloco de ${blockSize} questões comentadas. Escolha a matéria e confira o gabarito após cada resposta.`}
 >
-  <div class="page">
-    <div class="intro">
+  <div class="questions-page">
+    <header class="intro">
       <div class="intro-text">
+        <a class="back" href="/#materias">← Voltar às matérias</a>
         <h1>Questões comentadas</h1>
-        <p>Faça um treino rápido com {blockSize} questões comentadas. Cada resposta aponta uma aula para revisar.</p>
+        <p>Treine Informática em rodadas de {blockSize} questões e revise a aula após cada resposta.</p>
       </div>
-      <a class="back" href="/#materias">← Voltar às matérias</a>
-    </div>
+      <a class="continue-practice" href={QUESTOES_URL}>Acessar o Gerador de Questões <span aria-hidden="true">↗</span></a>
+    </header>
 
     <div class="filters" role="group" aria-label="Matéria">
-      <button type="button" class="chip is-on" data-materia="">Todas</button>
+      <span class="filter-label" aria-hidden="true">Matéria</span>
+      <button type="button" class="chip" aria-pressed="true" data-materia="">Todas</button>
       {subjects.map((s) => (
-        <button type="button" class="chip" data-materia={s.name}>{s.name}</button>
+        <button type="button" class="chip" aria-pressed="false" data-materia={s.name}>{s.name}</button>
       ))}
     </div>
 
     <div class="layout" id="player" hidden>
       <section class="main" aria-labelledby="q-title">
-        <div>
+        <article class="card">
           <div class="progress-meta">
             <span id="q-title">Questão <strong id="q-num">1</strong> de <span id="q-total">{blockSize}</span></span>
-            <span><span id="q-answered">0</span> respondidas</span>
+            <span class="question-count">Respondidas <strong id="q-answered">0</strong></span>
           </div>
           <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax={blockSize} aria-valuenow="0" aria-label="Progresso" id="q-progress">
             <div class="progress-fill" id="q-fill"></div>
           </div>
-        </div>
-
-        <article class="card">
           <div class="tags">
             <span class="tag tag-cat" id="q-cat"></span>
             <span class="tag" id="q-kind"></span>
           </div>
-          <p class="q-text" id="q-text"></p>
+          <h2 class="q-text" id="q-text" tabindex="-1"></h2>
           <div class="options" id="q-options"></div>
-          <div class="feedback" id="q-feedback" role="status" aria-live="polite" hidden>
+          <div class="feedback" id="q-feedback" role="group" aria-labelledby="q-verdict" tabindex="-1" hidden>
             <p class="verdict" id="q-verdict"></p>
             <p class="small-label">Comentário</p>
             <p class="comment" id="q-comment"></p>
@@ -111,25 +110,29 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
         <section id="q-complete" class="panel" aria-labelledby="q-summary" hidden>
           <h2 id="q-summary" aria-live="polite"></h2>
           <p>Quer continuar praticando? Encontre mais questões no Gerador.</p>
-          <a class="continue-practice" href={QUESTOES_URL}>
-            Responder mais questões
-            <svg class="continue-arrow" width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true" focusable="false">
-              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </a>
+          <a class="continue-practice" href={QUESTOES_URL}>Responder mais questões <span aria-hidden="true">↗</span></a>
         </section>
       </section>
 
       <aside class="side">
+        <section class="panel panel-score" aria-labelledby="s-title">
+          <h2 id="s-title">Seu desempenho</h2>
+          <p class="score"><span id="s-percent">—</span> <span class="score-caption">de acerto</span></p>
+          <p class="score-detail" id="s-detail">Responda para ver sua taxa de acerto.</p>
+          <div class="score-bar" aria-hidden="true">
+            <span class="score-correct" id="s-correct-bar"></span>
+            <span class="score-incorrect" id="s-incorrect-bar"></span>
+          </div>
+          <ul class="score-key">
+            <li><span class="score-key-mark correct" aria-hidden="true"></span>Acertos <strong id="s-ok">0</strong></li>
+            <li><span class="score-key-mark incorrect" aria-hidden="true"></span>Erros <strong id="s-errors">0</strong></li>
+            <li><span class="score-key-mark pending" aria-hidden="true"></span>Pendentes <strong id="s-pending">{blockSize}</strong></li>
+          </ul>
+        </section>
         <div class="panel">
-          <h2>Questões</h2>
+          <h2>Navegar pelas questões</h2>
           <div class="grid" id="q-grid"></div>
-          <p class="legend">✓ acertou · ✗ errou · número simples: ainda não respondida</p>
-        </div>
-        <div class="panel panel-score">
-          <h2>Seu desempenho</h2>
-          <p class="score"><span id="s-ok">0</span><span class="score-of"> / <span id="s-done">0</span></span></p>
-          <p class="legend">acertos entre as questões respondidas</p>
+          <p class="legend">✓ Acerto · ✗ Erro · Sem marca: pendente</p>
         </div>
       </aside>
     </div>
@@ -154,7 +157,9 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     cat: $('q-cat'), kind: $('q-kind'), text: $('q-text'), options: $('q-options'),
     feedback: $('q-feedback'), verdict: $('q-verdict'), comment: $('q-comment'), lesson: $('q-lesson') as HTMLAnchorElement,
     prev: $<HTMLButtonElement>('btn-prev'), next: $<HTMLButtonElement>('btn-next'), grid: $('q-grid'),
-    ok: $('s-ok'), done: $('s-done'), complete: $('q-complete'), summary: $('q-summary'),
+    ok: $('s-ok'), errors: $('s-errors'), pending: $('s-pending'), percent: $('s-percent'), detail: $('s-detail'),
+    correctBar: $('s-correct-bar'), incorrectBar: $('s-incorrect-bar'),
+    complete: $('q-complete'), summary: $('q-summary'),
   };
   const chips = Array.from(document.querySelectorAll<HTMLButtonElement>('.chip'));
 
@@ -225,6 +230,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
           if (answers[idx] !== undefined) return;
           answers[idx] = i;
           render();
+          els.feedback.focus();
         });
         return btn;
       }),
@@ -234,7 +240,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     if (answered) {
       const ok = chosen === right;
       els.verdict.textContent = ok ? 'Você acertou.' : 'Você errou. Leia o comentário.';
-      els.verdict.className = 'verdict' + (ok ? ' ok' : '');
+      els.feedback.dataset.result = ok ? 'correct' : 'incorrect';
       els.comment.textContent = q[5] || `Gabarito: ${labels(q)[right]}.`;
       els.lesson.textContent = `Revisar a aula: ${lesson.title} →`;
       els.lesson.href = lesson.href;
@@ -260,20 +266,29 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
         btn.addEventListener('click', () => {
           idx = i;
           render();
+          els.text.focus();
         });
         return btn;
       }),
     );
 
+    const errorCount = doneCount - okCount;
     els.ok.textContent = String(okCount);
-    els.done.textContent = String(doneCount);
+    els.errors.textContent = String(errorCount);
+    els.pending.textContent = String(block.length - doneCount);
+    els.percent.textContent = doneCount ? `${Math.round(okCount / doneCount * 100)}%` : '—';
+    els.detail.textContent = doneCount
+      ? `${okCount} de ${doneCount} ${doneCount === 1 ? 'resposta correta' : 'respostas corretas'}`
+      : 'Responda para ver sua taxa de acerto.';
+    els.correctBar.style.width = `${okCount / block.length * 100}%`;
+    els.incorrectBar.style.width = `${errorCount / block.length * 100}%`;
     els.complete.hidden = doneCount !== block.length;
     els.summary.textContent = els.complete.hidden ? '' : `Treino concluído. Você acertou ${okCount} de ${block.length}.`;
   }
 
   function setMateria(name: string, updateUrl = true) {
     materia = name;
-    chips.forEach((c) => c.classList.toggle('is-on', (c.dataset.materia || '') === name));
+    chips.forEach((c) => c.setAttribute('aria-pressed', String((c.dataset.materia || '') === name)));
     if (updateUrl) {
       const url = new URL(location.href);
       if (name) url.searchParams.set('materia', name);
@@ -287,10 +302,12 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   els.prev.addEventListener('click', () => {
     idx = Math.max(0, idx - 1);
     render();
+    els.text.focus();
   });
   els.next.addEventListener('click', () => {
     idx = Math.min(block.length - 1, idx + 1);
     render();
+    els.text.focus();
   });
 
   player.hidden = false;
@@ -299,556 +316,624 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 </script>
 
 <style is:global>
-  .page {
+  .questions-page {
+    --practice-navy: #131d3f;
+    --practice-indigo: #33267f;
+    --practice-lavender: #d7dcff;
+    --practice-yellow: #fbe081;
+    --practice-mint: #67e2b4;
+    --practice-orange: #ffb086;
     max-width: 1180px;
     margin-inline: auto;
     padding: 32px 24px 72px;
   }
 
-  .page .intro {
+  .questions-page [hidden] {
+    display: none !important;
+  }
+
+  .questions-page :is(a, button) {
+    touch-action: manipulation;
+  }
+
+  .questions-page :is(a, button, [tabindex]):focus-visible {
+    outline: 3px solid var(--violet);
+    outline-offset: 3px;
+  }
+
+  .questions-page .intro {
+    position: relative;
+    isolation: isolate;
     display: flex;
-    flex-wrap: wrap;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 16px;
-    margin-bottom: 20px;
-  }
-
-  .page .intro-text {
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .page h1 {
-    font-size: clamp(1.875rem, 4vw, 2.625rem);
-    font-weight: 800;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-  }
-
-  .page .intro-text p {
-    margin: 0;
-    color: var(--ink-soft);
-  }
-
-
-  .page .back {
-    display: inline-flex;
-    align-items: center;
-    min-height: 44px;
-    font-weight: 600;
-    color: var(--violet);
-    text-decoration: none;
-  }
-
-  .page .back:hover {
-    color: var(--ink-strong);
-  }
-
-  .page .filters {
-    display: flex;
     flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 28px;
-  }
-
-  .page .chip {
-    min-height: 44px;
-    padding: 0 16px;
-    border-radius: 999px;
-    border: 1px solid var(--line-strong);
-    background: transparent;
-    color: var(--ink);
-    font-family: var(--font-body);
-    font-weight: 600;
-    font-size: 0.875rem;
-    cursor: pointer;
-  }
-
-  .page .chip:hover {
-    background: var(--surface-2);
-    border-color: var(--line-hover);
-  }
-
-  .page .chip.is-on {
-    background: color-mix(in srgb, var(--violet) 18%, var(--bg));
-    border-color: var(--violet);
-    color: var(--ink-strong);
-  }
-
-  .page .layout {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 32px;
-    align-items: flex-start;
-  }
-
-  .page .layout[hidden] {
-    display: none;
-  }
-
-  .page .main {
-    flex: 999 1 560px;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-  }
-
-  .page .progress-meta {
-    display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 8px;
-    font-size: 0.875rem;
-    color: var(--ink-soft);
-  }
-
-  .page .progress-meta strong {
-    color: var(--ink-strong);
-    font-family: var(--font-mono);
-  }
-
-  .page .progress {
-    height: 6px;
-    border-radius: 999px;
-    background: var(--surface-2);
-    overflow: hidden;
-  }
-
-  .page .progress-fill {
-    height: 100%;
-    width: 0;
-    background: var(--cta);
-    border-radius: 999px;
-  }
-
-  .page .card {
-    display: flex;
-    flex-direction: column;
     gap: 24px;
-    padding: 32px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 18px;
+    overflow: hidden;
+    padding: clamp(24px, 4vw, 40px);
+    border: 1px solid #6974cc50;
+    border-radius: 24px;
+    background: linear-gradient(115deg, var(--practice-navy) 35%, var(--practice-indigo));
+    color: white;
   }
 
-  .page .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+  .questions-page .intro::before {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-image: linear-gradient(#b6bfff25 1px, transparent 1px),
+      linear-gradient(90deg, #b6bfff25 1px, transparent 1px);
+    background-size: 23px 23px;
+    mask-image: linear-gradient(105deg, transparent 42%, black);
+    content: '';
   }
 
-  .page .tag {
-    padding: 3px 12px;
-    border-radius: 999px;
-    border: 1px solid var(--line-strong);
-    font-size: 0.75rem;
-    font-weight: 600;
-    color: var(--ink-soft);
-  }
-
-  .page .tag-cat {
-    border-color: color-mix(in srgb, var(--violet) 40%, transparent);
-    color: var(--violet);
-    font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .page .q-text {
-    margin: 0;
-    font-size: 1.25rem;
-    line-height: 1.7;
-    color: var(--ink-strong);
-    text-wrap: pretty;
-  }
-
-  .page .options {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-  }
-
-  .page .opt {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    width: 100%;
-    min-height: 56px;
-    padding: 12px 18px;
-    text-align: left;
-    border-radius: 12px;
-    border: 2px solid var(--line-strong);
-    background: var(--bg);
-    color: var(--ink-strong);
-    font-family: var(--font-body);
-    font-size: 1.0625rem;
-    line-height: 1.45;
-    cursor: pointer;
-  }
-
-  .page .opt:not(:disabled):hover {
-    background: var(--surface-2);
-    border-color: var(--line-hover);
-  }
-
-  .page .opt:disabled {
-    cursor: default;
-  }
-
-  .page .opt-badge {
-    flex: none;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    width: 32px;
-    height: 32px;
-    border-radius: 8px;
-    background: var(--surface-2);
-    color: var(--ink);
-    font-family: var(--font-mono);
-    font-weight: 700;
-    font-size: 0.9375rem;
-  }
-
-  .page .opt-label {
-    flex: 1;
-  }
-
-  .page .opt-status {
-    flex: none;
-    font-size: 0.8125rem;
-    font-weight: 700;
-  }
-
-  .page .opt.is-right {
-    border-color: var(--ok);
-    background: color-mix(in srgb, var(--ok) 12%, transparent);
-  }
-
-  .page .opt.is-right .opt-status {
-    color: var(--ok);
-  }
-
-  .page .opt.is-wrong {
-    border-color: var(--bad);
-    background: color-mix(in srgb, var(--bad) 12%, transparent);
-  }
-
-  .page .opt.is-wrong .opt-status {
-    color: var(--bad);
-  }
-
-  .page .feedback {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding-top: 24px;
-    border-top: 1px solid var(--line);
-  }
-
-  .page .feedback[hidden] {
-    display: none;
-  }
-
-  .page .verdict {
-    margin: 0;
-    font-family: var(--font-display);
+  .questions-page .intro h1 {
+    margin: 10px 0 8px;
+    color: white;
+    font-size: clamp(2rem, 4.4vw, 3.25rem);
     font-weight: 800;
-    font-size: 1.25rem;
-    color: var(--bad);
+    line-height: 1.07;
+    letter-spacing: -0.045em;
+    text-wrap: balance;
   }
 
-  .page .verdict.ok {
-    color: var(--ok);
-  }
-
-  .page .small-label {
+  .questions-page .intro p {
+    max-width: 49ch;
     margin: 0;
-    font-size: 0.75rem;
-    font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink-soft);
+    color: var(--practice-lavender);
   }
 
-  .page .comment {
-    margin: 0;
-    font-size: 1.0625rem;
-    line-height: 1.75;
-    color: var(--ink);
-    text-wrap: pretty;
-  }
-
-  .page .lesson {
+  .questions-page .back {
     display: inline-flex;
     align-items: center;
-    min-height: 44px;
-    font-weight: 600;
-    color: var(--violet);
-    text-decoration: none;
-  }
-
-  .page .lesson:hover {
-    color: var(--ink-strong);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-  }
-
-  .page .nav-btns {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 12px;
-  }
-
-  .page .btn-ghost {
-    min-height: 52px;
-    padding: 0 24px;
-    border-radius: 12px;
-    border: 1px solid var(--line-strong);
-    background: transparent;
-    color: var(--ink-strong);
-    font-family: var(--font-body);
-    font-weight: 600;
-    font-size: 1rem;
-    cursor: pointer;
-  }
-
-  .page .btn-ghost:hover:not(:disabled) {
-    background: var(--surface-2);
-    border-color: var(--line-hover);
-  }
-
-  .page .btn-ghost:disabled {
-    opacity: 0.4;
-    cursor: default;
-  }
-
-  .page .btn-next {
-    min-height: 52px;
-    padding: 0 28px;
-    border-radius: 12px;
-    border: 0;
-    background: var(--surface-2);
-    color: var(--ink-soft);
-    font-family: var(--font-display);
-    font-weight: 800;
-    font-size: 1.0625rem;
-    cursor: pointer;
-  }
-
-  .page .btn-next.is-ready {
-    background: var(--cta);
-    color: var(--cta-ink);
-  }
-
-  .page .btn-next.is-ready:hover {
-    filter: brightness(1.08);
-  }
-
-  .page .btn-next:disabled {
-    cursor: default;
-  }
-
-  .page .side {
-    flex: 1 1 280px;
-    max-width: 340px;
-    min-width: 260px;
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-  }
-
-  .page .panel {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding: 20px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-  }
-
-  .page .panel h2 {
+    min-height: 28px;
+    color: var(--practice-lavender);
     font-size: 0.875rem;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--violet);
+    text-underline-offset: 4px;
   }
 
-  .page .grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 8px;
+  .questions-page .back:hover {
+    color: white;
   }
 
-  .page .nbtn {
-    min-height: 48px;
-    border-radius: 10px;
-    border: 2px solid var(--line-strong);
-    background: var(--bg);
-    color: var(--ink-strong);
-    font-family: var(--font-mono);
-    font-weight: 700;
-    font-size: 0.9375rem;
-    line-height: 1.1;
-    cursor: pointer;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .page .nbtn:hover {
-    border-color: var(--violet);
-  }
-
-  .page .nbtn.is-ok {
-    border-color: var(--ok);
-    background: color-mix(in srgb, var(--ok) 14%, transparent);
-  }
-
-  .page .nbtn.is-bad {
-    border-color: var(--bad);
-    background: color-mix(in srgb, var(--bad) 14%, transparent);
-  }
-
-  .page .nbtn.is-current {
-    border-color: var(--violet);
-  }
-
-  .page .nmark {
-    font-size: 0.6875rem;
-    min-height: 0.8em;
-  }
-
-  .page .nbtn.is-ok .nmark {
-    color: var(--ok);
-  }
-
-  .page .nbtn.is-bad .nmark {
-    color: var(--bad);
-  }
-
-  .page .legend {
-    margin: 0;
-    font-size: 0.8125rem;
-    color: var(--ink-soft);
-  }
-
-  .page .score {
-    margin: 0;
-    font-family: var(--font-mono);
-    font-weight: 700;
-    font-size: 2.125rem;
-    line-height: 1.1;
-    color: var(--ink-strong);
-  }
-
-  .page .score-of {
-    font-size: 1.125rem;
-    color: var(--ink-soft);
-  }
-
-  .page #q-complete {
-    --practice-bg: #ffda44;
-    --practice-hover: #ffe36b;
-    gap: 12px;
-    padding: clamp(18px, 3vw, 26px);
-    border-color: #ffffff26;
-    background: #101c34;
-    box-shadow: 0 8px 26px #0002;
-    font-family: var(--f-inter, Arial), sans-serif;
-  }
-
-  .page #q-complete[hidden] { display: none; }
-
-  .page #q-summary {
-    margin: 0;
-    font-family: var(--font-display);
-    font-size: 1.3rem;
-    font-weight: 800;
-    line-height: 1.18;
-    letter-spacing: -0.035em;
-    text-transform: none;
-    color: #fff;
-  }
-
-  .page #q-complete p {
-    margin: 0 0 8px;
-    color: #bfcbe0;
-    font-size: 0.9375rem;
-    line-height: 1.75;
-  }
-
-  .page .continue-practice {
+  .questions-page .continue-practice {
     display: inline-flex;
-    align-self: flex-start;
     align-items: center;
     justify-content: center;
-    gap: 14px;
-    min-height: 50px;
-    padding: 12px 22px;
-    border-radius: 9px;
-    background: var(--practice-bg);
-    color: #182238;
-    box-shadow: inset 0 1px 0 #fff5, 0 4px 14px #0002;
-    font-size: 0.94rem;
-    font-weight: 700;
-    line-height: 1.4;
+    gap: 12px;
+    min-height: 48px;
+    align-self: flex-start;
+    padding: 10px 17px;
+    border-radius: 11px;
+    background: var(--practice-yellow);
+    color: #29203b;
+    font-weight: 800;
+    font-size: 0.9rem;
+    line-height: 1.35;
     text-align: center;
     text-decoration: none;
   }
 
-  .page .continue-practice:is(:hover, :focus-visible) {
-    background: var(--practice-hover);
-    box-shadow: inset 0 1px 0 #fff6, 0 7px 22px #ffda4438;
+  .questions-page .intro .continue-practice {
+    align-self: flex-end;
   }
 
-  .page .continue-practice:focus-visible {
-    outline: 3px solid var(--practice-bg);
-    outline-offset: 5px;
+  .questions-page .continue-practice span {
+    font-size: 1.2rem;
+    line-height: 1;
   }
 
-  .page .continue-arrow { flex: none; }
+  .questions-page .continue-practice:hover {
+    background: #fff1af;
+  }
+
+  .questions-page :is(.intro, #q-complete) a:focus-visible {
+    outline-color: var(--practice-yellow);
+  }
+
+  .questions-page .filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding-block: 20px;
+    margin-bottom: 4px;
+  }
+
+  .questions-page .filter-label {
+    margin-right: 4px;
+    color: var(--ink-soft);
+    font-size: 0.875rem;
+    font-weight: 700;
+  }
+
+  .questions-page .chip {
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink);
+    font: 700 0.875rem var(--font-body);
+    cursor: pointer;
+  }
+
+  .questions-page .chip:hover {
+    border-color: var(--violet);
+    background: var(--surface-2);
+  }
+
+  .questions-page .chip[aria-pressed='true'] {
+    border-color: #6152db;
+    background: #4b37bd;
+    color: #fff;
+  }
+
+  .questions-page .layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(250px, 306px);
+    align-items: start;
+    gap: 24px;
+  }
+
+  .questions-page :is(.main, .side) {
+    display: grid;
+    min-width: 0;
+    gap: 16px;
+  }
+
+  .questions-page :is(.card, .panel) {
+    min-width: 0;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    box-shadow: 0 12px 40px -28px #111e58a0;
+  }
+
+  .questions-page .card {
+    padding: clamp(17px, 3.2vw, 32px);
+    border-radius: 22px;
+  }
+
+  .questions-page .progress-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 12px;
+    align-items: center;
+    margin-bottom: 9px;
+    color: var(--ink-strong);
+    font-size: 0.9375rem;
+    font-weight: 700;
+  }
+
+  .questions-page .question-count {
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+  }
+
+  .questions-page .progress {
+    height: 7px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: var(--surface-2);
+  }
+
+  .questions-page .progress-fill {
+    width: 0;
+    height: 100%;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #7657ea, #3a7ff0);
+  }
+
+  .questions-page .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  .questions-page .tag {
+    padding: 4px 10px;
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    color: var(--ink-soft);
+    font-size: 0.75rem;
+    font-weight: 700;
+  }
+
+  .questions-page .tag-cat {
+    border-color: transparent;
+    background: color-mix(in srgb, var(--violet) 13%, var(--surface));
+    color: var(--violet);
+  }
+
+  .questions-page .q-text {
+    margin: 14px 0 20px;
+    scroll-margin-top: 96px;
+    color: var(--ink-strong);
+    font-family: var(--font-body);
+    font-size: clamp(1.125rem, 2vw, 1.38rem);
+    font-weight: 700;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+    text-wrap: pretty;
+  }
+
+  .questions-page .options {
+    display: grid;
+    gap: 9px;
+  }
+
+  .questions-page .opt {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+    gap: 11px;
+    width: 100%;
+    min-height: 54px;
+    padding: 9px 13px;
+    border: 1px solid var(--line-strong);
+    border-radius: 12px;
+    background: var(--bg);
+    color: var(--ink-strong);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.45;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .questions-page .opt:has(.opt-status:not(:empty)) {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+
+  .questions-page .opt:not(:disabled):hover {
+    border-color: var(--violet);
+    background: color-mix(in srgb, var(--violet) 9%, var(--surface));
+  }
+
+  .questions-page .opt:disabled {
+    cursor: default;
+  }
+
+  .questions-page .opt-badge {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: var(--surface-2);
+    color: var(--ink-strong);
+    font: 700 0.875rem var(--font-mono);
+  }
+
+  .questions-page .opt-label {
+    overflow-wrap: anywhere;
+  }
+
+  .questions-page .opt-status {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--result-color);
+  }
+
+  .questions-page .opt-status:empty {
+    display: none;
+  }
+
+  .questions-page :is(.is-right, .is-ok, [data-result='correct']) {
+    --result-color: var(--ok);
+  }
+
+  .questions-page :is(.is-wrong, .is-bad, [data-result='incorrect']) {
+    --result-color: var(--bad);
+  }
+
+  .questions-page :is(.opt, .nbtn):is(.is-right, .is-wrong, .is-ok, .is-bad) {
+    border-color: color-mix(in srgb, var(--result-color) 70%, var(--surface));
+    background: color-mix(in srgb, var(--result-color) 11%, var(--surface));
+  }
+
+  .questions-page :is(.is-right, .is-wrong) .opt-badge {
+    background: color-mix(in srgb, var(--result-color) 17%, var(--surface));
+    color: var(--result-color);
+  }
+
+  .questions-page .feedback {
+    display: grid;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid var(--line);
+    border-inline-start: 4px solid var(--result-color);
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--result-color) 7%, var(--surface));
+    scroll-margin-top: 96px;
+  }
+
+  .questions-page .verdict {
+    margin: 0;
+    color: var(--result-color);
+    font-size: 1.1rem;
+    font-weight: 800;
+  }
+
+  .questions-page .small-label {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+    font-weight: 700;
+  }
+
+  .questions-page .comment {
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .questions-page .lesson {
+    justify-self: start;
+    padding-block: 8px;
+    color: var(--violet);
+    font-weight: 700;
+    text-underline-offset: 3px;
+    overflow-wrap: anywhere;
+  }
+
+  .questions-page .nav-btns {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .questions-page :is(.btn-ghost, .btn-next) {
+    min-height: 48px;
+    padding: 8px 16px;
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--ink-strong);
+    font: 700 0.9375rem var(--font-body);
+    cursor: pointer;
+  }
+
+  .questions-page :is(.btn-ghost, .btn-next):hover:not(:disabled) {
+    background: var(--surface-2);
+  }
+
+  .questions-page .btn-next.is-ready {
+    border-color: transparent;
+    background: #4b37bd;
+    color: white;
+  }
+
+  .questions-page .btn-next.is-ready:hover {
+    background: #3b299e;
+  }
+
+  .questions-page :is(.btn-ghost, .btn-next):disabled {
+    opacity: 0.55;
+    cursor: default;
+  }
+
+  .questions-page .panel {
+    display: grid;
+    gap: 12px;
+    padding: clamp(16px, 2vw, 22px);
+    border-radius: 18px;
+  }
+
+  .questions-page .panel h2 {
+    margin: 0;
+    color: var(--ink-strong);
+    font-size: 1rem;
+    font-weight: 800;
+  }
+
+  .questions-page :is(.panel-score, #q-complete) {
+    background: var(--practice-navy);
+    border-color: #6974cc50;
+    color: var(--practice-lavender);
+  }
+
+  .questions-page :is(.panel-score, #q-complete) h2 {
+    color: white;
+  }
+
+  .questions-page .score {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 7px;
+    margin: 0;
+    color: white;
+    font: 800 2.8rem/1 var(--font-display);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.045em;
+  }
+
+  .questions-page .score-caption {
+    color: var(--practice-lavender);
+    font: 700 0.875rem var(--font-body);
+    letter-spacing: normal;
+  }
+
+  .questions-page .score-detail {
+    margin: 0;
+    font-size: 0.8125rem;
+  }
+
+  .questions-page .score-bar {
+    display: flex;
+    height: 10px;
+    overflow: hidden;
+    border-radius: 999px;
+    background: #485675;
+  }
+
+  .questions-page .score-bar span {
+    width: 0;
+    flex: none;
+  }
+
+  .questions-page :is(.score-correct, .score-key-mark.correct) {
+    background: var(--practice-mint);
+  }
+
+  .questions-page :is(.score-incorrect, .score-key-mark.incorrect) {
+    background: var(--practice-orange);
+  }
+
+  .questions-page .score-key-mark.pending {
+    background: #8999bf;
+  }
+
+  .questions-page .score-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.75rem;
+  }
+
+  .questions-page .score-key li {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .questions-page .score-key-mark {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+  }
+
+  .questions-page .grid {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .questions-page .nbtn {
+    display: grid;
+    place-content: center;
+    gap: 2px;
+    min-height: 46px;
+    padding: 4px 0;
+    border: 1px solid var(--line-strong);
+    border-radius: 9px;
+    background: var(--bg);
+    color: var(--ink-strong);
+    font: 700 0.875rem/1.1 var(--font-mono);
+    cursor: pointer;
+  }
+
+  .questions-page .nbtn:hover {
+    border-color: var(--violet);
+  }
+
+  .questions-page .nbtn.is-current {
+    box-shadow: inset 0 0 0 2px var(--violet);
+  }
+
+  .questions-page .nmark {
+    min-height: 0.8em;
+    color: var(--result-color);
+    font-size: 0.6875rem;
+  }
+
+  .questions-page :is(.legend, .nojs) {
+    margin: 0;
+    color: var(--ink-soft);
+    font-size: 0.8125rem;
+  }
+
+  .questions-page #q-summary {
+    font-size: 1.3rem;
+    letter-spacing: -0.025em;
+  }
+
+  .questions-page #q-complete p {
+    margin: 0;
+  }
+
+  .questions-page #q-complete .continue-practice {
+    justify-self: start;
+  }
 
   @media (prefers-reduced-motion: no-preference) {
-    .page #q-complete:not([hidden]) { animation: practice-reveal 360ms ease-out both; }
-    .page .continue-practice { transition: background-color 200ms ease, box-shadow 200ms ease, transform 200ms ease; }
-    .page .continue-practice:is(:hover, :focus-visible) { transform: translateY(-2px); }
-    .page .continue-arrow { transition: transform 200ms ease; }
-    .page .continue-practice:is(:hover, :focus-visible) .continue-arrow { transform: translateX(3px); }
-  }
-
-  @keyframes practice-reveal {
-    from { opacity: 0; transform: translateY(8px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  .page .nojs {
-    color: var(--ink-soft);
-  }
-
-  @media (max-width: 640px) {
-    .page .continue-practice {
-      align-self: stretch;
+    .questions-page :is(.progress-fill, .score-bar span) {
+      transition: width 240ms ease-out;
     }
 
-    .page .card {
-      padding: 22px 18px;
+    .questions-page :is(.chip, .opt, .continue-practice, .nbtn) {
+      transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+    }
+  }
+
+  @media (max-width: 820px) {
+    .questions-page .layout {
+      grid-template-columns: minmax(0, 1fr);
     }
 
-    .page .q-text {
-      font-size: 1.125rem;
+    .questions-page .side {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 540px) {
+    .questions-page {
+      padding: 14px 14px 48px;
     }
 
-    .page .side {
-      max-width: none;
+    .questions-page .intro {
+      gap: 12px;
+      padding: 17px 18px;
+      border-radius: 19px;
+    }
+
+    .questions-page .intro h1 {
+      margin-block: 6px;
+      font-size: clamp(1.75rem, 8vw, 2rem);
+    }
+
+    .questions-page .intro p {
+      font-size: 0.9375rem;
+      line-height: 1.45;
+    }
+
+    .questions-page .intro .continue-practice {
+      width: 100%;
+    }
+
+    .questions-page .filter-label {
       flex-basis: 100%;
+    }
+
+    .questions-page .filters {
+      gap: 6px;
+      padding-block: 14px;
+    }
+
+    .questions-page .chip {
+      padding-inline: 10px;
+    }
+
+    .questions-page .side {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    .questions-page .opt:has(.opt-status:not(:empty)) {
+      grid-template-columns: auto minmax(0, 1fr);
+      row-gap: 4px;
+    }
+
+    .questions-page .opt-status {
+      grid-column: 2;
     }
   }
 </style>
