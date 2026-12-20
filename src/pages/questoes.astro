@@ -5,14 +5,27 @@ import { categories } from '../data/categories';
 import { isPublished } from '../utils/posts';
 import { QUESTOES_URL } from '../../monetização/src/data/questoes';
 
-// Todas as questões comentadas do site (src/data/quizzes/<slug>.json), reunidas em um treino único.
+// As categorias de disciplina são de Informática. Concursos e Dicas também
+// têm simulados de outras matérias, então exigem seleção explícita.
 const blockSize = 5;
+const technicalCategories = new Set(['Sistemas', 'Hardware', 'Office', 'Arquivos', 'Redes', 'Segurança']);
+const technicalQuizzes = new Set([
+  'concurso-policia-civil-cebraspe-informatica',
+  'concurso-trt-8-2026',
+  'informatica-cebraspe-pm-ma-2026',
+  'informatica-para-concursos-5-duvidas-prova',
+  'nocoes-de-informatica',
+  'simulado-cebraspe-informatica',
+  'simulado-vespera-concurso',
+]);
+
 interface RawQuestion {
   type: 'ce' | 'mc';
   text: string;
   options?: string[];
   answer: string;
   comment?: string;
+  informatics?: boolean;
 }
 
 const quizzes = import.meta.glob<{ default: { questions: RawQuestion[] } }>('../data/quizzes/*.json', { eager: true });
@@ -28,11 +41,16 @@ for (const [path, mod] of Object.entries(quizzes)) {
   const slug = path.replace(/^.*\/(.+)\.json$/, '$1');
   const post = postBySlug.get(slug);
   if (!post) continue;
+
+  const isTechnicalQuiz = technicalCategories.has(post.data.category) || technicalQuizzes.has(slug);
+  const informaticsQuestions = (mod.default.questions ?? []).filter((q) => q.informatics ?? isTechnicalQuiz);
+  if (informaticsQuestions.length === 0) continue;
+
   const li = lessons.push({ title: post.data.title, href: `/${slug}/`, cat: post.data.category }) - 1;
-  for (const q of mod.default.questions ?? []) {
+  for (const q of informaticsQuestions) {
     questions.push([li, q.type, q.text, q.options ?? 0, q.answer, q.comment ?? '']);
-    availableCategories.add(post.data.category);
   }
+  availableCategories.add(post.data.category);
 }
 
 const subjects = categories.filter((category) => availableCategories.has(category.name));

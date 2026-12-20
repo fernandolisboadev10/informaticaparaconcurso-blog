@@ -16,6 +16,7 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": true,
    "text": "Para criar uma cópia de um documento aberto com outro nome e preservar o arquivo original, pode-se usar o comando Salvar como e escolher um novo nome.",
    "answer": "C",
    "comment": "Salvar como permite escolher nome e local para a nova cópia. O arquivo original permanece no local anterior."
@@ -23,12 +24,14 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": true,
    "text": "No Windows, ao excluir um arquivo de um disco local com Shift+Delete, o arquivo vai para a Lixeira.",
    "answer": "E",
    "comment": "Shift+Delete exclui o item sem enviá-lo para a Lixeira. Isso elimina a opção de restaurá-lo por ela."
   },
   {
    "type": "mc",
+   "informatics": true,
    "text": "Ao copiar para baixo uma fórmula no Excel, é preciso manter a referência à célula B2 fixa. Como escrevê-la?",
    "options": [
     "$B$2",
@@ -43,12 +46,14 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": true,
    "text": "Um endereço HTTPS com conexão válida garante que o site é legítimo e que as ofertas exibidas nele são confiáveis.",
    "answer": "E",
    "comment": "O HTTPS protege o tráfego entre o navegador e o domínio acessado. Um site fraudulento também pode usar HTTPS."
   },
   {
    "type": "mc",
+   "informatics": true,
    "text": "Uma pessoa recebe uma mensagem que imita a comunicação do banco e pede que informe a senha em uma página falsa. Como se chama a fraude descrita?",
    "options": [
     "Pharming",
@@ -63,6 +68,7 @@
   {
    "banca": "Estilo Cebraspe",
    "type": "ce",
+   "informatics": true,
    "text": "O SMTP é usado para enviar e-mail, e o IMAP permite sincronizar mensagens e pastas com o servidor em diferentes dispositivos.",
    "answer": "C",
    "comment": "O SMTP transporta mensagens. O IMAP é usado pelo cliente para acessar e sincronizar a caixa armazenada no servidor."
