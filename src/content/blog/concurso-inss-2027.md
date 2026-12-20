@@ -3,8 +3,8 @@ title: "Concurso INSS 2027: 10 mil vagas foram solicitadas? Veja a situação"
 seoTitle: "Concurso INSS 2027: vagas, edital e situação atual"
 description: "Concurso INSS 2027: saiba o que é oficial sobre o pedido de 10 mil vagas, os cargos previstos, a autorização, o edital e como começar a estudar."
 category: "Concursos"
-date: 2026-12-20T09:00:00-03:00
-updated: 2026-12-20T09:00:00-03:00
+date: 2026-12-19T09:00:00-03:00
+updated: 2026-12-20T00:30:00-03:00
 draft: false
 readingTime: "8 min"
 image: "./images/concurso-inss-2027-fachada.png"
