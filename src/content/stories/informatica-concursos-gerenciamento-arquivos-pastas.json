@@ -1,0 +1,89 @@
+{
+  "title": "Arquivos e Pastas para Concursos",
+  "description": "Revise caminhos, atalhos, copiar e mover, Lixeira, extensões e programas. Depois, pratique com questões sobre gerenciamento de arquivos.",
+  "date": "2026-12-20T00:00:00-03:00",
+  "post": "informatica-concursos-gerenciamento-arquivos-pastas",
+  "poster": "../blog/images/Organizacao-de-Arquivos.webp",
+  "cover": "../blog/images/Organizacao-de-Arquivos.webp",
+  "coverText": "A banca trocou uma palavra: você sabe diferenciar copiar, mover, excluir e criar um atalho?",
+  "pages": [
+    {
+      "id": "arquivo-pasta-caminho",
+      "label": "Conceitos básicos",
+      "title": "Arquivo, pasta ou caminho?",
+      "text": "O arquivo guarda o conteúdo; a pasta organiza arquivos e subpastas. O caminho localiza o item: C:\\Users\\Ana\\Documentos\\relatorio.docx é absoluto; Documentos\\relatorio.docx é relativo.",
+      "cue": "arquivo = conteúdo  ·  pasta = organização  ·  caminho = localização",
+      "image": "../blog/images/sistemas-de-arquivos.webp",
+      "imageAlt": "Ilustração de uma estrutura hierárquica de diretórios e arquivos",
+      "light": true
+    },
+    {
+      "id": "atalhos-explorador",
+      "label": "Explorador de Arquivos",
+      "title": "Quais atalhos caem mais?",
+      "text": "Ctrl + Shift + N cria uma pasta. F2 renomeia. Ctrl + C copia, Ctrl + X recorta, Ctrl + V cola e Alt + Enter abre as propriedades.",
+      "cue": "Ctrl + C ≠ Ctrl + X",
+      "image": "../blog/images/Atalhos-do-Windows-10-1-1024x683.webp",
+      "imageAlt": "Teclado com atalhos de teclado do Windows",
+      "light": true
+    },
+    {
+      "id": "copiar-mover",
+      "label": "Copiar ou mover",
+      "title": "Arrastar para outra unidade move?",
+      "text": "Errado. Com o botão esquerdo, arrastar na mesma unidade move; para outra unidade, copia. Ctrl força a cópia e Shift força a movimentação.",
+      "cue": "mesma unidade → move  ·  outra unidade → copia",
+      "image": "../blog/images/arquivos.webp",
+      "imageAlt": "Representação visual de arquivos sendo organizados entre pastas",
+      "light": false
+    },
+    {
+      "id": "lixeira",
+      "label": "Exclusão",
+      "title": "Delete e Shift + Delete",
+      "text": "Delete envia o item para a Lixeira, de onde ele pode ser restaurado. Shift + Delete exclui sem passar pela Lixeira.",
+      "cue": "Delete → Lixeira  ·  Shift + Delete → permanente",
+      "image": "../blog/images/lixeira-do-windows-para-concursos.webp",
+      "imageAlt": "Ilustração da Lixeira do Windows e da exclusão de arquivos",
+      "light": true
+    },
+    {
+      "id": "nomes-arquivos",
+      "label": "Nomes e extensões",
+      "title": "O que o Windows não aceita?",
+      "text": "Nomes não podem usar \\ / : * ? \" < > |. E renomear foto.txt para foto.jpg não converte o arquivo: o conteúdo continua sendo texto.",
+      "cue": "mudar .txt para .jpg não converte",
+      "image": "../blog/images/tipos-de-arquivos.webp",
+      "imageAlt": "Exemplos de extensões e tipos de arquivos digitais",
+      "light": false
+    },
+    {
+      "id": "atalho-programa",
+      "label": "Programas",
+      "title": "Excluir o atalho desinstala?",
+      "text": "Não. O atalho .lnk apenas aponta para o original. Excluir o atalho não remove o programa; apagar a pasta também não equivale a desinstalar.",
+      "cue": ".lnk = aponta  ·  não é o programa",
+      "image": "../blog/images/Comandos-do-Windows-10-1024x683.webp",
+      "imageAlt": "Quadro com comandos e ferramentas do Windows",
+      "light": true
+    },
+    {
+      "id": "pegadinhas-banca",
+      "label": "Certo ou errado?",
+      "title": "Toda exclusão vai para a Lixeira?",
+      "text": "Errado. Pendrives, unidades de rede e o atalho Shift + Delete podem excluir sem usar a Lixeira. Desconfie de palavras como “todo” e “sempre”.",
+      "cue": "“todo” e “sempre” = atenção na prova",
+      "image": "../blog/images/Cebraspe.webp",
+      "imageAlt": "Candidato preenchendo uma prova do Cebraspe",
+      "light": false
+    }
+  ],
+  "closing": {
+    "title": "Pratique com questões",
+    "text": "Abra o guia completo, revise as regras de arquivos e pastas e teste seus conhecimentos no simulado da categoria Arquivos.",
+    "visual": {
+      "image": "../blog/images/Cebraspe.webp",
+      "alt": "Candidato resolvendo uma questão de concurso"
+    }
+  }
+}

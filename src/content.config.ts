@@ -37,6 +37,7 @@ const stories = defineCollection({
       label: z.string(),
       title: z.string(),
       text: z.string(),
+      cue: z.string().optional(),
       image: image(),
       imageAlt: z.string(),
       light: z.boolean().default(false),
