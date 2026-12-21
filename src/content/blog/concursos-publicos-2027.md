@@ -6,7 +6,7 @@ category: "Concursos"
 date: 2026-12-21T16:30:00-03:00
 draft: false
 readingTime: "8 min"
-image: "./images/concursos-publicos-2026-previstos-2027.webp"
+image: "./images/concursos-publicos-2027.webp"
 imageAlt: "Mesa de estudo com notebook aberto em página de concurso público, calendário de 2027, livros, caderno de anotações, marca-textos e xícara de café"
 tags: ["Concursos públicos 2026", "Concursos 2027", "PLOA 2027", "Editais Abertos", "Informática para Concursos"]
 related:
