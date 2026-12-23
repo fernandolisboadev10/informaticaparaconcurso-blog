@@ -12,6 +12,7 @@ import SubjectGrid from '../components/SubjectGrid.astro';
 import CompactList from '../components/CompactList.astro';
 import StoryCards from '../components/StoryCards.astro';
 import ApostilaBanner from '../../monetização/src/components/ApostilaBanner.astro';
+import AnpdApostilaBanner from '../components/AnpdApostilaBanner.astro';
 import { categories, categoryHref } from '../data/categories';
 import { isPublished, sortByActivity } from '../utils/posts';
 import { questionBankCount, questionCount } from '../utils/quizzes';
@@ -119,6 +120,12 @@ const trilha = trilhaSlugs
           ))}
         </ol>
       </section>
+  )}
+
+  {page === 1 && (
+    <div class="home-banner">
+      <AnpdApostilaBanner slot="home-anpd" linkTo="page" />
+    </div>
   )}
 
   {stories.length > 0 && (
