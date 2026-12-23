@@ -1,13 +1,11 @@
 ---
-import { ANPD_APOSTILA_CHECKOUT_URL, ANPD_APOSTILA_PRICE, ANPD_APOSTILA_IMAGE, ANPD_APOSTILA_URL } from '../data/apostila-anpd';
+import { ANPD_APOSTILA_PRICE, ANPD_APOSTILA_IMAGE, ANPD_APOSTILA_URL } from '../data/apostila-anpd';
 
 interface Props {
   slot: string;
-  linkTo?: 'checkout' | 'page';
 }
 
-const { slot, linkTo = 'checkout' } = Astro.props;
-const showPage = linkTo === 'page';
+const { slot } = Astro.props;
 ---
 
 <aside class="anpd-offer" data-anpd-offer data-slot={slot} aria-labelledby={`anpd-offer-title-${slot}`}>
@@ -25,12 +23,12 @@ const showPage = linkTo === 'page';
   </ul>
   <div class="anpd-offer__purchase">
     <span class="anpd-offer__price">{ANPD_APOSTILA_PRICE}</span>
-    <a class="anpd-offer__button" href={showPage ? ANPD_APOSTILA_URL : ANPD_APOSTILA_CHECKOUT_URL} target={showPage ? undefined : '_blank'} rel={showPage ? undefined : 'noopener noreferrer'} data-cakto-checkout={showPage ? undefined : 'anpd-ti-2027'} data-cakto-placement={showPage ? undefined : slot}>
-      {showPage ? 'Conhecer a apostila ANPD 2027' : 'Ver apostila e comprar'}
+    <a class="anpd-offer__button" href={ANPD_APOSTILA_URL}>
+      Conhecer a apostila ANPD 2027
       <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
     </a>
   </div>
-  <p class="anpd-offer__note">Pagamento processado pela Cakto. Consulte as condições na página de checkout.</p>
+  <p class="anpd-offer__note">Veja o conteúdo, as páginas de amostra e as condições de compra.</p>
   <a class="anpd-offer__details" href={ANPD_APOSTILA_URL}>Ver conteúdo e amostra da apostila</a>
 </aside>
 
