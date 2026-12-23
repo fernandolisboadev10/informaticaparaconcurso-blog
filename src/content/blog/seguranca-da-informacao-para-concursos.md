@@ -4,9 +4,10 @@ seoTitle: "Segurança da Informação para Concursos | Guia Completo"
 description: "Segurança da informação para concursos: aprenda a tríade CID, malwares, phishing, criptografia, firewall, backup e as pegadinhas mais cobradas."
 category: "Segurança"
 date: 2026-12-23T18:00:00-03:00
+updated: 2026-12-23T19:09:00-03:00
 readingTime: "16 min"
-image: "./images/seguranca-da-informacao-triade-cid.png"
-imageAlt: "Escudo digital protegendo dados e representando os pilares da segurança da informação"
+image: "./images/seguranca-da-informacao-destaque-v2.webp"
+imageAlt: "Pessoa estudando segurança digital em um notebook com escudo neon violeta e ciano"
 tags: ["Segurança da Informação", "Malware", "Criptografia", "Backup", "Firewall", "Noções de Informática"]
 ---
 
