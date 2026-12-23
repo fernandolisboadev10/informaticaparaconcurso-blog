@@ -10,6 +10,7 @@ import TableOfContents from '../components/TableOfContents.astro';
 import ReadingProgress from '../components/ReadingProgress.astro';
 import CaktoTracking from '../components/CaktoTracking.astro';
 import ApostilaBanner from '../../monetização/src/components/ApostilaBanner.astro';
+import AnpdApostilaBanner from '../components/AnpdApostilaBanner.astro';
 import type { MarkdownHeading } from 'astro';
 import { categoryHref } from '../data/categories';
 import { categoryColor } from '../utils/categoryColor';
@@ -36,12 +37,14 @@ interface Props {
 const { title, seoTitle, description, category, date, updated, related, tags, readingTime, image, imageAlt, slug, prev, next, headings = [] } = Astro.props;
 
 // Questões interativas ficam em src/data/quizzes/<slug>.json e são exibidas no final do artigo.
-const quiz = getArticleQuiz(Astro.props.slug);
-const story = (await getPublishedStories()).find(({ data }) => data.post === Astro.props.slug);
+const quiz = getArticleQuiz(slug);
+const story = (await getPublishedStories()).find(({ data }) => data.post === slug);
 const showIbgeOffer = slug === 'conteudo-programatico-ibge-recenseador-2026' || slug === 'concurso-ibge-2026';
 const ibgeSections = showIbgeOffer ? (await Astro.slots.render('default'))?.split('<!--ibge-apostila-banner-->') : undefined;
 const ibgePlacement = slug === 'concurso-ibge-2026' ? 'concurso-ibge' : 'conteudo-programatico';
 const ibgeInlineSlots = [`${ibgePlacement}-banner`, `${ibgePlacement}-contextual`];
+const showAnpdOffer = slug === 'concurso-anpd-2027';
+const anpdSections = showAnpdOffer ? (await Astro.slots.render('default'))?.split('<!--anpd-apostila-banner-->') : undefined;
 
 const formattedDate = date.toLocaleDateString('pt-BR', {
   day: '2-digit',
@@ -144,7 +147,12 @@ const breadcrumbSchema = {
 
       <div class="post-body">
         <div class="prose">
-          {ibgeSections ? ibgeSections.map((section, index) => (
+          {anpdSections ? anpdSections.map((section, index) => (
+            <>
+              {index > 0 && <AnpdApostilaBanner slot={`anpd-artigo-${index}`} />}
+              <Fragment set:html={section} />
+            </>
+          )) : ibgeSections ? ibgeSections.map((section, index) => (
             <>
               {index > 0 && <ApostilaBanner product="ibge-recenseador" slot={ibgeInlineSlots[index - 1]} />}
               <Fragment set:html={section} />
@@ -162,11 +170,11 @@ const breadcrumbSchema = {
         <AuthorBio />
 
         <ShareButtons title={title} variant="end" />
-        <RelatedPosts slug={Astro.props.slug} category={category} tags={tags} related={related} />
+        <RelatedPosts slug={slug} category={category} tags={tags} related={related} />
       </div>
     </article>
   </div>
-  {showIbgeOffer && <CaktoTracking />}
+  {(showIbgeOffer || showAnpdOffer) && <CaktoTracking />}
 </BaseLayout>
 
 <script>
