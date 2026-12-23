@@ -17,8 +17,7 @@ import { isPublished, sortByActivity } from '../utils/posts';
 import { questionBankCount, questionCount } from '../utils/quizzes';
 import { getPublishedStories } from '../utils/stories';
 
-// Page 1 opens with the subjects of the exam syllabus; "Aulas recentes" and the /page/N/ pages
-// list every post, newest first, 9 per page.
+// Page 1 shows recent contest articles; /page/N/ remains the general article archive.
 const PER_PAGE = 9;
 const page = Number(Astro.props.page ?? 1);
 const all = sortByActivity(await getCollection('blog', isPublished));
@@ -51,6 +50,7 @@ const lessons = subjects.reduce((n, s) => n + s.posts.length, 0);
 // Os simulados agora ficam na categoria do assunto; a home os reúne pelo prefixo do slug.
 const simulados = all.filter((p) => p.id.startsWith('simulado-'));
 const concursos = inCategory('Concursos');
+const pagePosts = page === 1 ? concursos.slice(0, PER_PAGE) : posts;
 
 const fmtLong = (d: Date) => d.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
@@ -129,9 +129,9 @@ const trilha = trilhaSlugs
   )}
 
   <section class="block recent">
-    <SectionHead title={page === 1 ? 'Aulas recentes' : `Todas as aulas, página ${page}`} href={page === 1 ? '/blog' : undefined} linkLabel="Ver todas" />
+    <SectionHead title={page === 1 ? 'Concursos' : `Todas as aulas, página ${page}`} href={page === 1 ? categoryHref('Concursos') : undefined} linkLabel={page === 1 ? 'Ver todos' : 'Ver todas'} />
     <div class="rows">
-      {posts.map((post, i) => (
+      {pagePosts.map((post, i) => (
         <LessonRow
           slug={post.id}
           title={post.data.title}
@@ -144,7 +144,7 @@ const trilha = trilhaSlugs
         />
       ))}
     </div>
-    <Pagination current={page} total={totalPages} />
+    {page > 1 && <Pagination current={page} total={totalPages} />}
   </section>
 
   {page === 1 && (
