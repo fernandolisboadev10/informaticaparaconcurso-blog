@@ -6,6 +6,8 @@ category: "Concursos"
 date: 2026-12-22T12:00:00-03:00
 updated: 2026-12-22T12:00:00-03:00
 readingTime: "8 min"
+image: "./images/concurso-anpd-2027-fachada.webp"
+imageAlt: "Imagem ilustrativa de um candidato chegando a um prédio identificado como ANPD ao amanhecer"
 draft: false
 tags: ["Concurso ANPD 2027", "Cebraspe", "Tecnologia da Informação", "Proteção de Dados"]
 related:

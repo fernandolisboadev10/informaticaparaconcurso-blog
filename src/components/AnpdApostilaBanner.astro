@@ -12,23 +12,23 @@ const { slot } = Astro.props;
   <div class="anpd-offer__art">
     <img src="/images/apostila-anpd-2027-produto.webp" alt="Capa da Apostila Premium ANPD 2027 de Tecnologia da Informação" width="720" height="720" loading="lazy" decoding="async" />
   </div>
-  <div class="anpd-offer__content">
+  <div class="anpd-offer__heading">
     <p class="anpd-offer__eyebrow"><span aria-hidden="true">✦</span> Material digital · ANPD 2027</p>
     <h2 id={`anpd-offer-title-${slot}`}>Prepare-se para a prova de TI da ANPD</h2>
-    <p class="anpd-offer__description">Apostila Premium em PDF com 10 capítulos, 100 questões comentadas e recursos visuais para revisar o conteúdo específico do edital.</p>
-    <ul class="anpd-offer__features" aria-label="O que está incluído">
-      <li>89 páginas de conteúdo organizado</li>
-      <li>Plano de estudo e revisão</li>
-    </ul>
-    <div class="anpd-offer__purchase">
-      <span class="anpd-offer__price">{ANPD_APOSTILA_PRICE}</span>
-      <a class="anpd-offer__button" href={ANPD_APOSTILA_CHECKOUT_URL} target="_blank" rel="noopener noreferrer" data-cakto-checkout="anpd-ti-2027" data-cakto-placement={slot}>
-        Ver apostila e comprar
-        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
-      </a>
-    </div>
-    <p class="anpd-offer__note">Pagamento processado pela Cakto. Consulte as condições na página de checkout.</p>
   </div>
+  <p class="anpd-offer__description">Apostila Premium em PDF com 10 capítulos, 100 questões comentadas e recursos visuais para revisar o conteúdo específico do edital.</p>
+  <ul class="anpd-offer__features" aria-label="O que está incluído">
+    <li>89 páginas de conteúdo organizado</li>
+    <li>Plano de estudo e revisão</li>
+  </ul>
+  <div class="anpd-offer__purchase">
+    <span class="anpd-offer__price">{ANPD_APOSTILA_PRICE}</span>
+    <a class="anpd-offer__button" href={ANPD_APOSTILA_CHECKOUT_URL} target="_blank" rel="noopener noreferrer" data-cakto-checkout="anpd-ti-2027" data-cakto-placement={slot}>
+      Ver apostila e comprar
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" /></svg>
+    </a>
+  </div>
+  <p class="anpd-offer__note">Pagamento processado pela Cakto. Consulte as condições na página de checkout.</p>
 </aside>
 
 <style>
@@ -36,7 +36,8 @@ const { slot } = Astro.props;
     --offer-yellow: #ffdc4a;
     display: grid;
     grid-template-columns: minmax(140px, 190px) minmax(0, 1fr);
-    gap: clamp(20px, 4vw, 40px);
+    grid-template-areas: 'art heading' 'art description' 'art features' 'art purchase' 'art note';
+    gap: 10px clamp(20px, 4vw, 40px);
     align-items: center;
     margin: 40px 0;
     padding: clamp(20px, 4vw, 34px);
@@ -47,20 +48,20 @@ const { slot } = Astro.props;
     box-shadow: 0 16px 40px #07102b35;
     font-family: var(--font-body, Arial, sans-serif);
   }
-  .anpd-offer__art { display: grid; place-items: center; min-width: 0; }
+  .anpd-offer__art { grid-area: art; display: grid; place-items: center; min-width: 0; }
   .anpd-offer__art img { display: block; width: min(100%, 190px); aspect-ratio: 1; object-fit: cover; margin: 0; border: 1px solid #ffffff35; border-radius: 12px; box-shadow: 0 14px 28px #0005; }
-  .anpd-offer__content { min-width: 0; }
+  .anpd-offer__heading { grid-area: heading; min-width: 0; }
   .anpd-offer__eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; color: #ffe477; font-size: .82rem; font-weight: 700; letter-spacing: .045em; text-transform: uppercase; }
   .anpd-offer__eyebrow span { font-size: 1.1rem; }
-  .anpd-offer h2 { margin: 0 0 10px; color: #fff; font-family: var(--font-display, Arial, sans-serif); font-size: clamp(1.35rem, 2.5vw, 1.8rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.18; }
-  .anpd-offer__description { max-width: 62ch; margin: 0 0 12px; color: #d9e1f2; font-size: .98rem; font-weight: 400; line-height: 1.65; }
-  .anpd-offer__features { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0 0 18px; padding: 0; list-style: none; color: #e7edfa; font-size: .88rem; line-height: 1.5; }
+  .anpd-offer h2 { margin: 0; color: #fff; font-family: var(--font-display, Arial, sans-serif); font-size: clamp(1.35rem, 2.5vw, 1.8rem); font-weight: 800; letter-spacing: -.035em; line-height: 1.18; }
+  .anpd-offer__description { grid-area: description; max-width: 62ch; margin: 0; color: #d9e1f2; font-size: .98rem; font-weight: 400; line-height: 1.65; }
+  .anpd-offer__features { grid-area: features; display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; padding: 0; list-style: none; color: #e7edfa; font-size: .88rem; line-height: 1.5; }
   .anpd-offer__features li::before { content: '✓'; margin-right: 7px; color: #69e3b1; font-weight: 800; }
-  .anpd-offer__purchase { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
+  .anpd-offer__purchase { grid-area: purchase; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; }
   .anpd-offer__price { color: #fff; font-size: 1.65rem; font-weight: 800; letter-spacing: -.04em; white-space: nowrap; }
   .anpd-offer__button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 12px; padding: 12px 20px; border: 0; border-radius: 10px; background: var(--offer-yellow); color: #151c34; box-shadow: 0 5px 16px #ffdc4a30; font-size: .94rem; font-weight: 800; line-height: 1.35; text-align: center; text-decoration: none; }
   .anpd-offer__button svg { flex: none; transition: transform .2s ease; }
-  .anpd-offer__note { margin: 12px 0 0; color: #aebbd6; font-size: .75rem; font-weight: 400; line-height: 1.45; }
+  .anpd-offer__note { grid-area: note; margin: 0; color: #aebbd6; font-size: .75rem; font-weight: 400; line-height: 1.45; }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .anpd-offer__button { transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
     .anpd-offer__button:hover { transform: translateY(-2px); background: #ffe774; box-shadow: 0 9px 22px #ffdc4a42; }
@@ -68,15 +69,16 @@ const { slot } = Astro.props;
   }
   .anpd-offer__button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
   @media (max-width: 600px) {
-    .anpd-offer { grid-template-columns: 74px minmax(0, 1fr); gap: 14px; margin: 30px 0; padding: 18px; border-radius: 16px; }
-    .anpd-offer__art img { width: 74px; border-radius: 8px; }
-    .anpd-offer__eyebrow { align-items: flex-start; font-size: .68rem; letter-spacing: .02em; }
-    .anpd-offer h2 { font-size: 1.13rem; }
-    .anpd-offer__description { grid-column: 1 / -1; font-size: .88rem; }
-    .anpd-offer__features { grid-column: 1 / -1; display: grid; gap: 5px; font-size: .8rem; }
-    .anpd-offer__purchase { grid-column: 1 / -1; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; }
-    .anpd-offer__price { font-size: 1.45rem; }
-    .anpd-offer__button { min-height: 48px; padding: 10px 12px; font-size: .84rem; }
-    .anpd-offer__note { grid-column: 1 / -1; font-size: .7rem; }
+    .anpd-offer { grid-template-columns: 68px minmax(0, 1fr); grid-template-areas: 'art heading' 'description description' 'features features' 'purchase purchase' 'note note'; gap: 12px 14px; margin: 28px 0; padding: 18px; border-radius: 16px; }
+    .anpd-offer__art { align-self: start; }
+    .anpd-offer__art img { width: 68px; border-radius: 8px; }
+    .anpd-offer__eyebrow { align-items: flex-start; gap: 5px; margin-bottom: 6px; font-size: .68rem; letter-spacing: .02em; line-height: 1.4; }
+    .anpd-offer h2 { margin-bottom: 0; font-size: clamp(1.08rem, 5vw, 1.28rem); line-height: 1.22; }
+    .anpd-offer__description { margin: 0; font-size: .9rem; line-height: 1.55; }
+    .anpd-offer__features { display: grid; gap: 5px; font-size: .82rem; }
+    .anpd-offer__purchase { display: grid; grid-template-columns: 1fr; gap: 9px; }
+    .anpd-offer__price { font-size: 1.4rem; }
+    .anpd-offer__button { width: 100%; min-height: 50px; padding: 11px 14px; font-size: .92rem; }
+    .anpd-offer__note { font-size: .72rem; }
   }
 </style>
