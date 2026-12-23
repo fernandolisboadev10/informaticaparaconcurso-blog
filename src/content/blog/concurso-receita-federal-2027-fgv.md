@@ -1,77 +1,103 @@
 ---
-title: "Concurso 2027 da Receita Federal: FGV assume organização"
-seoTitle: "Concurso Receita Federal 2027: FGV organiza"
-description: "A Receita contratou a FGV para organizar o concurso com 146 vagas. Veja os cargos, os conteúdos provisórios de tecnologia e os próximos passos do edital."
+title: "Concurso Receita Federal 2027: edital, informática e provas"
+seoTitle: "Concurso Receita Federal 2027: edital e Informática"
+description: "Edital da Receita Federal publicado: confira vagas, inscrições, prova da FGV e o conteúdo de Fluência em Dados para Auditor e Analista."
 category: "Concursos"
 date: 2026-12-08T10:00:00-03:00
+updated: 2026-12-22T22:00:00-03:00
 draft: false
-readingTime: "7 min"
+readingTime: "9 min"
 image: "./images/concurso-receita-federal-2027.webp"
 imageAlt: "Placa da Receita Federal em primeiro plano e edifício moderno entre árvores sob céu azul"
 tags: ["Concurso Receita Federal 2027", "FGV", "Auditor-Fiscal", "Analista-Tributário", "Fluência em Dados", "Informática"]
 related:
   - como-estudar-informatica-para-concurso
-  - concurso-publico-2026
+  - concursos-publicos-2027
   - informatica-para-concursos-5-duvidas-prova
 ---
 
-A Receita Federal contratou a Fundação Getulio Vargas (FGV) para organizar seu próximo concurso. O Diário Oficial da União publicou o extrato do Contrato Administrativo nº 34/2026 em 7 de dezembro, depois que as partes assinaram o documento em 4 de dezembro. A seleção prevê **146 vagas**, sendo 116 para Analista-Tributário e 30 para Auditor-Fiscal.
+O edital do concurso da Receita Federal foi publicado em **18 de dezembro de 2026**. A seleção é organizada pela Fundação Getulio Vargas (FGV) e oferece **146 vagas** para a Carreira Tributária e Aduaneira: 30 para Auditor-Fiscal e 116 para Analista-Tributário. As provas estão previstas para **21 de março de 2027**.
 
-A Receita ainda não publicou o edital. Por isso, o órgão não confirmou as datas de inscrição e das provas, o valor da taxa, o cronograma nem os locais de aplicação. Enquanto a Receita e a FGV preparam o documento de abertura, acompanhe os comunicados oficiais e organize os estudos com base nos conteúdos provisórios que o órgão divulgou.
+Para quem busca conteúdo de informática, o edital não apresenta uma disciplina isolada com esse nome. O programa inclui **Fluência em Dados**, no módulo de conhecimentos básicos dos dois cargos. A matéria tem **10 questões** tanto para Auditor-Fiscal quanto para Analista-Tributário, conforme o quadro de provas do edital.
 
-Para planejar a preparação, vale revisar um [método de estudo de Informática para concursos](/como-estudar-informatica-para-concurso/) e conhecer [como os editais organizam os conteúdos de informática](/informatica-para-concursos-5-duvidas-prova/). No concurso da Receita, entretanto, o eixo de tecnologia que o órgão apresentou até agora tem um recorte próprio: fluência em dados para os dois cargos.
+## Concurso Receita Federal 2027 em resumo
 
-## FGV é a banca do concurso da Receita Federal
+| Informação | Detalhes |
+| --- | --- |
+| Banca | Fundação Getulio Vargas (FGV) |
+| Vagas | 146 no total |
+| Auditor-Fiscal | 30 vagas; remuneração inicial de R$ 22.921,71 |
+| Analista-Tributário | 116 vagas; remuneração inicial de R$ 12.735,99 |
+| Escolaridade | Nível superior em qualquer área, conforme o edital |
+| Inscrições | 21/12/2026, às 16h, até 04/02/2027, às 16h |
+| Taxa | R$ 230 para Auditor-Fiscal e R$ 130 para Analista-Tributário |
+| Provas objetiva e discursiva | 21/03/2027, nas capitais e no Distrito Federal |
+| Disciplina de tecnologia | Fluência em Dados, com 10 questões em cada cargo |
 
-A Receita Federal formalizou a contratação da FGV para prestar os serviços técnicos, operacionais, logísticos e tecnológicos ligados à organização e à execução do concurso. O comunicado da Receita diz que a próxima etapa é elaborar o edital de abertura e planejar as fases da seleção.
+As inscrições são feitas na [página da FGV para o concurso da Receita Federal](https://conhecimento.fgv.br/concursos/rfb26). O pagamento da taxa deve ser feito por DARF até **5 de fevereiro de 2027**, de acordo com as orientações do edital. Confira o documento oficial antes de concluir a inscrição, pois ele reúne as regras para cada cargo e modalidade de concorrência.
 
-O contrato vale de 4 de dezembro de 2026 a 4 de dezembro de 2028 e soma R$ 4.624.920, conforme o extrato no DOU. A Receita já formalizou a contratação, mas ainda precisa publicar o edital para definir datas, etapas, número de questões, critérios de aprovação e conteúdo definitivo.
+## O edital tem Informática?
 
-Muitos chamam a seleção de “concurso 2027” porque as provas podem ocorrer no próximo ano. A Receita autorizou o concurso em 2026. Como o órgão ainda não divulgou o cronograma, não há data oficial para as provas nem para as inscrições.
+O nome **Informática** não aparece como disciplina autônoma no quadro de matérias. O conteúdo mais diretamente ligado à tecnologia está em **Fluência em Dados**, disciplina de conhecimentos básicos comum aos dois cargos. O programa combina análise e visualização de dados, programação, bancos de dados, computação em nuvem, inteligência artificial e segurança da informação.
 
-## Cargos e número de vagas
+O edital prevê dez questões de Fluência em Dados para cada cargo. Elas integram as 60 questões de conhecimentos básicos. A prova objetiva completa tem 140 questões de múltipla escolha, sendo 60 de conhecimentos básicos e 80 de conhecimentos específicos. Cada questão tem cinco alternativas e uma resposta correta.
 
-A autorização prevê 146 vagas em dois cargos da Carreira Tributária e Aduaneira:
+## Conteúdo programático de Fluência em Dados
 
-| Cargo | Vagas previstas |
-| --- | ---: |
-| Analista-Tributário da Receita Federal | 116 |
-| Auditor-Fiscal da Receita Federal | 30 |
-| **Total** | **146** |
+O programa definitivo do edital reúne os seguintes assuntos:
 
-O comunicado oficial confirma esses quantitativos e informa que a comissão de coordenação da Receita trabalhará com a FGV na preparação e na realização do concurso. Confira no edital os requisitos, a remuneração, a distribuição e a reserva de vagas, além de eventuais etapas adicionais.
+1. **Conceitos de dados:** atributos, métricas e transformação de dados.
+2. **Análise de dados:** analytics, agrupamentos, tendências e projeções.
+3. **Visualização de dados:** Microsoft Fabric e bibliotecas de visualização para Python, R e JavaScript.
+4. **Governança de dados:** conceitos, papéis e modelos centralizado, compartilhado e federado.
+5. **Qualidade de dados:** conceitos e dimensões de qualidade.
+6. **Versionamento de código:** ferramentas e comandos.
+7. **Linguagens:** SQL, Python e R.
+8. **Bancos de dados:** modelos relacionais e não relacionais, modelagem e principais SGBDs, incluindo NoSQL.
+9. **Big Data:** soluções, arquitetura, relação com outras áreas e modelos de entrega e distribuição de serviços.
+10. **Computação em nuvem:** plataformas em nuvem aplicadas a Big Data.
+11. **Ciência de dados:** importância da informação, ciclo de vida e papéis envolvidos nos projetos.
+12. **Inteligência artificial e aprendizado de máquina:** conceitos e aplicações.
+13. **IA generativa:** LLMs, capacidades e limites, erros probabilísticos, alucinações, vieses, engenharia de prompts e verificação das respostas.
+14. **Ética e governança da IA:** transparência, explicabilidade, mitigação de vieses, supervisão humana, responsabilidade de agentes públicos e proteção de dados pessoais ou protegidos por sigilo. Inclui a Política de IA da Receita Federal, instituída pela Portaria RFB nº 647/2026.
+15. **Processamento de linguagem natural.**
+16. **Segurança da informação aplicada a dados:** confidencialidade, integridade, disponibilidade, autenticidade, classificação, privacidade, proteção de dados, controle de acesso e riscos em projetos de dados.
+17. **Criptografia e proteção técnica:** criptografia em repouso e em trânsito, HTTPS, VPN e armazenamento criptografado.
+18. **Riscos humanos e engenharia social:** phishing, smishing, golpes por e-mail ou mensagem e manipulação para obter dados.
+19. **Segurança de dados usados por IA e automação:** riscos de inserir dados sensíveis em ferramentas de IA, vazamento em prompts e cuidados com bases de treinamento, teste e validação.
 
-## O que os conteúdos provisórios indicam sobre tecnologia
+O conteúdo foi publicado pela Receita no edital de abertura. As versões preliminares divulgadas em novembro serviram de referência durante a preparação, mas a lista oficial para a prova é a que consta no edital e em eventuais retificações.
 
-Em novembro, a Receita divulgou versões provisórias dos conteúdos programáticos para Auditor-Fiscal e Analista-Tributário. Nos dois documentos, há um bloco de **Fluência em Dados**, com assuntos que interessam diretamente a quem acompanha tecnologia e informática para concursos.
+## Como estudar Fluência em Dados para a Receita Federal
 
-Os documentos listam análise e visualização de dados, governança e qualidade de dados, versionamento de código, SQL, Python e R, bancos relacionais e não relacionais, Big Data, computação em nuvem, ciência de dados e inteligência artificial. O programa também aborda modelos de linguagem, limitações e alucinações da IA generativa, verificação de resultados, riscos, governança e proteção de dados.
+Como a disciplina mistura conceitos e ferramentas, organize o estudo em ciclos que alternem teoria, prática e revisão. Um roteiro inicial pode seguir esta ordem:
 
-Segurança da informação também aparece nesse eixo. Os tópicos provisórios incluem confidencialidade, integridade, disponibilidade e autenticidade, controle de acesso, criptografia, HTTPS e VPN, engenharia social, phishing e cuidados com dados sensíveis usados em ferramentas de IA.
+1. **Fundamentos:** atributos, métricas, transformação, análise, visualização, governança e qualidade.
+2. **Ferramentas e dados:** versionamento, SQL, Python, R, bancos relacionais e NoSQL.
+3. **Arquiteturas:** Big Data, nuvem e ciclo de vida de ciência de dados.
+4. **Inteligência artificial:** aprendizado de máquina, LLMs, IA generativa, PLN, limitações, riscos e política da Receita.
+5. **Segurança:** proteção de dados, criptografia, controle de acesso, compartilhamento seguro e engenharia social.
 
-Não confunda esse recorte com a confirmação definitiva da prova. A Receita informa que os conteúdos provisórios servem apenas como referência e que poderá alterá-los, complementá-los, reorganizá-los ou substituí-los durante a elaboração do edital. O órgão considera oficial somente o conteúdo que publicar no edital de abertura.
+Depois de estudar cada bloco, resolva questões e registre os erros por assunto. Dê atenção a diferenças conceituais, como governança e qualidade de dados, bancos relacionais e não relacionais, ou criptografia em repouso e em trânsito. Para temas de IA, revise tanto as capacidades quanto as limitações e responsabilidades descritas no edital.
 
-## Como começar a estudar antes do edital
+Como Fluência em Dados vale 10 questões no módulo básico, ela deve entrar no planejamento junto das demais matérias desse módulo. Evite estudar apenas os tópicos de tecnologia: a aprovação depende também dos mínimos e dos critérios definidos para as provas objetivas e discursivas.
 
-Se você pretende concorrer, use os documentos provisórios como referência de planejamento, mas não trate cada tópico como definitivo. Organize sua preparação inicial em três frentes:
+## Como serão as provas da Receita Federal?
 
-1. **Fundamentos de dados:** conceitos, atributos, métricas, análise, visualização, governança e qualidade.
-2. **Tecnologias e ferramentas:** SQL, Python, R, bancos de dados, Big Data, nuvem e versionamento de código.
-3. **Uso responsável e seguro:** IA, verificação de resultados, proteção de dados, controle de acesso, criptografia e engenharia social.
+As provas objetiva e discursiva estão previstas para 21 de março de 2027, em todas as capitais e no Distrito Federal. A prova objetiva será aplicada em dois turnos. Os conhecimentos básicos e a discursiva ficam pela manhã; os conhecimentos específicos, à tarde.
 
-Para cada assunto, estude os conceitos e pratique questões. Em programação e bancos de dados, por exemplo, a familiaridade com termos não substitui entender estruturas, consultas e diferenças entre tecnologias. Em segurança, revise princípios e situações práticas, como reconhecer tentativas de phishing e proteger informações sensíveis.
+A primeira etapa inclui prova objetiva, prova discursiva e Pesquisa de Vida Pregressa. A segunda etapa reúne Curso de Formação Profissional e Investigação Social. O curso será presencial em São Paulo. O edital prevê 240 horas para Auditor-Fiscal e 160 horas para Analista-Tributário.
 
-Acompanhe também as atualizações da FGV e da Receita. Quando o edital sair, compare o conteúdo definitivo com o material provisório, identifique mudanças e reorganize o cronograma. Embora a FGV organize o concurso, ainda não há base para presumir que a prova repetirá o formato, o número de questões ou os critérios de seleções anteriores.
+Leia o edital para consultar distribuição completa das questões, pontuação, mínimos de aprovação, critérios da discursiva e regras das demais fases. As datas e orientações podem ser alteradas por retificação oficial.
 
-## Próximos passos e onde acompanhar
+## Onde acompanhar o concurso
 
-Agora que a Receita contratou formalmente a FGV, as duas instituições podem avançar na elaboração do edital e no planejamento das fases. A página de [comunicados oficiais do concurso da Receita Federal](https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/servidores/concurso-publico-2026/comunicados-sobre-o-concurso-publico) reúne as atualizações que o órgão publica, incluindo a contratação da banca e os conteúdos provisórios.
+As atualizações da banca e os serviços de inscrição ficam na [página oficial da FGV](https://conhecimento.fgv.br/concursos/rfb26). A Receita também mantém um [comunicado oficial sobre a publicação do edital](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira).
 
-Quando houver edital, confira diretamente nele as datas de inscrição e prova, os requisitos, o programa de cada cargo, as etapas e as regras de classificação. Até lá, trate previsões de cronograma como estimativas, não como datas confirmadas.
+Este artigo resume informações do edital e não substitui sua leitura integral. Confira o programa de Fluência em Dados no documento oficial e acompanhe possíveis retificações.
 
-## Fontes
+## Fontes oficiais
 
-- Receita Federal. [Comunicado sobre a contratação da FGV e os próximos passos](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira).
-- Diário Oficial da União. [Extrato do Contrato nº 34/2026](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-formaliza-contratacao-da-fgv-para-realizacao-do-concurso-da-carreira-tributaria-e-aduaneira/extrato-do-contrato-34.pdf).
-- Receita Federal. [Conteúdos programáticos provisórios de Auditor-Fiscal e Analista-Tributário](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comunicado-receita-federal-divulga-versoes-provisorias-dos-conteudos-programaticos-do-concurso-publico).
-- Castro Digital. [Concurso 2027 da Receita Federal tem banca organizadora definida](https://castrodigital.com.br/2026/12/concurso-2027-receita-federal-banca-organizadora-definida.html).
+- Receita Federal. [Comunicado de publicação do edital](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/).
+- Receita Federal. [Edital de abertura — PDF](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira/edital.pdf/%40%40download/file).
+- FGV Conhecimento. [Página do concurso da Receita Federal](https://conhecimento.fgv.br/concursos/rfb26).
