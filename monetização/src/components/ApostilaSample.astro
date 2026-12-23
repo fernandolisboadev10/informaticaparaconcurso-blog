@@ -1,5 +1,12 @@
 ---
-import { apostilaModules } from '../data/apostila-samples';
+import { apostilaModules as defaultModules } from '../data/apostila-samples';
+
+interface SampleModule {
+  id: string; name: string; short: string; page: number;
+  source: string; question: number; text: string; answer: string; comment: string;
+}
+interface Props { modules?: readonly SampleModule[]; totalQuestions?: number; }
+const { modules: apostilaModules = defaultModules, totalQuestions = 552 } = Astro.props;
 ---
 <div class="sample" data-apostila-sample>
   <div class="sample-progress" hidden>
@@ -34,12 +41,12 @@ import { apostilaModules } from '../data/apostila-samples';
     </article>
   ))}
   <section class="sample-summary" aria-labelledby="sample-summary-title" hidden>
-    <h3 id="sample-summary-title" tabindex="-1">Você concluiu as cinco questões!</h3>
+    <h3 id="sample-summary-title" tabindex="-1">Você concluiu as {apostilaModules.length} questões!</h3>
     <p class="summary-score" data-score></p>
-    <p>Use os comentários para retomar o que confundiu você. Na apostila completa, são 552 questões para continuar a revisão.</p>
-    <div><a href="#oferta">Conhecer a apostila</a><button type="button" data-restart>Refazer as cinco questões</button></div>
+    <p>Use os comentários para retomar o que confundiu você. Na apostila completa, são {totalQuestions} questões para continuar a revisão.</p>
+    <div><a href="#oferta">Conhecer a apostila</a><button type="button" data-restart>Refazer as {apostilaModules.length} questões</button></div>
   </section>
-  <p class="sample-note">Uma questão de cada módulo, retirada do PDF. No material completo, o gabarito e o comentário já acompanham cada item.</p>
+  <p class="sample-note">Questões retiradas do PDF. No material completo, o gabarito e o comentário já acompanham cada item.</p>
 </div>
 
 <script>

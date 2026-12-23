@@ -1,5 +1,5 @@
 ---
-import { ANPD_APOSTILA_CHECKOUT_URL, ANPD_APOSTILA_PRICE } from '../data/apostila-anpd';
+import { ANPD_APOSTILA_CHECKOUT_URL, ANPD_APOSTILA_PRICE, ANPD_APOSTILA_IMAGE, ANPD_APOSTILA_URL } from '../data/apostila-anpd';
 
 interface Props {
   slot: string;
@@ -10,15 +10,15 @@ const { slot } = Astro.props;
 
 <aside class="anpd-offer" data-anpd-offer data-slot={slot} aria-labelledby={`anpd-offer-title-${slot}`}>
   <div class="anpd-offer__art">
-    <img src="/images/apostila-anpd-2027-produto.webp" alt="Capa da Apostila Premium ANPD 2027 de Tecnologia da Informação" width="720" height="720" loading="lazy" decoding="async" />
+    <a href={ANPD_APOSTILA_URL} aria-label="Conhecer a apostila ANPD 2027"><img src={ANPD_APOSTILA_IMAGE} alt="Apostila ANPD 2027 de Tecnologia da Informação apresentada em um tablet" width="900" height="900" loading="lazy" decoding="async" /></a>
   </div>
   <div class="anpd-offer__heading">
-    <p class="anpd-offer__eyebrow"><span aria-hidden="true">✦</span> Material digital · ANPD 2027</p>
+    <p class="anpd-offer__eyebrow"><span aria-hidden="true">✦</span> Preço de lançamento · ANPD 2027</p>
     <h2 id={`anpd-offer-title-${slot}`}>Prepare-se para a prova de TI da ANPD</h2>
   </div>
-  <p class="anpd-offer__description">Apostila Premium em PDF com 10 capítulos, 100 questões comentadas e recursos visuais para revisar o conteúdo específico do edital.</p>
+  <p class="anpd-offer__description">Apostila Premium em PDF com 10 capítulos, 100 questões autorais comentadas e recursos visuais para revisar o conteúdo específico do edital.</p>
   <ul class="anpd-offer__features" aria-label="O que está incluído">
-    <li>89 páginas de conteúdo organizado</li>
+    <li>150 páginas de conteúdo organizado</li>
     <li>Plano de estudo e revisão</li>
   </ul>
   <div class="anpd-offer__purchase">
@@ -29,6 +29,7 @@ const { slot } = Astro.props;
     </a>
   </div>
   <p class="anpd-offer__note">Pagamento processado pela Cakto. Consulte as condições na página de checkout.</p>
+  <a class="anpd-offer__details" href={ANPD_APOSTILA_URL}>Ver conteúdo e amostra da apostila</a>
 </aside>
 
 <style>
@@ -36,7 +37,7 @@ const { slot } = Astro.props;
     --offer-yellow: #ffdc4a;
     display: grid;
     grid-template-columns: minmax(140px, 190px) minmax(0, 1fr);
-    grid-template-areas: 'art heading' 'art description' 'art features' 'art purchase' 'art note';
+    grid-template-areas: 'art heading' 'art description' 'art features' 'art purchase' 'art note' 'art details';
     gap: 10px clamp(20px, 4vw, 40px);
     align-items: center;
     margin: 40px 0;
@@ -49,7 +50,8 @@ const { slot } = Astro.props;
     font-family: var(--font-body, Arial, sans-serif);
   }
   .anpd-offer__art { grid-area: art; display: grid; place-items: center; min-width: 0; }
-  .anpd-offer__art img { display: block; width: min(100%, 190px); aspect-ratio: 1; object-fit: cover; margin: 0; border: 1px solid #ffffff35; border-radius: 12px; box-shadow: 0 14px 28px #0005; }
+  .anpd-offer__art a { display: block; max-width: 100%; }
+  .anpd-offer__art img { display: block; width: min(100%, 190px); aspect-ratio: 1; object-fit: contain; margin: 0; border: 1px solid #ffffff35; border-radius: 12px; box-shadow: 0 14px 28px #0005; }
   .anpd-offer__heading { grid-area: heading; min-width: 0; }
   .anpd-offer__eyebrow { display: flex; align-items: center; gap: 8px; margin: 0 0 8px; color: #ffe477; font-size: .82rem; font-weight: 700; letter-spacing: .045em; text-transform: uppercase; }
   .anpd-offer__eyebrow span { font-size: 1.1rem; }
@@ -62,6 +64,7 @@ const { slot } = Astro.props;
   .anpd-offer__button { display: inline-flex; min-height: 50px; align-items: center; justify-content: center; gap: 12px; padding: 12px 20px; border: 0; border-radius: 10px; background: var(--offer-yellow); color: #151c34; box-shadow: 0 5px 16px #ffdc4a30; font-size: .94rem; font-weight: 800; line-height: 1.35; text-align: center; text-decoration: none; }
   .anpd-offer__button svg { flex: none; transition: transform .2s ease; }
   .anpd-offer__note { grid-area: note; margin: 0; color: #aebbd6; font-size: .75rem; font-weight: 400; line-height: 1.45; }
+  .anpd-offer__details { grid-area: details; justify-self: start; color: #ffe477; font-size: .82rem; text-underline-offset: 4px; }
   @media (hover: hover) and (prefers-reduced-motion: no-preference) {
     .anpd-offer__button { transition: transform .2s ease, background .2s ease, box-shadow .2s ease; }
     .anpd-offer__button:hover { transform: translateY(-2px); background: #ffe774; box-shadow: 0 9px 22px #ffdc4a42; }
@@ -69,7 +72,7 @@ const { slot } = Astro.props;
   }
   .anpd-offer__button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
   @media (max-width: 600px) {
-    .anpd-offer { grid-template-columns: 68px minmax(0, 1fr); grid-template-areas: 'art heading' 'description description' 'features features' 'purchase purchase' 'note note'; gap: 12px 14px; margin: 28px 0; padding: 18px; border-radius: 16px; }
+    .anpd-offer { grid-template-columns: 68px minmax(0, 1fr); grid-template-areas: 'art heading' 'description description' 'features features' 'purchase purchase' 'note note' 'details details'; gap: 12px 14px; margin: 28px 0; padding: 18px; border-radius: 16px; }
     .anpd-offer__art { align-self: start; }
     .anpd-offer__art img { width: 68px; border-radius: 8px; }
     .anpd-offer__eyebrow { align-items: flex-start; gap: 5px; margin-bottom: 6px; font-size: .68rem; letter-spacing: .02em; line-height: 1.4; }

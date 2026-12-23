@@ -99,7 +99,7 @@ Para itens de certo ou errado, evite responder por impulso. Identifique o termo 
 
 ## Apostila de TI para o concurso ANPD
 
-Para acompanhar os dez blocos do conteúdo específico em um só material, a **Apostila Premium ANPD 2027 — Tecnologia da Informação** reúne teoria organizada, quadros de revisão, representações visuais e questões comentadas. O PDF tem **89 páginas, 10 capítulos e 100 questões comentadas**, com conteúdo preparado para apoiar a revisão do edital.
+Para acompanhar os dez blocos do conteúdo específico em um só material, a **Apostila Premium ANPD 2027 — Tecnologia da Informação** reúne teoria organizada, quadros de revisão, representações visuais e questões comentadas. O PDF tem **150 páginas, 10 capítulos e 100 questões autorais comentadas**, com conteúdo preparado para apoiar a revisão do edital.
 
 O material é independente e não é publicado nem endossado pela ANPD ou pelo Cebraspe. Confira a descrição e as condições de compra na página segura da Cakto.
 

@@ -1,0 +1,327 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CaktoTracking from '../../components/CaktoTracking.astro';
+import ApostilaSample from '../../../monetização/src/components/ApostilaSample.astro';
+import SalesArrow from '../../../monetização/src/components/SalesArrow.astro';
+import { ANPD_APOSTILA_CHECKOUT_URL as checkout, ANPD_APOSTILA_PRICE as price, ANPD_APOSTILA_URL, ANPD_APOSTILA_IMAGE, ANPD_APOSTILA_COVER } from '../../data/apostila-anpd';
+import { anpdSamples } from '../../data/apostila-anpd-samples';
+
+const chapters = [
+  ['Segurança da informação, gestão de riscos e privacidade', 'Princípios, controles, identidades e desenvolvimento seguro.'],
+  ['Segurança de redes de computadores e defesa cibernética', 'Arquitetura de defesa, protocolos e mecanismos de proteção.'],
+  ['Criptografia e tecnologias de proteção de dados', 'Cifragem, assinaturas, hashes e certificação digital.'],
+  ['Análise de código malicioso e engenharia reversa de software', 'Tipos de malware, análise estática e dinâmica e procedimentos seguros.'],
+  ['Bancos de dados e engenharia de dados', 'Modelagem, SQL, transações, recuperação e bancos NoSQL.'],
+  ['Inteligência artificial e aprendizado de máquina', 'Paradigmas de aprendizagem, avaliação, redes neurais e IA generativa.'],
+  ['Desenvolvimento web, APIs e linguagens de programação', 'Formatos, APIs, linguagens, orientação a objetos e qualidade.'],
+  ['Sistemas operacionais, auditoria e forense digital', 'Componentes, arquivos, permissões, recuperação e preservação de evidências.'],
+  ['Redes de computadores e computação em nuvem', 'Topologias, protocolos, modelos de serviço e responsabilidades na nuvem.'],
+  ['Governança de TI, ITIL 4 e legislação aplicada', 'Gerenciamento de serviços, registros e comunicação de incidentes.'],
+];
+const previews = [
+  { page: 8, title: 'Propriedades da informação', caption: 'Tabela comparativa e tríade CIA.' },
+  { page: 9, title: 'Gestão de riscos', caption: 'Conceitos e representações visuais.' },
+  { page: 18, title: 'Questões para praticar', caption: 'Itens autorais de Certo ou Errado.' },
+  { page: 20, title: 'Gabaritos comentados', caption: 'Explicações para revisar as respostas.' },
+];
+const faqs = [
+  { question: 'O que recebo ao comprar?', answer: 'A apostila digital em PDF, com 150 páginas A4, dez capítulos e cem questões autorais de Certo ou Errado, com gabaritos comentados. O material inclui diagramas, tabelas, revisões rápidas, plano de revisão e sumário clicável.' },
+  { question: 'O material cobre todas as disciplinas do concurso?', answer: 'O foco são os conhecimentos específicos de Tecnologia da Informação do Cargo 4. A apostila não reúne as disciplinas de conhecimentos básicos nem uma preparação completa para a prova discursiva.' },
+  { question: 'As questões são de provas anteriores?', answer: 'Não. As cem questões são autorais, no formato Certo ou Errado. Os comentários explicam o gabarito e ajudam a retomar os conceitos. As três questões desta página foram retiradas da apostila.' },
+  { question: 'A apostila tem questões interativas?', answer: 'A interação é uma demonstração desta página. O produto entregue é um PDF: as questões, os gabaritos e os comentários estão organizados no próprio arquivo.' },
+  { question: 'Posso ler no celular ou imprimir?', answer: 'Sim. Você pode abrir o PDF em um leitor compatível no celular, tablet ou computador e imprimir para estudo pessoal. As páginas são A4; no celular, pode ser necessário ampliar o texto para ler com conforto.' },
+  { question: 'Como faço a compra?', answer: `O preço de lançamento é ${price}, em pagamento único. Os botões de compra levam ao checkout da Cakto, onde você confere as formas de pagamento e as condições de acesso antes de concluir o pedido.` },
+  { question: 'É uma publicação oficial da ANPD?', answer: 'Não. É uma publicação independente de Fernando Lisboa da Cruz, do Informática para Concurso, sem vínculo ou endosso da ANPD ou do Cebraspe.' },
+];
+const bookSchema = {
+  '@context': 'https://schema.org', '@type': 'Book',
+  name: 'ANPD 2027 — Tecnologia da Informação',
+  description: 'Apostila de conhecimentos específicos de TI com 150 páginas, dez capítulos e cem questões autorais comentadas.',
+  author: { '@type': 'Person', name: 'Fernando Lisboa da Cruz' },
+  bookFormat: 'https://schema.org/EBook', numberOfPages: 150, inLanguage: 'pt-BR',
+  image: new URL(ANPD_APOSTILA_COVER, Astro.site).href,
+  url: new URL(ANPD_APOSTILA_URL, Astro.site).href,
+  isAccessibleForFree: false,
+  offers: { '@type': 'Offer', price: price.replace(/[^\d,]/g, '').replace(',', '.'), priceCurrency: 'BRL', url: checkout },
+};
+---
+
+<BaseLayout title="Apostila ANPD 2027 — Tecnologia da Informação" seoTitle="Apostila ANPD 2027 TI: 150 páginas e 100 questões comentadas" description={`Conheça a apostila ANPD 2027 de Tecnologia da Informação: 150 páginas, 10 capítulos e 100 questões autorais comentadas. Veja amostras reais. Lançamento: ${price}.`} image={ANPD_APOSTILA_IMAGE} showSiteNavigation={false}>
+  <script type="application/ld+json" set:html={JSON.stringify(bookSchema)} />
+  <div class="anpd-sales">
+    <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+    <header class="sales-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Informática para Concurso — início"><img src="/images/logo-icon.webp" alt="" width="34" height="34" /><span>Informática<small>para Concurso</small></span></a>
+        <nav aria-label="Conheça a apostila"><a href="#amostra">Experimentar</a><a href="#capitulos">Conteúdo</a><a href="/" class="back-blog">Voltar ao blog <SalesArrow direction="diagonal" /></a></nav>
+      </div>
+    </header>
+
+    <section class="hero" id="conteudo" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="product-label">Cargo 4 · Conhecimentos específicos de TI</p>
+          <h1 id="hero-title">Tecnologia da Informação<br />para a ANPD 2027.</h1>
+          <p class="hero-description">Estude a teoria, conecte os conceitos e pratique com questões comentadas. Um roteiro de dez capítulos para organizar sua revisão no seu ritmo.</p>
+          <div class="hero-offer"><strong>{price}</strong><span>Preço de lançamento<br />Pagamento único · PDF</span></div>
+          <div class="hero-actions"><a class="action primary" href="#amostra">Experimentar uma questão <SalesArrow direction="down" /></a><a class="text-link" href={checkout} data-cakto-checkout="anpd-ti-2027" data-cakto-placement="hero">Comprar por {price} <SalesArrow /></a></div>
+          <p class="hero-footnote">Amostra gratuita, sem cadastro. Conheça o material antes de decidir.</p>
+        </div>
+        <figure class="hero-product"><img src={ANPD_APOSTILA_IMAGE} width="900" height="900" alt="Tablet sobre uma mesa exibindo a capa da apostila ANPD 2027 de Tecnologia da Informação" fetchpriority="high" /><figcaption>Produto digital em PDF · Fernando Lisboa da Cruz</figcaption></figure>
+      </div>
+      <dl class="wrap facts"><div><dt>Páginas de estudo</dt><dd>150</dd></div><div><dt>Capítulos organizados</dt><dd>10</dd></div><div><dt>Questões autorais comentadas</dt><dd>100</dd></div><div><dt>Formato dos itens</dt><dd class="fact-text">Certo ou Errado</dd></div></dl>
+    </section>
+
+    <section class="section sample-section" id="amostra" aria-labelledby="sample-heading">
+      <div class="wrap sample-grid"><div class="section-intro"><p class="section-label">Experimente antes</p><h2 id="sample-heading">Leia o item.<br />Confira seu raciocínio.</h2><p>Escolha Certo ou Errado e veja a explicação. São três questões autorais da apostila, sobre segurança da informação, bancos de dados e ITIL 4.</p><p class="small-note">No PDF completo, você encontra cem questões com gabaritos comentados para continuar a revisão.</p><a class="inline-link" href="#por-dentro">Ver páginas reais do PDF <SalesArrow direction="down" /></a></div><ApostilaSample modules={anpdSamples} totalQuestions={100} /></div>
+    </section>
+
+    <section class="section chapters-section" id="capitulos" aria-labelledby="chapters-heading">
+      <div class="wrap"><div class="section-heading"><div><p class="section-label">Seu roteiro de revisão</p><h2 id="chapters-heading">Dez capítulos.<br />Os assuntos conectados.</h2></div><p>Use o sumário clicável para localizar o tema da vez. Cada capítulo tem abertura, roteiro, teoria, revisão rápida e dez questões comentadas.</p></div>
+        <ol class="chapters">{chapters.map(([title, description], i) => <li><span class="chapter-number" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span><div><h3>{title}</h3><p>{description}</p></div></li>)}</ol>
+        <p class="scope-note">Conteúdo voltado aos conhecimentos específicos de TI do Cargo 4. Para organizar a preparação completa, consulte também as disciplinas básicas e as regras da prova no edital.</p>
+      </div>
+    </section>
+
+    <section class="section preview-section" id="por-dentro" aria-labelledby="preview-heading">
+      <div class="wrap"><div class="section-heading"><div><p class="section-label">Páginas reais do material</p><h2 id="preview-heading">A apostila, por dentro.</h2></div><p>Amplie as páginas para conhecer a diagramação, os diagramas, as questões e os comentários. São trechos do PDF que você vai estudar.</p></div>
+        <div class="preview-grid">{previews.map((preview, i) => <button class="preview" type="button" data-anpd-preview data-index={i} data-src={`/images/anpd2027/pagina-${preview.page}.webp`} data-title={preview.title} data-page={preview.page} aria-label={`Ampliar página ${preview.page}: ${preview.title}`}><span class="preview-image"><img src={`/images/anpd2027/pagina-${preview.page}.webp`} width="993" height="1404" alt={`Página ${preview.page} da apostila: ${preview.caption}`} loading="lazy" /><span class="preview-zoom" aria-hidden="true">Ampliar <SalesArrow direction="diagonal" /></span></span><strong>{preview.title}</strong><span class="preview-caption">Página {preview.page} · {preview.caption}</span></button>)}</div>
+        <p class="small-note">Amostra de quatro páginas. O arquivo completo tem 150 páginas A4.</p>
+      </div>
+    </section>
+
+    <section class="section study-section" aria-labelledby="study-heading"><div class="wrap study-grid"><div><p class="section-label">Uma rotina que cabe no seu estudo</p><h2 id="study-heading">Estude.<br />Responda.<br />Retome o que errou.</h2><p>O guia de estudo, o plano de revisão e a tabela de desempenho ajudam a acompanhar sua prática.</p></div><ol class="study-steps"><li><span>1</span><div><h3>Escolha o capítulo da vez</h3><p>Leia o roteiro e estude a teoria com o apoio dos exemplos, quadros e diagramas.</p></div></li><li><span>2</span><div><h3>Responda antes de consultar</h3><p>Julgue os dez itens do capítulo sem olhar o gabarito. Marque os conceitos que trouxeram dúvida.</p></div></li><li><span>3</span><div><h3>Volte ao comentário</h3><p>Confira a explicação e retome a teoria. Na próxima revisão, comece pelos assuntos em que encontrou dificuldade.</p></div></li></ol></div></section>
+
+    <section class="section author-section" aria-labelledby="author-heading"><div class="wrap author-grid"><img class="author-photo" src="/images/fernando-lisboa.png" width="240" height="240" alt="Fernando Lisboa, autor do Informática para Concurso" loading="lazy" /><div><p class="section-label">Quem organiza o seu estudo</p><h2 id="author-heading">Olá, eu sou Fernando Lisboa.</h2><p>Sou professor de Informática, formado em Análise e Desenvolvimento de Sistemas e responsável pelo Informática para Concurso.</p><p>Organizei esta apostila para conectar os assuntos de TI e apoiar a revisão com explicações, representações visuais e questões autorais comentadas.</p><a class="inline-link" href="/sobre-nos/">Conheça meu trabalho no blog <SalesArrow direction="diagonal" /></a></div></div></section>
+
+    <section class="section offer-section" id="oferta" aria-labelledby="offer-heading"><div class="wrap offer-grid"><div><p class="section-label">Seu próximo material de revisão</p><h2 id="offer-heading">Teoria e prática,<br />na mesma apostila.</h2><ul class="included"><li>150 páginas em PDF, formato A4</li><li>10 capítulos de conhecimentos específicos de TI</li><li>100 questões autorais com gabaritos comentados</li><li>Diagramas, exemplos e tabelas comparativas</li><li>Revisões rápidas e sumário clicável</li><li>Plano de revisão e tabela de desempenho</li></ul><p class="independent">Publicação independente, sem vínculo ou endosso da ANPD ou do Cebraspe.</p></div><div class="offer-card"><p class="offer-name">ANPD 2027 · Tecnologia da Informação</p><p class="launch">Preço de lançamento</p><p class="price">{price}</p><p class="payment-note">Pagamento único · Produto digital</p><a class="action primary" href={checkout} data-cakto-checkout="anpd-ti-2027" data-cakto-placement="oferta">Quero a apostila por {price} <SalesArrow /></a><p class="availability-note">Continue no checkout da Cakto para conferir as condições e concluir sua compra.</p><a class="support-link" href="mailto:fernandolisboa.dev@gmail.com">Tem uma dúvida? Fale comigo</a></div></div></section>
+
+    <section class="section faq-section" aria-labelledby="faq-heading"><div class="wrap faq-grid"><div><p class="section-label">Antes de decidir</p><h2 id="faq-heading">Ficou alguma dúvida?</h2><p>Conheça o formato e o que faz parte do material.</p></div><div class="faq-list">{faqs.map(faq => <details><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>)}</div></div></section>
+
+    <footer class="sales-footer"><div class="wrap footer-top"><a class="footer-brand" href="/">Informática para Concurso</a><a href="/concurso-anpd-2027/">Confira o guia do concurso ANPD <SalesArrow direction="diagonal" /></a></div><div class="wrap footer-bottom"><p>© {new Date().getFullYear()} Informática para Concurso</p><nav aria-label="Informações legais"><a href="/politica-de-privacidade/">Privacidade</a><a href="/politica-de-cookies/">Cookies</a><a href="#" data-open-cookie-settings>Configurações de cookies</a><a href="/fale-conosco/">Contato</a></nav></div></footer>
+
+    <div class="sticky-offer" data-anpd-sticky hidden><span><strong>{price}</strong><small>ANPD 2027 · Apostila de TI</small></span><a href={checkout} data-cakto-checkout="anpd-ti-2027" data-cakto-placement="barra-fixa">Comprar agora <SalesArrow /></a></div>
+    <dialog class="preview-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><div><p id="dialog-title">Prévia da apostila</p><span data-dialog-page></span></div><button type="button" data-close aria-label="Fechar prévia">✕</button></div><div class="dialog-image"><img data-dialog-image src="/images/anpd2027/pagina-8.webp" width="993" height="1404" alt="" /></div><div class="dialog-controls"><button type="button" data-prev>← Anterior</button><span data-dialog-counter></span><button type="button" data-next>Próxima →</button></div></dialog>
+  </div>
+  <CaktoTracking />
+</BaseLayout>
+
+<script>
+  const sales = document.querySelector<HTMLElement>('.anpd-sales');
+  if (sales) {
+    const dialog = sales.querySelector<HTMLDialogElement>('dialog')!;
+    const previews = [...sales.querySelectorAll<HTMLButtonElement>('[data-anpd-preview]')];
+    let active = 0;
+    let opener: HTMLButtonElement | null = null;
+    const display = (index: number) => {
+      active = (index + previews.length) % previews.length;
+      const data = previews[active].dataset;
+      const image = dialog.querySelector<HTMLImageElement>('[data-dialog-image]')!;
+      image.src = data.src!;
+      image.alt = `Página ${data.page}: ${data.title}`;
+      dialog.querySelector('#dialog-title')!.textContent = data.title!;
+      dialog.querySelector('[data-dialog-page]')!.textContent = `Página ${data.page} do PDF`;
+      dialog.querySelector('[data-dialog-counter]')!.textContent = `${active + 1} de ${previews.length}`;
+      dialog.querySelector('.dialog-image')!.scrollTop = 0;
+    };
+    previews.forEach((button, i) => button.addEventListener('click', () => { opener = button; display(i); dialog.showModal(); }));
+    dialog.querySelector('[data-close]')!.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => opener?.focus({ preventScroll: true }));
+    dialog.querySelector('[data-prev]')!.addEventListener('click', () => display(active - 1));
+    dialog.querySelector('[data-next]')!.addEventListener('click', () => display(active + 1));
+    dialog.addEventListener('keydown', (event) => {
+      if (event.key === 'ArrowLeft') { event.preventDefault(); display(active - 1); }
+      if (event.key === 'ArrowRight') { event.preventDefault(); display(active + 1); }
+    });
+    const sticky = sales.querySelector<HTMLElement>('[data-anpd-sticky]')!;
+    if ('IntersectionObserver' in window) {
+      let heroVisible = true;
+      let offerVisible = false;
+      const observer = new IntersectionObserver(entries => {
+        entries.forEach(entry => { if (entry.target.id === 'conteudo') heroVisible = entry.isIntersecting; if (entry.target.id === 'oferta') offerVisible = entry.isIntersecting; });
+        sticky.hidden = heroVisible || offerVisible;
+      });
+      observer.observe(sales.querySelector('#conteudo')!);
+      observer.observe(sales.querySelector('#oferta')!);
+    }
+  }
+</script>
+
+<style>
+  .anpd-sales { --navy: #102840; --blue: #2363a1; --gold: #e9b84b; --paper: #f2f5f8; --text: #263647; color-scheme: light; color: var(--text); background: #fff; font-family: var(--f-inter, Arial), sans-serif; }
+  .anpd-sales :is(h1,h2,h3) { font-family: var(--f-archivo, Arial), sans-serif; color: inherit; letter-spacing: -.035em; }
+  .anpd-sales :is(a,button,summary):focus-visible { outline: 3px solid #2363a1; outline-offset: 5px; }
+  .anpd-sales :is(.hero,.sales-header,.offer-section,.sales-footer) a:focus-visible { outline-color: var(--gold); }
+  .anpd-sales [hidden] { display: none !important; }
+  .anpd-sales section[id] { scroll-margin-top: 24px; }
+  .wrap { width: min(1160px, calc(100% - 64px)); margin-inline: auto; }
+  .skip { position: fixed; top: 12px; left: 16px; z-index: 100; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; padding: 0; background: #fff; color: var(--navy); }
+  .skip:focus { width: auto; height: auto; overflow: visible; clip-path: none; white-space: normal; padding: 12px; }
+  .sales-header { background: var(--navy); color: #fff; }
+  .header-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; padding-block: 22px; border-bottom: 1px solid #ffffff26; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 21px; font-weight: 800; line-height: 1.15; }
+  .brand img { flex: none; }
+  .brand small { display: block; color: #c5d3e2; font-size: 11px; font-weight: 500; margin-top: 3px; }
+  nav { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; font-size: .85rem; }
+  nav a { text-decoration: none; padding-block: 10px; }
+  nav a:hover { color: var(--gold); }
+  .back-blog { border-left: 1px solid #ffffff30; padding-left: 28px; }
+  .hero { background: var(--navy); color: #fff; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: center; padding-block: 64px 48px; }
+  .product-label { color: #d5dfeb; font-size: .8rem; line-height: 1.6; margin: 0 0 22px; }
+  h1 { font-size: clamp(2.25rem, 3.65vw, 3.2rem); line-height: 1.12; font-weight: 800; margin: 0; }
+  .hero-description { color: #c3d1df; max-width: 48ch; font-size: 1.05rem; line-height: 1.8; margin: 24px 0; }
+  .hero-offer { display: flex; align-items: center; gap: 18px; margin: 28px 0; }
+  .hero-offer strong { font-size: 2.2rem; font-weight: 700; letter-spacing: -.04em; white-space: nowrap; }
+  .hero-offer > span { color: #c3d1df; border-left: 1px solid #ffffff40; padding-left: 18px; font-size: .76rem; line-height: 1.7; }
+  .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 20px; }
+  .action { display: inline-flex; align-items: center; justify-content: center; gap: 16px; min-height: 54px; padding: 16px 20px; border-radius: 9px; text-decoration: none; font-size: .9rem; font-weight: 700; text-align: center; line-height: 1.4; }
+  .primary { background: var(--gold); color: #102840; }
+  .primary:hover { background: #f3cb73; }
+  .text-link { color: #edf3f9; font-size: .86rem; text-underline-offset: 5px; }
+  .hero-footnote { color: #b0c1d4; font-size: .72rem; line-height: 1.6; margin: 18px 0 0; }
+  .hero-product { margin: 0; min-width: 0; }
+  .hero-product img { display: block; width: 100%; height: auto; object-fit: contain; border-radius: 10px; box-shadow: 0 20px 38px #0004; }
+  .hero-product figcaption { color: #b8c9d9; text-align: center; font-size: .7rem; line-height: 1.5; margin-top: 13px; }
+  .facts { display: grid; grid-template-columns: 1fr 1fr 1.3fr 1.2fr; border-top: 1px solid #ffffff30; padding-block: 24px 30px; }
+  .facts > div { display: flex; flex-direction: column-reverse; gap: 7px; padding-inline: 30px; border-left: 1px solid #ffffff30; }
+  .facts > div:first-child { padding-left: 0; border: 0; }
+  .facts dt { color: #c3d1df; font-size: .75rem; line-height: 1.5; }
+  .facts dd { margin: 0; font-size: 1.7rem; font-weight: 700; letter-spacing: -.03em; }
+  .facts .fact-text { font-size: 1.05rem; line-height: 2; }
+  .section { padding-block: 88px; }
+  .section h2 { font-size: clamp(1.8rem,3vw,2.6rem); line-height: 1.15; font-weight: 800; margin: 0 0 24px; }
+  .section p { font-size: .96rem; line-height: 1.8; }
+  .section-label { margin: 0 0 14px !important; color: #526579; font-size: .78rem !important; font-weight: 600; }
+  .section-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: end; margin-bottom: 40px; }
+  .section-heading h2 { margin-bottom: 0; }
+  .section-heading > p { color: #526579; margin: 0; max-width: 52ch; }
+  .sample-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 80px; align-items: start; }
+  .section-intro > p { color: #526579; }
+  .small-note { color: #526579; font-size: .79rem !important; line-height: 1.75; }
+  .inline-link { display: inline-flex; align-items: center; gap: 10px; color: #2363a1; font-weight: 600; font-size: .85rem; text-underline-offset: 5px; }
+  .chapters-section,.study-section,.faq-section { background: var(--paper); }
+  .chapters { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; padding: 0; margin: 0; list-style: none; }
+  .chapters li { display: flex; align-items: start; gap: 20px; padding-block: 24px; border-top: 1px solid #d8e2eb; }
+  .chapter-number { color: #2363a1; font-size: 1.4rem; font-weight: 700; letter-spacing: -.04em; min-width: 31px; }
+  .chapters h3 { font-size: 1.04rem; font-weight: 700; line-height: 1.45; margin: 0 0 8px; }
+  .chapters p { color: #526579; font-size: .84rem; line-height: 1.7; margin: 0; }
+  .scope-note { margin: 28px 0 0; max-width: 88ch; color: #526579; font-size: .8rem !important; }
+  .preview-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 26px; margin-bottom: 24px; }
+  .preview { min-width: 0; border: 0; padding: 0; background: transparent; text-align: left; color: var(--text); cursor: pointer; font-family: inherit; }
+  .preview-image { position: relative; display: block; padding: 10px; background: #edf1f6; border: 1px solid #d8e2eb; border-radius: 8px; }
+  .preview-image img { width: 100%; height: auto; display: block; object-fit: contain; box-shadow: 0 3px 9px #10284020; }
+  .preview-zoom { display: inline-flex; align-items: center; gap: 7px; color: #2363a1; font-size: .73rem; padding-top: 10px; }
+  .preview strong { display: block; font-size: .9rem; line-height: 1.5; margin: 15px 0 6px; }
+  .preview-caption { display: block; color: #526579; font-size: .73rem; line-height: 1.65; }
+  .study-grid,.offer-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+  .study-grid > div > p { max-width: 42ch; color: #526579; }
+  .study-steps { padding: 0; margin: 0; list-style: none; }
+  .study-steps li { display: flex; align-items: start; gap: 20px; padding: 22px 0; border-top: 1px solid #d8e2eb; }
+  .study-steps li > span { display: grid; place-items: center; flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: white; font-size: .88rem; font-weight: 700; }
+  .study-steps h3 { margin: 0 0 8px; font-size: 1rem; }
+  .study-steps p { margin: 0; color: #526579; font-size: .87rem; }
+  .author-grid { display: grid; grid-template-columns: 240px 1fr; gap: 70px; max-width: 940px; align-items: center; }
+  .author-photo { width: 240px; height: 240px; object-fit: cover; border-radius: 50%; }
+  .author-grid p { color: #526579; }
+  .offer-section { background: var(--navy); color: #fff; }
+  .offer-section .section-label { color: #c3d1df; }
+  .included { padding: 0; margin: 0 0 24px; list-style: none; }
+  .included li { position: relative; padding: 9px 0 9px 28px; font-size: .9rem; line-height: 1.65; }
+  .included li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+  .independent { color: #b8c9d9; max-width: 48ch; font-size: .74rem !important; }
+  .offer-card { padding: 36px; border-radius: 16px; border: 1px solid #ffffff30; background: #ffffff08; }
+  .offer-name { margin: 0 0 24px; font-size: 1rem !important; font-weight: 600; }
+  .launch { margin: 0 !important; color: #edd29a; font-size: .78rem !important; }
+  .price { font-size: 3.5rem !important; letter-spacing: -.05em; font-weight: 800; line-height: 1.3 !important; margin: 4px 0; white-space: nowrap; }
+  .payment-note { color: #c3d1df; margin: 0 0 25px; font-size: .8rem !important; }
+  .offer-card .action { width: 100%; }
+  .availability-note { color: #b8c9d9; font-size: .73rem !important; margin: 18px 0; }
+  .support-link { font-size: .8rem; color: #e6edf5; text-underline-offset: 4px; }
+  .faq-grid { display: grid; grid-template-columns: .8fr 1.2fr; gap: 80px; }
+  .faq-grid > div > p { color: #526579; }
+  .faq-list details { border-bottom: 1px solid #d8e2eb; }
+  .faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 23px 0; cursor: pointer; font-size: .9rem; font-weight: 600; list-style: none; line-height: 1.5; }
+  .faq-list summary::-webkit-details-marker { display: none; }
+  .faq-list summary span { flex: none; color: #2363a1; font-size: 1.2rem; }
+  .faq-list details[open] summary span { transform: rotate(45deg); }
+  .faq-list details p { color: #526579; font-size: .87rem; margin: 0 0 24px; }
+  .sales-footer { padding-block: 36px 26px; background: #0c2033; color: #c3d1df; }
+  .footer-top,.footer-bottom { display: flex; justify-content: space-between; gap: 24px; align-items: center; }
+  .footer-top { padding-bottom: 30px; }
+  .footer-top a { font-size: .82rem; text-underline-offset: 4px; }
+  .footer-brand { font-size: 1.1rem !important; font-weight: 700; text-decoration: none; color: #fff; }
+  .footer-bottom { border-top: 1px solid #ffffff20; padding-top: 24px; }
+  .footer-bottom p,.footer-bottom nav { font-size: .7rem; line-height: 1.6; }
+  .footer-bottom nav { gap: 18px; }
+  .sticky-offer { position: fixed; inset: auto 0 0; z-index: 40; display: flex; align-items: center; justify-content: center; gap: 36px; padding: 12px 24px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid #ffffff30; background: #102840f5; color: #fff; box-shadow: 0 -8px 25px #0002; }
+  .sticky-offer > span { display: flex; flex-direction: column; gap: 3px; }
+  .sticky-offer strong { font-size: 1.25rem; line-height: 1.3; }
+  .sticky-offer small { font-size: .68rem; color: #c3d1df; }
+  .sticky-offer > a { display: inline-flex; align-items: center; justify-content: center; gap: 12px; padding: 12px 18px; border-radius: 8px; background: var(--gold); color: #102840; text-decoration: none; font-size: .85rem; font-weight: 700; }
+  .preview-dialog { width: min(900px,calc(100% - 32px)); max-height: 92dvh; padding: 0; border: 0; border-radius: 12px; background: #f2f5f8; color: var(--text); box-shadow: 0 24px 100px #0005; }
+  .preview-dialog::backdrop { background: #071625d9; }
+  .dialog-header,.dialog-controls { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 22px; }
+  .dialog-header p { margin: 0 0 5px; font-weight: 700; font-size: .95rem; }
+  .dialog-header span,.dialog-controls { font-size: .75rem; }
+  .dialog-header button,.dialog-controls button { border: 1px solid #d8e2eb; border-radius: 6px; padding: 10px 13px; background: #fff; cursor: pointer; color: var(--text); }
+  .dialog-image { overflow-y: auto; max-height: calc(92dvh - 155px); padding: 16px; background: #dce4ed; }
+  .dialog-image img { display: block; width: 100%; height: auto; margin: auto; }
+  @media(max-width:900px) {
+    .hero-grid { gap: 34px; }
+    .hero-actions { gap: 18px; }
+    .hero-actions .action { width: 100%; }
+    .sample-grid,.section-heading,.study-grid,.offer-grid,.faq-grid { gap: 38px; }
+    .chapters { gap: 0 28px; }
+    .facts > div { padding-inline: 18px; }
+    .preview-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 32px; }
+    .author-grid { gap: 40px; grid-template-columns: 190px 1fr; }
+    .author-photo { width: 190px; height: 190px; }
+  }
+  @media(max-width:650px) {
+    .wrap { width: calc(100% - 36px); }
+    .header-inner { padding-block: 18px; gap: 16px; }
+    .brand { font-size: 18px; gap: 8px; }
+    .brand img { width: 28px; height: 28px; }
+    .brand small { font-size: 10px; }
+    .sales-header nav { gap: 16px; font-size: .74rem; }
+    .back-blog { display: none; }
+    .hero-grid { grid-template-columns: 1fr; gap: 36px; padding-block: 40px 28px; }
+    h1 { font-size: clamp(2rem,8.8vw,2.65rem); }
+    .hero-description { font-size: .96rem; line-height: 1.75; }
+    .product-label { margin-bottom: 18px; font-size: .73rem; }
+    .hero-offer strong { font-size: 2rem; }
+    .hero-actions { align-items: stretch; }
+    .hero-actions .text-link { display: inline-flex; justify-content: center; gap: 10px; width: 100%; padding: 8px; }
+    .hero-product { width: min(100%,390px); justify-self: center; }
+    .facts { grid-template-columns: 1fr 1fr; gap: 22px 0; padding-block: 24px 30px; }
+    .facts > div { padding-inline: 18px; }
+    .facts > div:nth-child(odd) { border-left: 0; padding-left: 0; }
+    .facts dd { font-size: 1.5rem; }
+    .facts .fact-text { font-size: 1rem; }
+    .facts dt { font-size: .7rem; }
+    .section { padding-block: 54px; }
+    .section h2 { font-size: 2rem; }
+    .sample-grid,.section-heading,.study-grid,.offer-grid,.faq-grid,.author-grid { grid-template-columns: 1fr; gap: 32px; }
+    .section-heading { margin-bottom: 28px; }
+    .chapters { grid-template-columns: 1fr; }
+    .chapters li { gap: 16px; padding-block: 20px; }
+    .preview-grid { gap: 24px 14px; }
+    .preview-image { padding: 7px; }
+    .preview strong { font-size: .8rem; }
+    .preview-caption { font-size: .68rem; }
+    .author-photo { width: 160px; height: 160px; }
+    .offer-card { padding: 26px 22px; }
+    .price { font-size: 3rem !important; }
+    .offer-card .action { font-size: .85rem; padding-inline: 13px; gap: 10px; }
+    .footer-top,.footer-bottom { flex-direction: column; align-items: start; gap: 18px; }
+    .sales-footer { padding-bottom: 110px; }
+    .footer-bottom nav { gap: 9px 18px; }
+    .sticky-offer { justify-content: space-between; gap: 12px; padding-inline: 16px; }
+    .sticky-offer strong { font-size: 1.15rem; }
+    .sticky-offer small { font-size: .61rem; }
+    .sticky-offer > a { padding: 12px 14px; font-size: .79rem; }
+    .dialog-header,.dialog-controls { padding: 13px; }
+    .dialog-image { padding: 6px; }
+  }
+</style>
