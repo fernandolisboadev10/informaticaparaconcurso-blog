@@ -48,7 +48,7 @@ const ibgeSections = showIbgeOffer ? (await Astro.slots.render('default'))?.spli
 const ibgePlacement = slug === 'concurso-ibge-2026' ? 'concurso-ibge' : 'conteudo-programatico';
 const ibgeInlineSlots = [`${ibgePlacement}-banner`, `${ibgePlacement}-contextual`];
 const showAnpdOffer = slug === 'concurso-anpd-2027';
-const anpdSections = showAnpdOffer ? (await Astro.slots.render('default'))?.split('<!--anpd-apostila-banner-->') : undefined;
+const anpdSections = showAnpdOffer ? (await Astro.slots.render('default'))?.split(/<!--(anpd|cebraspe)-apostila-banner-->/g) : undefined;
 
 const formattedDate = date.toLocaleDateString('pt-BR', {
   day: '2-digit',
@@ -161,11 +161,12 @@ const breadcrumbSchema = {
               id={index === 1 ? 'questoes' : `questoes-${index}`}
               startNumber={quiz!.questions.findIndex((question) => question.module === section) + 1}
             />
-          )) : anpdSections ? anpdSections.map((section, index) => (
-            <>
-              {index > 0 && <AnpdApostilaBanner slot={`anpd-artigo-${index}`} />}
-              <Fragment set:html={section} />
-            </>
+          )) : anpdSections ? anpdSections.map((section, index) => index % 2 === 0 ? (
+            <Fragment set:html={section} />
+          ) : section === 'cebraspe' ? (
+            <ApostilaBanner slot={`anpd-cebraspe-${index}`} variant="wide" />
+          ) : (
+            <AnpdApostilaBanner slot={`anpd-artigo-${index}`} />
           )) : ibgeSections ? ibgeSections.map((section, index) => (
             <>
               {index > 0 && <ApostilaBanner product="ibge-recenseador" slot={ibgeInlineSlots[index - 1]} />}

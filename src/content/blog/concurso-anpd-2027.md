@@ -4,7 +4,7 @@ seoTitle: "Concurso ANPD 2027: edital e vagas de TI"
 description: "Veja o edital ANPD 2027, as 5 vagas de TI, requisitos, etapas, conteúdo específico e um cronograma de estudos até a prova Cebraspe."
 category: "Concursos"
 date: 2026-12-22T12:00:00-03:00
-updated: 2026-12-22T12:00:00-03:00
+updated: 2026-12-26T19:43:47.432Z
 readingTime: "8 min"
 image: "./images/concurso-anpd-2027-fachada-sem-estudante.png"
 imageAlt: "Imagem ilustrativa da fachada identificada como ANPD, com pessoas ao fundo"
@@ -36,6 +36,8 @@ As inscrições estão previstas de **28 de dezembro de 2026 a 25 de janeiro de 
 | Provas objetiva e discursiva | 18/04/2027 |
 | Lotação e curso de formação | Brasília (DF) |
 
+Para organizar a revisão dos conhecimentos específicos do Cargo 4, conheça a [apostila ANPD 2027 de Tecnologia da Informação](/apostilaanpd2027/). A página apresenta o conteúdo e amostras reais do PDF.
+
 <!--anpd-apostila-banner-->
 
 ## Quais são as vagas e os requisitos para TI?
@@ -51,6 +53,10 @@ A primeira etapa inclui prova objetiva, prova discursiva e avaliação de títul
 A objetiva segue o modelo de itens de julgamento do Cebraspe. São **50 itens de conhecimentos básicos e 70 de conhecimentos específicos**, com duração total prevista de cinco horas. De acordo com a regra do edital, uma resposta correta soma um ponto, uma errada subtrai um ponto e item deixado em branco não altera a pontuação. A discursiva vale 40 pontos e inclui uma questão sobre conhecimentos básicos e uma questão sobre conhecimentos específicos.
 
 Leia o edital para conferir os critérios mínimos, as regras para marcação do cartão, as etapas e os procedimentos de convocação. Para revisar o perfil da banca, veja também nosso guia sobre [como o Cebraspe cobra Informática em concursos](/cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica/).
+
+Para reforçar a prática, a [apostila com 552 questões Cebraspe comentadas de Informática](/apostilacebraspe/) oferece treino organizado por matéria, incluindo sistemas operacionais, redes e segurança. Selecione os assuntos que correspondem ao edital do Cargo 4: o material é um complemento de fundamentos de Informática à preparação específica de TI.
+
+<!--cebraspe-apostila-banner-->
 
 ## Conteúdo programático de TI da ANPD
 
@@ -99,9 +105,9 @@ Para itens de certo ou errado, evite responder por impulso. Identifique o termo 
 
 ## Apostila de TI para o concurso ANPD
 
-Para acompanhar os dez blocos do conteúdo específico em um só material, a **Apostila Premium ANPD 2027 — Tecnologia da Informação** reúne teoria organizada, quadros de revisão, representações visuais e questões comentadas. O PDF tem **150 páginas, 10 capítulos e 100 questões autorais comentadas**, com conteúdo preparado para apoiar a revisão do edital.
+Para acompanhar os dez blocos do conteúdo específico em um só material, a **[Apostila Premium ANPD 2027 — Tecnologia da Informação](/apostilaanpd2027/)** reúne teoria organizada, quadros de revisão, representações visuais e questões comentadas. O PDF tem **150 páginas, 10 capítulos e 100 questões autorais comentadas**, com conteúdo preparado para apoiar a revisão do edital.
 
-O material é independente e não é publicado nem endossado pela ANPD ou pelo Cebraspe. Confira a descrição e as condições de compra na página segura da Cakto.
+O material é independente e não é publicado nem endossado pela ANPD ou pelo Cebraspe. Veja as páginas de amostra e as condições na [página da apostila ANPD](/apostilaanpd2027/). Os botões de compra levam ao checkout da Cakto.
 
 <!--anpd-apostila-banner-->
 
