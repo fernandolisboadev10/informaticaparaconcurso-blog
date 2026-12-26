@@ -4,7 +4,7 @@ seoTitle: "Concurso ANPD 2027: edital e vagas de TI"
 description: "Veja o edital ANPD 2027, as 5 vagas de TI, requisitos, etapas, conteúdo específico e um cronograma de estudos até a prova Cebraspe."
 category: "Concursos"
 date: 2026-12-22T12:00:00-03:00
-updated: 2026-12-26T19:43:47.432Z
+updated: 2026-12-26T19:48:24.108Z
 readingTime: "8 min"
 image: "./images/concurso-anpd-2027-fachada-sem-estudante.png"
 imageAlt: "Imagem ilustrativa da fachada identificada como ANPD, com pessoas ao fundo"
@@ -110,6 +110,32 @@ Para acompanhar os dez blocos do conteúdo específico em um só material, a **[
 O material é independente e não é publicado nem endossado pela ANPD ou pelo Cebraspe. Veja as páginas de amostra e as condições na [página da apostila ANPD](/apostilaanpd2027/). Os botões de compra levam ao checkout da Cakto.
 
 <!--anpd-apostila-banner-->
+
+## Perguntas frequentes sobre o concurso ANPD 2027
+
+### Quando abrem as inscrições para o concurso ANPD?
+
+As inscrições estão previstas de **28 de dezembro de 2026 a 25 de janeiro de 2027**, pela [página oficial do concurso no Cebraspe](https://www.cebraspe.org.br/concursos/anpd_26). Confira nesse endereço os horários, as orientações de pagamento e eventuais retificações.
+
+### Quando será a prova da ANPD 2027?
+
+As provas objetiva e discursiva estão previstas para **18 de abril de 2027**. Acompanhe os comunicados oficiais para confirmar a data, os horários e o local de aplicação.
+
+### Quantas vagas são destinadas à área de Tecnologia da Informação?
+
+O edital prevê **5 vagas imediatas para Tecnologia da Informação**, além de cadastro de reserva. No conjunto das quatro formações, são 50 vagas imediatas. Confira no edital a distribuição das vagas e os requisitos de cada formação.
+
+### Qual é a banca e como funciona a prova objetiva?
+
+A organizadora é o **Cebraspe**. A prova objetiva tem 50 itens de conhecimentos básicos e 70 de conhecimentos específicos, no formato de julgamento: cada acerto soma um ponto, cada erro subtrai um ponto e um item em branco não altera a pontuação, conforme o edital.
+
+### A apostila ANPD reúne todas as disciplinas do concurso?
+
+A [apostila ANPD 2027](/apostilaanpd2027/) concentra os conhecimentos específicos de TI do Cargo 4, em 150 páginas, dez capítulos e cem questões autorais comentadas. Para uma preparação completa, inclua também os conhecimentos básicos e o treino da prova discursiva no seu planejamento.
+
+### A apostila Cebraspe pode complementar o estudo para a ANPD?
+
+Sim. A [apostila de 552 questões Cebraspe comentadas](/apostilacebraspe/) pode apoiar o treino dos fundamentos de Informática, incluindo sistemas operacionais, redes e segurança. Escolha as questões dos assuntos presentes no edital da ANPD e combine esse treino com o estudo específico do Cargo 4. As 552 questões são de Informática para diferentes concursos, não uma seleção exclusiva para a ANPD.
 
 ## Onde consultar o edital e fazer a inscrição?
 
