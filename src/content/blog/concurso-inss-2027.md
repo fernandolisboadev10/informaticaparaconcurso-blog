@@ -1,134 +1,204 @@
 ---
-title: "Concurso INSS 2027: 10 mil vagas foram solicitadas? Veja a situação"
-seoTitle: "Concurso INSS 2027: vagas, edital e situação atual"
-description: "Concurso INSS 2027: saiba o que é oficial sobre o pedido de 10 mil vagas, os cargos previstos, a autorização, o edital e como começar a estudar."
+title: "Concurso INSS 2027: situação atual e o que estudar pelo último edital"
+seoTitle: "Concurso INSS 2027: último edital, matérias e salários"
+description: "Concurso INSS 2027 sem edital confirmado: veja a banca do último concurso de Técnico, conteúdo programático, Informática e salários de referência."
 category: "Concursos"
 date: 2026-12-19T09:00:00-03:00
-updated: 2026-12-20T00:30:00-03:00
+updated: 2026-12-26T19:57:03.446Z
 draft: false
-readingTime: "8 min"
+readingTime: "12 min"
 image: "./images/concurso-inss-2027-fachada.png"
-imageAlt: "Fachada de uma unidade do INSS com uma pessoa chegando para trabalhar pela manhã"
-tags: ["Concurso INSS 2027", "INSS", "Técnico do Seguro Social", "Analista do Seguro Social", "Concursos Públicos"]
+imageAlt: "Imagem ilustrativa da fachada de uma unidade do INSS"
+tags: ["Concurso INSS 2027", "INSS", "Técnico do Seguro Social", "Analista do Seguro Social", "Conteúdo programático", "Informática"]
 related:
   - como-estudar-para-concurso
   - como-estudar-informatica-para-concurso
-  - concurso-publico-2026
+  - concursos-publicos-2027
 ---
 
-O **concurso INSS 2027** entrou no radar dos concurseiros depois que o Instituto Nacional do Seguro Social solicitou a inclusão de **10 mil vagas** na Proposta de Lei Orçamentária Anual (PLOA) de 2027. A notícia aumenta a expectativa por um novo edital, mas é importante separar o que já foi formalizado do que ainda depende de autorização do governo.
+O **concurso INSS 2027 ainda não tem novo edital confirmado**. Quem pretende começar a estudar pode usar uma referência concreta: o **último edital de Técnico do Seguro Social, de 2022, organizado pelo Cebraspe**. Ele permite conhecer as disciplinas, organizar a revisão e resolver provas anteriores enquanto se acompanha uma eventual autorização.
 
-Até o momento, não há edital publicado, banca definida, data de prova ou inscrições abertas para um novo concurso do INSS. O próprio instituto publicou um alerta sobre falsas cobranças e informou que não existe autorização para um novo certame. Por isso, este artigo será atualizado sempre que surgir uma confirmação oficial.
+Neste guia, você encontra o conteúdo programático dessa seleção, um roteiro de Informática e referências de remuneração com o ano de cada edital. **O programa de 2022 é uma base de preparação, não o conteúdo oficial de uma prova de 2027.** As exigências de uma futura seleção poderão mudar.
+
+Também é necessário distinguir os cargos: para **Analista do Seguro Social**, houve seleção pelo **CPNU 2, em 2025, com organização da FGV**. Por isso, dizer apenas que o último concurso do INSS foi em 2022 pode confundir quem busca uma vaga de nível superior.
 
 ## Concurso INSS 2027 está confirmado?
 
-Ainda não. O INSS encaminhou um pedido de autorização ao Ministério da Gestão e da Inovação em Serviços Públicos (MGI), mas o pedido não equivale à autorização do concurso.
+Até a atualização deste artigo, não foi localizada confirmação oficial de um novo edital para 2027, de sua banca ou de datas de inscrição e prova. O [alerta oficial do INSS sobre falsas inscrições](https://www.gov.br/inss/pt-br/assuntos/noticias/atencao-nao-ha-inscricoes-abertas-para-concurso-do-inss-cuidado-com-golpes) informa que não havia autorização nem período de inscrições aberto para um novo concurso na data do comunicado.
 
-Para que a seleção avance, o governo ainda precisa autorizar o provimento, definir o quantitativo liberado e permitir a publicação do edital. Depois disso, o INSS poderá formar a comissão, contratar uma banca organizadora e divulgar o cronograma.
+Um pedido de vagas e uma previsão orçamentária são etapas diferentes da autorização e da publicação do edital. Da mesma forma, a convocação de aprovados de uma seleção anterior não abre novas inscrições.
 
-Existe, portanto, uma expectativa concreta de novo concurso, mas não é correto dizer que o edital ou a prova de 2027 já estão garantidos. A declaração da ministra da Gestão sobre a possibilidade de um concurso de nível superior em 2027 também reforçou o cenário, mas não informou cargos, vagas ou datas específicas para o INSS.
-
-## Quantas vagas foram solicitadas para o INSS?
-
-O pedido mais recente prevê **10 mil vagas**, distribuídas entre Técnico e Analista do Seguro Social:
-
-| Cargo | Escolaridade da carreira | Vagas solicitadas |
-| --- | --- | ---: |
-| Técnico do Seguro Social | Nível médio | 8.501 |
-| Analista do Seguro Social | Nível superior | 1.499 |
-| **Total** | — | **10.000** |
-
-Esses números são do pedido apresentado pelo INSS para o planejamento de 2027. Eles não representam vagas autorizadas e não devem ser somados a pedidos anteriores do órgão. O número final, caso o concurso seja autorizado, poderá ser menor ou diferente.
-
-## Quais cargos podem aparecer no concurso INSS 2027?
-
-### Técnico do Seguro Social
-
-O cargo de Técnico do Seguro Social é historicamente um dos mais procurados do INSS e aparece no pedido com 8.501 vagas. A carreira exige nível médio, mas as regras do próximo edital ainda não foram publicadas.
-
-O técnico atua em atividades de atendimento, análise e instrução de processos relacionados aos serviços previdenciários e assistenciais. As atribuições, a remuneração, a distribuição das vagas e as etapas da seleção só poderão ser confirmadas pelo edital.
-
-### Analista do Seguro Social
-
-O pedido também inclui 1.499 vagas para Analista do Seguro Social. Trata-se de uma carreira de nível superior, com especialidades e requisitos que podem variar conforme a necessidade do instituto.
-
-Ainda não foi divulgado quais formações serão aceitas no próximo concurso. Quem pretende disputar esse cargo deve aguardar o detalhamento oficial antes de escolher uma especialidade ou comprar um curso específico.
-
-## Quando sai o edital do concurso INSS?
-
-Não existe data oficial para a publicação do edital. A sequência esperada é:
-
-1. autorização do concurso pelo MGI;
-2. definição do número de vagas e dos cargos;
-3. formação da comissão organizadora;
-4. escolha ou contratação da banca;
-5. publicação do edital;
-6. abertura das inscrições e aplicação das provas.
-
-Uma previsão de edital ou de prova pode mudar enquanto essas etapas não forem concluídas. Por isso, o candidato deve acompanhar o [portal oficial do INSS](https://www.gov.br/inss/pt-br) e as publicações do governo, em vez de confiar em anúncios que prometem inscrição antecipada.
-
-## O que estudar para o concurso do INSS enquanto o edital não sai?
-
-O melhor momento para começar é antes da autorização. Porém, o estudo precisa ser estratégico: use o último edital e provas anteriores como referência, sem tratar esse conteúdo como definitivo para 2027.
-
-Uma base inicial pode incluir:
-
-- Língua Portuguesa e interpretação de textos;
-- Direito Constitucional e Direito Administrativo;
-- legislação previdenciária e seguridade social;
-- raciocínio lógico e matemática básica;
-- informática para concursos;
-- resolução de questões de provas anteriores.
-
-O conteúdo pode mudar de acordo com o cargo, a banca e as decisões do governo. Para não perder tempo, monte um ciclo de estudos com disciplinas comuns, faça questões desde o começo e deixe um espaço semanal para acompanhar as notícias oficiais.
-
-Na parte de informática, revise principalmente sistemas operacionais, editores de texto, planilhas, segurança da informação, internet e redes. A [aula de informática para concursos](/como-estudar-informatica-para-concurso/) ajuda a organizar essa preparação sem depender de um edital que ainda não existe.
-
-## Há inscrições abertas para o concurso INSS 2027?
-
-Não. Não há inscrições abertas para um novo concurso do INSS 2027, nem cobrança de taxa, nem plataforma oficial de inscrição divulgada.
-
-Desconfie de páginas que anunciam “últimas vagas”, pedem pagamento por Pix ou prometem acesso a um edital exclusivo. O INSS já alertou que candidatos receberam mensagens falsas sobre inscrição, local de prova e reembolso.
-
-Quando houver concurso autorizado, a inscrição será divulgada no edital e no site da banca organizadora. Até lá, não informe seus dados nem faça pagamentos em links recebidos por redes sociais ou aplicativos de mensagem.
-
-## Resumo da situação do concurso INSS 2027
-
-| Informação | Situação atual |
+| Informação sobre uma nova seleção em 2027 | O que o candidato pode considerar |
 | --- | --- |
-| Novo concurso solicitado | Sim |
-| Vagas solicitadas | 10 mil |
-| Técnico do Seguro Social | 8.501 vagas no pedido |
-| Analista do Seguro Social | 1.499 vagas no pedido |
-| Autorização do MGI | Ainda não publicada |
-| Edital | Não publicado |
-| Banca organizadora | Não definida |
-| Inscrições | Não estão abertas |
+| Novo edital | Ainda sem publicação confirmada |
+| Banca e cronograma | Aguardar divulgação oficial |
+| Número de vagas | Um pedido não garante o quantitativo autorizado |
+| Conteúdo da futura prova | Ainda não definido em novo edital |
+| Preparação para Técnico | Usar o edital de 2022 como referência histórica |
+| Preparação para Analista | Consultar o bloco e a especialidade do CPNU 2 |
+
+### E o pedido de 10 mil vagas para o INSS?
+
+A [cobertura da Folha Dirigida sobre o pedido de vagas](https://folha.qconcursos.com/n/concurso-inss) relata uma solicitação para o planejamento de 2027 com **8.501 vagas de Técnico e 1.499 de Analista**, totalizando 10 mil. Esses números são atribuídos ao pedido divulgado pela imprensa; **não são vagas de um edital aberto**.
+
+O que deve orientar uma decisão de inscrição é a publicação oficial que autorize e regulamente a nova seleção. Acompanhe o [portal do INSS](https://www.gov.br/inss/pt-br), o Ministério da Gestão e o Diário Oficial da União.
+
+## Qual banca fez o último concurso do INSS?
+
+A resposta depende do cargo:
+
+| Cargo | Referência de seleção | Banca |
+| --- | --- | --- |
+| Técnico do Seguro Social | Edital nº 1 – INSS, de 12 de setembro de 2022 | Cebraspe |
+| Analista do Seguro Social | CPNU 2, regido pelo Edital Enap nº 114/2025 | FGV |
+
+A documentação de Técnico está na [página do INSS 2022 no Cebraspe](https://www.cebraspe.org.br/concursos/INSS_22). Para Analista, o próprio INSS registra [nomeações de aprovados no CPNU 2](https://www.gov.br/inss/pt-br/noticias/inss-nomeia-106-novos-servidores-aprovados-em-concurso-publico/), e o MGI confirma a [FGV como organizadora dessa edição](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/maio/escolha-da-banca-do-cpnu-2-contou-com-analise-de-ciberseguranca-e-vistorias-presenciais-da-abin-e-da-pf).
+
+A participação dessas bancas em seleções anteriores não define a organizadora de um eventual novo concurso.
+
+## Conteúdo programático do último edital de Técnico do INSS
+
+A referência desta seção é o **item 14 do edital de abertura de 2022**, que apresenta os objetos de avaliação. O quadro abaixo é um roteiro resumido: para conferir todos os subitens e as regras daquela seleção, abra o [edital oficial de Técnico do Seguro Social em PDF](https://cdn.cebraspe.org.br/concursos/INSS_22/arquivos/ED_1_INSS_22_ABERTURA.PDF#page=26) e consulte também suas retificações na página da banca.
+
+### Conhecimentos básicos
+
+| Disciplina | Assuntos para organizar a revisão |
+| --- | --- |
+| Língua Portuguesa | Interpretação e tipos de texto; ortografia e acentuação; classes de palavras; crase; sintaxe; pontuação; concordância e regência; sentido das palavras e redação oficial. |
+| Ética no Serviço Público | Códigos e regras de ética dos Decretos nº 1.171/1994 e nº 6.029/2007. |
+| Noções de Direito Constitucional | Direitos e garantias fundamentais; direitos sociais; nacionalidade e cidadania; administração pública nos artigos 37 a 41 da Constituição. |
+| Noções de Direito Administrativo | Organização do Estado e da administração; agentes públicos e Lei nº 8.112/1990; poderes e atos administrativos; serviços públicos; controle e responsabilidade; improbidade e processo administrativo. |
+| Noções de Informática | Internet e intranet; uso de ferramentas; LibreOffice; Windows 7 e 10; navegação e e-mail; segurança. |
+| Raciocínio Lógico-Matemático | Proposições, conectivos e tabelas-verdade; tautologias; conjuntos e porcentagens. |
+
+### Conhecimentos específicos
+
+O programa de Técnico concentrou a parte específica em **Seguridade Social e legislação previdenciária**. Para transformar o item 14.2.3 em um checklist, organize os estudos nestes grupos:
+
+1. **Fundamentos da Seguridade Social:** evolução, organização e princípios; fontes e aplicação da legislação previdenciária.
+2. **Segurados e vínculos:** RGPS, filiação e inscrição; segurados obrigatórios e facultativos; exclusões; empresa e empregador doméstico.
+3. **Custeio:** financiamento, contribuições, salário de contribuição, arrecadação e recolhimento; obrigações, prazos e encargos.
+4. **Controle e processo:** decadência, prescrição, crimes contra a Seguridade Social e recursos administrativos.
+5. **Benefícios e serviços:** beneficiários, carência, cálculo e reajuste; qualidade de segurado; serviço social e reabilitação profissional.
+6. **Proteções especiais:** pensões e benefícios de legislações especiais; seguro-defeso; LOAS, BPC e auxílio-inclusão.
+7. **Relação entre regimes:** regimes próprios, certidão de tempo de contribuição, contagem recíproca e compensação previdenciária.
+8. **Normas expressamente relacionadas:** EC nº 103/2019; LC nº 142/2013; Leis nº 8.212/1991 e nº 8.213/1991; Decreto nº 3.048/1999 e IN PRES/INSS nº 128/2022.
+9. **Atuação do servidor:** desenvolvimento social, saúde e qualidade de vida no serviço público.
+
+Esse agrupamento reúne os temas do edital para facilitar o planejamento; a lista literal e os desdobramentos de cada legislação permanecem no documento oficial. Ao estudar agora, confira o texto atualizado das normas. Uma prova antiga deve ser corrigida considerando também o contexto legislativo em que foi aplicada.
+
+## O que cai de Informática no INSS?
+
+No edital de Técnico de 2022, **Noções de Informática tinha seis tópicos**. A prioridade é estudar o que foi nomeado no programa, sem transformar uma lista genérica de tecnologia em suposta exigência para 2027.
+
+| Tópico do programa de 2022 | Como começar a estudar |
+| --- | --- |
+| Internet e intranet | Diferencie as redes, os tipos de acesso e o uso de serviços na web. |
+| Conceitos e utilização de tecnologias e ferramentas | Pratique operações básicas, arquivos, pastas e procedimentos de uso do computador. |
+| LibreOffice para textos, planilhas e apresentações | Trabalhe com Writer, Calc e Impress; compare funções e recursos de cada aplicativo. |
+| Windows 7 e Windows 10 | Revise interface, gerenciamento de arquivos, configurações e operações comuns das versões indicadas. |
+| Navegadores e correio eletrônico | Estude navegação, buscas, mensagens, anexos e campos de destinatários. |
+| Segurança e proteção | Diferencie vírus, worms e outras ameaças e relacione os cuidados de proteção. |
+
+O LibreOffice foi citado expressamente. Para essa referência de preparação, estudar apenas Word e Excel deixa uma lacuna. Da mesma forma, Windows 11 e Linux não foram nomeados como versões ou sistemas nesse tópico do edital de Técnico de 2022; podem ser úteis em outros concursos, mas não devem substituir a revisão de Windows 7 e 10.
+
+### Aulas gratuitas para começar a revisão
+
+Você pode estudar cada bloco pelas aulas do site:
+
+- [Internet, intranet e extranet](/o-que-e-extranet/) e [navegadores e mecanismos de busca](/buscador-e-navegador/).
+- [Organização de arquivos e pastas](/informatica-concursos-gerenciamento-arquivos-pastas/).
+- [LibreOffice para concursos](/libreoffice-para-concursos/).
+- [Comparação entre Windows 7, 10 e 11](/sistema-windows-7-10-11-para-concursos/), concentrando a revisão nas duas versões do edital anterior.
+- [Antivírus, firewall e antispyware](/aplicativos-para-seguranca-antivirus-firewall-antispyware/).
+
+Use as aulas para entender os conceitos e faça questões anteriores para identificar os pontos em que você ainda confunde termos. Anote a explicação do erro e retome o assunto antes de resolver uma nova lista.
+
+## Como foi a prova de Técnico do INSS em 2022?
+
+A primeira etapa tinha **120 itens de Certo ou Errado**, sendo 50 de conhecimentos básicos e 70 de conhecimentos específicos, com duração de três horas e meia. Havia também curso de formação na segunda etapa.
+
+Na correção da objetiva, um acerto somava um ponto, um erro descontava um ponto e um item em branco não alterava a nota. Esses critérios são históricos: precisam ser conferidos novamente se houver novo edital.
+
+Na prática, treine a leitura completa da afirmação. Identifique condições, exceções e palavras que mudam o sentido de uma regra. Nosso guia sobre [como funciona o Cebraspe](/cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica/) ajuda a entender o formato, mas a decisão de responder ou deixar um item em branco depende do seu conhecimento e das regras da prova.
+
+## Quanto ganha um servidor do INSS? Os salários são altos?
+
+O valor precisa ser associado ao **cargo, à jornada, à data e à composição da remuneração**. Não há salário de um novo edital de 2027 a anunciar. Para ter uma referência documental:
+
+| Cargo e fonte | Valor informado no documento | Como interpretar |
+| --- | --- | --- |
+| Técnico — edital de 2022 | Até **R$ 5.905,79** de remuneração bruta inicial | O total daquele edital incluía vencimento, gratificações e auxílio-alimentação de R$ 458. É uma referência histórica. |
+| Analista — anexo do CPNU 2 de 2025 | **R$ 8.027,11**, com 80 pontos de GDASS | Valor indicado para ingresso no anexo consultado, com composição própria e possibilidade de mudança após avaliação. Não representa remuneração de Técnico. |
+
+O primeiro valor está no [edital oficial de Técnico, item 2](https://cdn.cebraspe.org.br/concursos/INSS_22/arquivos/ED_1_INSS_22_ABERTURA.PDF#page=2). O segundo consta no [anexo oficial do Bloco 5 do CPNU 2, nos cargos de Analista do Seguro Social](https://conhecimento.fgv.br/sites/default/files/concursos/cpnu2_anexo_blocotematico5_cnu_25f.pdf).
+
+São valores brutos de documentos de anos diferentes e com composições diferentes. Eles não devem ser lidos como salário líquido atual nem comparados como se fossem ofertas de 2027. Reajustes legais, benefícios, avaliação de desempenho e descontos podem alterar o total recebido.
+
+Em vez de decidir apenas pela expressão “salários altos”, compare a remuneração vigente, os requisitos, a jornada, a lotação e as atribuições com seu objetivo profissional. Quando houver novo edital, confira a composição remuneratória apresentada nele.
+
+## Como estudar para o INSS antes de um novo edital?
+
+Comece com um plano que você consiga manter, usando a referência do cargo pretendido. Para Técnico, uma primeira organização semanal pode ser:
+
+| Sessão | Atividade sugerida |
+| --- | --- |
+| 1 | Português e interpretação de enunciados. |
+| 2 | Seguridade Social e legislação previdenciária. |
+| 3 | Informática: um tópico e uma atividade prática no computador. |
+| 4 | Direito Constitucional, Administrativo e Ética, alternando as matérias. |
+| 5 | Raciocínio lógico e revisão dos erros da semana. |
+| Revisão | Questões anteriores e retomada dos conceitos com maior dificuldade. |
+
+Essa é uma sugestão de rotina, não uma distribuição oficial de questões ou uma promessa de aprovação. Ajuste as sessões à sua disponibilidade e reserve tempo regular para os conhecimentos específicos, que formavam a maior parte da objetiva anterior.
+
+Para organizar o processo, leia [como estudar para concurso](/como-estudar-para-concurso/) e o [roteiro de Informática para concursos](/como-estudar-informatica-para-concurso/). Quando um novo edital sair, compare cada disciplina com seu checklist e adapte o ciclo.
 
 ## Perguntas frequentes sobre o concurso INSS 2027
 
-### O concurso INSS 2027 vai ter vagas para nível médio?
+### Já saiu o edital do INSS 2027?
 
-O pedido do INSS inclui 8.501 vagas para Técnico do Seguro Social, carreira de nível médio. No entanto, essas vagas ainda dependem de autorização e podem sofrer alterações até a publicação do edital.
+Não foi localizada publicação oficial de um novo edital de 2027 até esta atualização. Pedido de vagas, notícias de expectativa e nomeações de aprovados antigos não abrem uma nova seleção.
 
-### O INSS pediu 10 mil ou 8.500 vagas?
+### Qual banca fez o último concurso de Técnico do INSS?
 
-Há pedidos em momentos diferentes. O pedido mais recente para o planejamento de 2027 prevê 10 mil vagas: 8.501 para técnico e 1.499 para analista. Como os pedidos não devem ser somados, o quantitativo final dependerá da autorização do governo.
+O Cebraspe organizou a seleção de Técnico regida pelo edital de 2022. Analista teve seleção posterior pelo CPNU 2, organizado pela FGV. A banca de uma eventual nova seleção ainda depende de confirmação.
 
-### Já posso fazer a inscrição no concurso do INSS?
+### Quais matérias estudar para Técnico do Seguro Social?
 
-Não. O INSS informou que não há inscrições abertas para um novo concurso. Aguarde a publicação de um edital oficial e nunca pague uma taxa anunciada por canais não confirmados.
+Use como ponto de partida os conhecimentos básicos e específicos descritos neste guia, conferindo a relação completa no edital anterior. A preparação deve ser ajustada quando houver novas regras oficiais.
 
-### Vale a pena estudar antes do edital?
+### O que estudar de Informática para o INSS?
 
-Sim. A preparação antecipada permite construir uma base nas disciplinas mais comuns e treinar com questões. Apenas evite tratar o conteúdo do último edital como definitivo: a banca, as matérias e as regras podem mudar.
+Priorize os seis tópicos do edital de Técnico de 2022: internet e intranet, uso de ferramentas, LibreOffice, Windows 7 e 10, navegação e e-mail e segurança. O conteúdo de 2027 ainda não foi definido em novo edital.
 
-## Fontes oficiais e acompanhamento
+### O último edital cobrava Word e Excel ou LibreOffice?
 
-As principais informações deste artigo foram conferidas em comunicados do governo e do INSS:
+A suíte expressamente indicada era o LibreOffice. Para essa base de estudo, pratique Writer, Calc e Impress. Os nomes dos programas de uma suíte não devem ser usados como se fossem os de outra.
 
-- [INSS alerta que não há inscrições abertas para concurso](https://www.gov.br/inss/pt-br/assuntos/noticias/atencao-nao-ha-inscricoes-abertas-para-concurso-do-inss-cuidado-com-golpes);
-- [INSS informa a autorização de 194 nomeações em 2026](https://www.gov.br/inss/pt-br/assuntos/noticias/mgi-autoriza-194-novas-vagas-para-o-inss);
-- [Secom registra a possibilidade de concurso de nível superior para o INSS em 2027](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/201cserao-mais-de-1-3-mil-vagas201d-afirma-esther-dweck-sobre-novas-convocacoes-de-aprovados-no-cpnu-1/).
+### Técnico do INSS exige ensino médio ou superior?
 
-Em resumo: o concurso INSS 2027 é uma possibilidade baseada em um pedido formal de vagas, mas ainda não está autorizado. Começar a estudar agora pode colocar o candidato à frente, desde que a preparação seja feita com base no último edital e que as atualizações sejam acompanhadas por canais oficiais.
+No edital de Técnico de 2022, o requisito era ensino médio ou curso técnico equivalente, concluído e reconhecido. Confira novamente os requisitos legais e os de um futuro edital antes de escolher a inscrição.
+
+### Qual será o salário do INSS em 2027?
+
+Um valor para um novo concurso de 2027 depende de divulgação oficial. A tabela acima identifica remunerações de editais anteriores e seus anos; ela não anuncia salário líquido ou futuro.
+
+### Há inscrições abertas para um novo concurso INSS 2027?
+
+Não há período de inscrições confirmado para uma nova seleção de 2027 nas fontes consultadas. Use os canais oficiais do órgão e da banca que vier a ser contratada. Não pague uma suposta inscrição antecipada recebida por mensagem.
+
+### Posso usar o mesmo programa para Técnico e Analista?
+
+O roteiro desta página prioriza Técnico. Para Analista, consulte o bloco e a especialidade correspondentes no CPNU 2 e acompanhe os requisitos de uma futura seleção. O programa de um cargo não deve ser tratado como equivalente ao do outro.
+
+## Fontes e documentos para acompanhar
+
+- [INSS: alerta oficial sobre falsas inscrições e situação de autorização no comunicado](https://www.gov.br/inss/pt-br/assuntos/noticias/atencao-nao-ha-inscricoes-abertas-para-concurso-do-inss-cuidado-com-golpes).
+- [Cebraspe: página do concurso de Técnico de 2022, com editais e retificações](https://www.cebraspe.org.br/concursos/INSS_22).
+- [Edital nº 1 – INSS/2022: documento oficial em PDF](https://cdn.cebraspe.org.br/concursos/INSS_22/arquivos/ED_1_INSS_22_ABERTURA.PDF).
+- [INSS: nomeações de Analistas aprovados no CPNU 2](https://www.gov.br/inss/pt-br/noticias/inss-nomeia-106-novos-servidores-aprovados-em-concurso-publico/).
+- [MGI: confirmação da FGV como organizadora do CPNU 2](https://www.gov.br/gestao/pt-br/assuntos/noticias/2025/maio/escolha-da-banca-do-cpnu-2-contou-com-analise-de-ciberseguranca-e-vistorias-presenciais-da-abin-e-da-pf).
+- [FGV: anexo do Bloco 5 do CPNU 2, com remuneração de Analistas do INSS](https://conhecimento.fgv.br/sites/default/files/concursos/cpnu2_anexo_blocotematico5_cnu_25f.pdf).
+
+Este guia reúne referências de estudo e informações documentais. Para decidir sobre inscrições, requisitos e regras de uma seleção, consulte o edital e as publicações oficiais correspondentes.
