@@ -1,0 +1,88 @@
+name: Publicar questões Cebraspe em 26-12-2026
+
+on:
+  schedule:
+    # 07h de Brasília (UTC-3). A segunda execução é uma tentativa de recuperação.
+    - cron: '0,10 10 26 12 *'
+  workflow_dispatch:
+    inputs:
+      validate_only:
+        description: 'Validar a configuração sem acionar um deploy'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publicar-questoes-cebraspe-20261226
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      DEPLOY_HOOK: ${{ secrets.CEBRASPE_20261226_DEPLOY_HOOK }}
+      VALIDATE_ONLY: ${{ inputs.validate_only || false }}
+    steps:
+      - name: Publicar e conferir o artigo no domínio de produção
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import assert from 'node:assert/strict';
+          const publishAt = Date.parse('2026-12-26T10:00:00Z');
+          const validateOnly = process.env.VALIDATE_ONLY === 'true';
+          const now = Date.now();
+          // O cron tem dia e mês fixos. Esta trava impede publicação em outro ano.
+          if (!validateOnly && (now < publishAt || now >= publishAt + 86400000)) {
+            console.log('Fora da janela de publicação de 26/12/2026. Nenhum deploy acionado.');
+            process.exit(0);
+          }
+          assert.ok(process.env.DEPLOY_HOOK, 'O segredo do deploy programado não foi configurado.');
+          const hook = new URL(process.env.DEPLOY_HOOK);
+          assert.equal(hook.origin, 'https://api.vercel.com');
+          assert.ok(hook.pathname.startsWith('/v1/integrations/deploy/prj_F34i6T8eQ2LZI6XfQEVOvBNdYrJQ/'));
+          const origin = 'https://informaticaparaconcurso.com.br';
+          const slug = 'questoes-cebraspe-informatica';
+          const title = 'Questões Cebraspe: o que revisar em informática para a prova';
+          async function probe() {
+            const response = await fetch(`${origin}/${slug}/?publicacao=${Date.now()}`, {
+              headers: { 'Cache-Control': 'no-cache' }, signal: AbortSignal.timeout(20000),
+            });
+            const html = await response.text();
+            return {
+              status: response.status,
+              live: response.ok && html.includes(title)
+                && html.includes('2026-12-26T10:00:00.000Z')
+                && (html.match(/class="q"(?=\s|>)/g) || []).length === 12,
+            };
+          }
+          const current = await probe();
+          if (validateOnly) {
+            assert.ok([200, 404].includes(current.status), `Resposta inesperada do domínio: HTTP ${current.status}`);
+            assert.ok(Date.now() >= publishAt || !current.live, 'O artigo foi publicado antes do horário.');
+            console.log(JSON.stringify({ validation: 'ok', publishAt: new Date(publishAt).toISOString(), currentStatus: current.status }));
+            process.exit(0);
+          }
+          if (!current.live) {
+            const response = await fetch(hook, { method: 'POST', signal: AbortSignal.timeout(30000) });
+            assert.ok(response.ok, `A Vercel recusou o deploy programado: HTTP ${response.status}`);
+            console.log('Deploy solicitado à Vercel. Aguardando a publicação no domínio.');
+          }
+          for (let attempt = 0; attempt < 60; attempt++) {
+            const state = await probe().catch(() => ({ live: false }));
+            if (state.live) {
+              const [home, feed] = await Promise.all([
+                fetch(`${origin}/?publicacao=${Date.now()}`).then(r => r.text()),
+                fetch(`${origin}/rss.xml?publicacao=${Date.now()}`).then(r => r.text()),
+              ]);
+              if (home.includes(slug) && feed.includes(slug)) {
+                console.log(`Publicação confirmada: ${origin}/${slug}/, 12 questões, início e RSS atualizados.`);
+                process.exit(0);
+              }
+            }
+            await new Promise(resolve => setTimeout(resolve, 15000));
+          }
+          throw new Error('A publicação não foi confirmada no prazo. Consultar o deploy da Vercel antes de tentar novamente.');
+          JS

@@ -4,6 +4,8 @@ interface QuizData {
   questions: Question[];
   mode?: 'instant' | 'final' | 'live';
   title?: string;
+  // Render module exercises at <!--quiz:Module--> markers in the article.
+  inline?: boolean;
   // Optional 1-based selection for the article. The practice bank uses all questions.
   articleQuestionNumbers?: number[];
 }

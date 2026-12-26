@@ -36,8 +36,11 @@ interface Props {
 }
 const { title, seoTitle, description, category, date, updated, related, tags, readingTime, image, imageAlt, slug, prev, next, headings = [] } = Astro.props;
 
-// Questões interativas ficam em src/data/quizzes/<slug>.json e são exibidas no final do artigo.
+// Questões ficam em src/data/quizzes/<slug>.json, ao final ou nos marcadores de cada módulo.
 const quiz = getArticleQuiz(slug);
+const inlineQuizSections = quiz?.inline
+  ? (await Astro.slots.render('default')).split(/<!--quiz:([^>]+)-->/g)
+  : undefined;
 const story = (await getPublishedStories()).find(({ data }) => data.post === slug);
 const showIbgeOffer = slug === 'conteudo-programatico-ibge-recenseador-2026' || slug === 'concurso-ibge-2026';
 const ibgeSections = showIbgeOffer ? (await Astro.slots.render('default'))?.split('<!--ibge-apostila-banner-->') : undefined;
@@ -147,7 +150,17 @@ const breadcrumbSchema = {
 
       <div class="post-body">
         <div class="prose">
-          {anpdSections ? anpdSections.map((section, index) => (
+          {inlineQuizSections ? inlineQuizSections.map((section, index) => index % 2 === 0 ? (
+            <Fragment set:html={section} />
+          ) : (
+            <Quiz
+              questions={quiz!.questions.filter((question) => question.module === section)}
+              mode={quiz!.mode}
+              title={`Questões de ${section}`}
+              id={index === 1 ? 'questoes' : `questoes-${index}`}
+              startNumber={quiz!.questions.findIndex((question) => question.module === section) + 1}
+            />
+          )) : anpdSections ? anpdSections.map((section, index) => (
             <>
               {index > 0 && <AnpdApostilaBanner slot={`anpd-artigo-${index}`} />}
               <Fragment set:html={section} />
@@ -160,7 +173,7 @@ const breadcrumbSchema = {
           )) : <slot />}
         </div>
 
-        {quiz && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
+        {quiz && !quiz.inline && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
         {showIbgeOffer && (
           <div class="prose">
             <ApostilaBanner product="ibge-recenseador" slot={`${slug}-final`} />

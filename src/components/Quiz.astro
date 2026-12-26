@@ -12,12 +12,15 @@ export interface Question {
 interface Props {
   questions: Question[];
   title?: string;
+  id?: string;
+  startNumber?: number;
   // 'instant': feedback right after each answer. 'final': nothing is revealed until the reader
   // finishes; then score, per-module performance and the commented answer key appear below.
   mode?: 'instant' | 'final' | 'live';
 }
 
-const { questions, title = 'Questões comentadas', mode = 'instant' } = Astro.props;
+const { questions, title = 'Questões comentadas', mode = 'instant', id = 'questoes', startNumber = 1 } = Astro.props;
+const titleId = `${id}-title`;
 // 'live': como 'final' (nota e desempenho por módulo ao clicar em “Ver resultado”), mas o gabarito comentado
 // de cada questão aparece na hora em que o aluno marca a alternativa.
 const live = mode === 'live';
@@ -32,9 +35,9 @@ const optionLabel = (q: Question, value: string) =>
     : `${value}) ${(q.options ?? [])[letters.indexOf(value)] ?? ''}`.trim();
 const answerLabel = (q: Question) => optionLabel(q, q.answer);
 ---
-<section class="quiz" id="questoes" data-total={total} data-mode={mode} aria-labelledby="quiz-title">
+<section class="quiz" id={id} data-total={total} data-mode={mode} aria-labelledby={titleId}>
   <noscript><style>.quiz .q-fb[hidden], .quiz .gabarito[hidden] { display: block !important; } .quiz-bar, .quiz-reset, .quiz-submit { display: none; }</style></noscript>
-  <h2 id="quiz-title" class:list={{ "quiz-title-neon": final }}>{title}</h2>
+  <h2 id={titleId} class:list={{ "quiz-title-neon": final }}>{title}</h2>
   {live ? (
     <p class="quiz-intro">
       {total} questões para você responder do início ao fim. Ao marcar uma alternativa, o gabarito e o comentário aparecem
@@ -59,11 +62,11 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
     {questions.map((q, i) => (
       <li class="q" data-answer={q.answer} data-module={q.module}>
         <div class="q-head">
-          <span class="q-num">Questão {i + 1}</span>
+          <span class="q-num">Questão {startNumber + i}</span>
           {(q.banca ?? q.module) && <span class="q-banca">{q.banca ?? q.module}</span>}
         </div>
         <p class="q-text">{q.text}</p>
-        <div class="q-opts" role="group" aria-label={`Alternativas da questão ${i + 1}`}>
+        <div class="q-opts" role="group" aria-label={`Alternativas da questão ${startNumber + i}`}>
           {q.type === 'ce'
             ? [['C', 'Certo'], ['E', 'Errado']].map(([v, label]) => (
                 <button type="button" class="q-opt q-opt-ce" data-value={v} data-label={label} aria-pressed="false">{label}</button>
@@ -112,14 +115,14 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
   </div>
 
   {final && !live && (
-    <section class="gabarito" hidden aria-labelledby="gabarito-title">
-      <h2 id="gabarito-title">Gabarito comentado</h2>
+    <section class="gabarito" hidden aria-labelledby={`${id}-gabarito-title`}>
+      <h2 id={`${id}-gabarito-title`}>Gabarito comentado</h2>
       <label class="g-filter"><input type="checkbox" data-only-wrong /> Mostrar só os itens que errei ou deixei em branco</label>
       <ol class="g-list">
         {questions.map((q, i) => (
           <li class="g">
             <div class="g-head">
-              <span class="q-num">Questão {i + 1}</span>
+              <span class="q-num">Questão {startNumber + i}</span>
               {q.module && <span class="q-banca">{q.module}</span>}
               <span class="g-chip"></span>
             </div>
@@ -416,7 +419,8 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
   }
 
   .quiz [hidden] {
-    display: none !important;
+    /* The noscript fallback must be able to reveal comments and the answer key. */
+    display: none;
   }
 
   .quiz h2 {
@@ -493,6 +497,7 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
 
   .q-head {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 10px;
     margin-bottom: 10px;
