@@ -2,8 +2,8 @@ name: Publicar questões Cebraspe em 26-12-2026
 
 on:
   schedule:
-    # 07h de Brasília (UTC-3). A segunda execução é uma tentativa de recuperação.
-    - cron: '0,10 10 26 12 *'
+    # 19h de Brasília (UTC-3). A segunda execução é uma tentativa de recuperação.
+    - cron: '0,10 22 26 12 *'
   workflow_dispatch:
     inputs:
       validate_only:
@@ -31,7 +31,7 @@ jobs:
         run: |
           node --input-type=module <<'JS'
           import assert from 'node:assert/strict';
-          const publishAt = Date.parse('2026-12-26T10:00:00Z');
+          const publishAt = Date.parse('2026-12-26T22:00:00Z');
           const validateOnly = process.env.VALIDATE_ONLY === 'true';
           const now = Date.now();
           // O cron tem dia e mês fixos. Esta trava impede publicação em outro ano.
@@ -54,7 +54,7 @@ jobs:
             return {
               status: response.status,
               live: response.ok && html.includes(title)
-                && html.includes('2026-12-26T10:00:00.000Z')
+                && html.includes('2026-12-26T22:00:00.000Z')
                 && (html.match(/class="q"(?=\s|>)/g) || []).length === 12,
             };
           }

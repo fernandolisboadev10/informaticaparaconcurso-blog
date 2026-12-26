@@ -3,7 +3,7 @@ title: "Questões Cebraspe: o que revisar em informática para a prova"
 seoTitle: "Questões Cebraspe: o que revisar em informática para a prova"
 description: "Resolva 12 questões Cebraspe de informática com gabarito comentado. Revise seis temas, evite pegadinhas e treine com correção imediata."
 category: "Dicas"
-date: 2026-12-26T07:00:00-03:00
+date: 2026-12-26T19:00:00-03:00
 updated: 2026-12-25T23:19:00-03:00
 draft: false
 readingTime: "8 min"
