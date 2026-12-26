@@ -1,0 +1,241 @@
+<aside class="questions-banner" aria-labelledby="questions-banner-title">
+  <div class="questions-banner__copy">
+    <h2 id="questions-banner-title">Transforme o estudo em acertos.</h2>
+    <p>Pratique com questões de Informática e entenda cada resposta com o gabarito comentado.</p>
+    <a class="questions-banner__button" href="/questoes/">
+      Resolver questões
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+        <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+    <small>Comece grátis, sem cadastro.</small>
+  </div>
+
+  <div class="questions-banner__art" aria-hidden="true">
+    <svg viewBox="0 0 220 230" width="220" height="230" fill="none" focusable="false">
+      <rect x="44" y="22" width="140" height="177" rx="18" fill="#ada5ff" fill-opacity=".08" stroke="#c9c5ff" stroke-opacity=".2" transform="rotate(9 114 110)" />
+      <rect x="25" y="23" width="146" height="184" rx="18" fill="#22234f" stroke="#b7b5ff" stroke-opacity=".6" />
+      <rect x="42" y="42" width="34" height="5" rx="2.5" fill="#ffda44" />
+      <rect x="42" y="57" width="109" height="5" rx="2.5" fill="#d9ddff" fill-opacity=".65" />
+      <rect x="42" y="68" width="77" height="4" rx="2" fill="#d9ddff" fill-opacity=".3" />
+      <rect x="40" y="88" width="116" height="26" rx="7" fill="#ffffff" fill-opacity=".04" stroke="#b7b5ff" stroke-opacity=".2" />
+      <circle cx="54" cy="101" r="5" stroke="#b7b5ff" stroke-opacity=".65" />
+      <path d="M69 101h66" stroke="#d9ddff" stroke-opacity=".4" stroke-width="3" stroke-linecap="round" />
+      <rect x="40" y="122" width="116" height="26" rx="7" fill="#ffda44" fill-opacity=".13" stroke="#ffda44" stroke-opacity=".85" />
+      <circle cx="54" cy="135" r="6" fill="#ffda44" />
+      <path d="m51 135 2 2 4-4" stroke="#22234f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M69 135h66" stroke="#ffda44" stroke-width="3" stroke-linecap="round" />
+      <rect x="40" y="156" width="116" height="26" rx="7" fill="#ffffff" fill-opacity=".04" stroke="#b7b5ff" stroke-opacity=".2" />
+      <circle cx="54" cy="169" r="5" stroke="#b7b5ff" stroke-opacity=".65" />
+      <path d="M69 169h52" stroke="#d9ddff" stroke-opacity=".4" stroke-width="3" stroke-linecap="round" />
+      <circle cx="173" cy="184" r="29" fill="#ffda44" fill-opacity=".12" />
+      <circle cx="173" cy="184" r="22" fill="#ffda44" />
+      <path d="m163 184 7 7 13-14" stroke="#22234f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M192 44v12m-6-6h12M15 150v8m-4-4h8" stroke="#ffda44" stroke-opacity=".8" stroke-width="2" stroke-linecap="round" />
+      <circle cx="198" cy="126" r="3" fill="#b5acff" />
+      <circle cx="18" cy="82" r="2" fill="#ffda44" />
+    </svg>
+  </div>
+</aside>
+
+<style>
+  .questions-banner {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 180px;
+    align-items: center;
+    gap: 24px;
+    overflow: hidden;
+    margin-block: 40px;
+    padding: 32px;
+    border: 1px solid #aaa6ff66;
+    border-radius: 22px;
+    background: radial-gradient(ellipse at 90% 10%, #7052ce55, transparent 65%),
+      linear-gradient(115deg, #131a3c, #27215b 65%, #352773);
+    color: #fff;
+    box-shadow: 0 18px 48px -24px #25167499, inset 0 1px 0 #e5deff18;
+  }
+
+  .questions-banner::before,
+  .questions-banner::after {
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    content: '';
+  }
+
+  .questions-banner::before {
+    top: -80px;
+    right: -54px;
+    width: 310px;
+    height: 310px;
+    border: 1px solid #c9c1ff22;
+    border-radius: 50%;
+    box-shadow: 0 0 0 28px #c9c1ff08, 0 0 0 58px #c9c1ff05;
+  }
+
+  .questions-banner::after {
+    inset: 0;
+    background: radial-gradient(ellipse at 90% 65%, #9170ff33, transparent 60%);
+    animation: questions-banner-glow 7s ease-in-out infinite alternate;
+  }
+
+  .questions-banner__copy {
+    min-width: 0;
+  }
+
+  .questions-banner h2 {
+    max-width: 18ch;
+    margin: 0;
+    color: #fff;
+    font-family: var(--font-display);
+    font-size: clamp(1.55rem, 3.6vw, 2rem);
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+  }
+
+  .questions-banner p {
+    max-width: 42ch;
+    margin: 14px 0 22px;
+    color: #e0e4ff;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    line-height: 1.65;
+  }
+
+  .questions-banner__button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    min-height: 52px;
+    overflow: hidden;
+    padding: 14px 22px;
+    border: 1px solid #ffe781;
+    border-radius: 11px;
+    background: linear-gradient(115deg, #ffe773, #ffda44 55%, #ffd02c);
+    color: #171a36;
+    font-family: var(--font-body);
+    font-size: .98rem;
+    font-weight: 800;
+    line-height: 1.3;
+    text-decoration: none;
+    box-shadow: 0 6px 24px #ffda4429, inset 0 1px 0 #ffffff55;
+    transition: box-shadow 180ms ease, transform 180ms ease;
+  }
+
+  .questions-banner__button::before {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(110deg, transparent 25%, #ffffff70 50%, transparent 75%);
+    transform: translateX(-120%);
+    transition: transform 550ms ease;
+    pointer-events: none;
+    content: '';
+  }
+
+  .questions-banner__button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 9px 30px #ffda4445, inset 0 1px 0 #ffffff55;
+  }
+
+  .questions-banner__button:hover::before,
+  .questions-banner__button:focus-visible::before {
+    transform: translateX(120%);
+  }
+
+  .questions-banner__button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 5px;
+  }
+
+  .questions-banner small {
+    display: block;
+    margin-top: 11px;
+    color: #c5cbed;
+    font-size: .78rem;
+    line-height: 1.5;
+  }
+
+  .questions-banner__art {
+    pointer-events: none;
+    transform: rotate(-5deg);
+    filter: drop-shadow(0 15px 18px #090d2d66);
+    transition: transform 250ms ease;
+  }
+
+  .questions-banner__art svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .questions-banner:hover .questions-banner__art,
+  .questions-banner:focus-within .questions-banner__art {
+    transform: translateY(-5px) rotate(0);
+  }
+
+  @keyframes questions-banner-glow {
+    from { opacity: .4; }
+    to { opacity: 1; }
+  }
+
+  @media (max-width: 600px) {
+    .questions-banner {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+      margin-block: 32px;
+      padding: 26px 22px;
+      border-radius: 18px;
+    }
+
+    .questions-banner__copy {
+      position: relative;
+      z-index: 1;
+    }
+
+    .questions-banner h2 {
+      max-width: 17ch;
+    }
+
+    .questions-banner__button {
+      width: 100%;
+    }
+
+    .questions-banner small {
+      text-align: center;
+    }
+
+    .questions-banner__art {
+      position: absolute;
+      top: -10px;
+      right: -26px;
+      z-index: -1;
+      width: 155px;
+      opacity: .17;
+      transform: rotate(12deg);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .questions-banner::after {
+      animation: none;
+    }
+
+    .questions-banner__button,
+    .questions-banner__button::before,
+    .questions-banner__art {
+      transition: none;
+    }
+
+    .questions-banner__button:hover,
+    .questions-banner:hover .questions-banner__art,
+    .questions-banner:focus-within .questions-banner__art {
+      transform: none;
+    }
+  }
+</style>

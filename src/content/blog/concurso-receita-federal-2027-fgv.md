@@ -54,14 +54,14 @@ O programa definitivo do edital reúne os seguintes assuntos:
 6. **Versionamento de código:** ferramentas e comandos.
 7. **Linguagens:** SQL, Python e R.
 8. **Bancos de dados:** modelos relacionais e não relacionais, modelagem e principais SGBDs, incluindo NoSQL.
-9. **Big Data:** soluções, arquitetura, relação com outras áreas e modelos de entrega e distribuição de serviços.
+9. **Big Data:** soluções, arquitetura, relação com outras áreas e [modelos de entrega e distribuição de serviços](/saas-paas-iaas/).
 10. **Computação em nuvem:** plataformas em nuvem aplicadas a Big Data.
 11. **Ciência de dados:** importância da informação, ciclo de vida e papéis envolvidos nos projetos.
 12. **Inteligência artificial e aprendizado de máquina:** conceitos e aplicações.
 13. **IA generativa:** LLMs, capacidades e limites, erros probabilísticos, alucinações, vieses, engenharia de prompts e verificação das respostas.
 14. **Ética e governança da IA:** transparência, explicabilidade, mitigação de vieses, supervisão humana, responsabilidade de agentes públicos e proteção de dados pessoais ou protegidos por sigilo. Inclui a Política de IA da Receita Federal, instituída pela Portaria RFB nº 647/2026.
 15. **Processamento de linguagem natural.**
-16. **Segurança da informação aplicada a dados:** confidencialidade, integridade, disponibilidade, autenticidade, classificação, privacidade, proteção de dados, controle de acesso e riscos em projetos de dados.
+16. **[Segurança da informação aplicada a dados](/seguranca-da-informacao-para-concursos/):** confidencialidade, integridade, disponibilidade, autenticidade, classificação, privacidade, proteção de dados, controle de acesso e riscos em projetos de dados.
 17. **Criptografia e proteção técnica:** criptografia em repouso e em trânsito, HTTPS, VPN e armazenamento criptografado.
 18. **Riscos humanos e engenharia social:** phishing, smishing, golpes por e-mail ou mensagem e manipulação para obter dados.
 19. **Segurança de dados usados por IA e automação:** riscos de inserir dados sensíveis em ferramentas de IA, vazamento em prompts e cuidados com bases de treinamento, teste e validação.
@@ -70,7 +70,7 @@ O conteúdo foi publicado pela Receita no edital de abertura. As versões prelim
 
 ## Como estudar Fluência em Dados para a Receita Federal
 
-Como a disciplina mistura conceitos e ferramentas, organize o estudo em ciclos que alternem teoria, prática e revisão. Um roteiro inicial pode seguir esta ordem:
+Como a disciplina mistura conceitos e ferramentas, [organize o estudo em ciclos](/como-estudar-informatica-para-concurso/) que alternem teoria, prática e revisão. Um roteiro inicial pode seguir esta ordem:
 
 1. **Fundamentos:** atributos, métricas, transformação, análise, visualização, governança e qualidade.
 2. **Ferramentas e dados:** versionamento, SQL, Python, R, bancos relacionais e NoSQL.
@@ -95,6 +95,8 @@ Leia o edital para consultar distribuição completa das questões, pontuação,
 As atualizações da banca e os serviços de inscrição ficam na [página oficial da FGV](https://conhecimento.fgv.br/concursos/rfb26). A Receita também mantém um [comunicado oficial sobre a publicação do edital](https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira).
 
 Este artigo resume informações do edital e não substitui sua leitura integral. Confira o programa de Fluência em Dados no documento oficial e acompanhe possíveis retificações.
+
+Para acompanhar outras seleções, consulte também o panorama de [concursos públicos de 2027](/concursos-publicos-2027/).
 
 ## Fontes oficiais
 
