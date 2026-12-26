@@ -8,8 +8,9 @@ interface Props {
   product?: 'cebraspe' | 'ibge-recenseador';
 }
 
-const { slot, variant = 'wide', product = 'cebraspe' } = Astro.props;
+const { slot, variant: requestedVariant = 'wide', product = 'cebraspe' } = Astro.props;
 const isIbge = product === 'ibge-recenseador';
+const variant = isIbge ? requestedVariant : 'compact';
 const offer = isIbge ? {
   label: 'Apostila digital · IBGE Recenseador',
   title: '100 questões comentadas para o IBGE Recenseador 2026',
