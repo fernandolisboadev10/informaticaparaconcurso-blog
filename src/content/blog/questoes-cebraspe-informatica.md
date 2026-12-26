@@ -117,3 +117,5 @@ Para continuar, [conheça a apostila de questões Cebraspe](/apostilacebraspe/) 
 - [Cisco: definição de rede LAN](https://www.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html).
 - [CERT.br: Cartilha de Segurança para Internet](https://cartilha.cert.br/).
 - Seleção de questões: *Apostila Cebraspe: 552 Questões Comentadas de Informática*, pp. 3, 13, 21, 39, 106 e 165. Provas e números dos itens estão identificados nos exercícios.
+
+<!--cebraspe-apostila-banner-->
