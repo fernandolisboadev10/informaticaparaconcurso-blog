@@ -39,15 +39,15 @@
   --link: #a5b4fc;
   --link-line: rgba(165, 180, 252, 0.22);
   --code-bg: #1b2438;
-  --code-ink: #fcd34d;
+  --code-ink: #ffda44;
 
   /* Selo "N questões" */
   --chip-bg: rgba(250, 204, 21, 0.12);
   --chip-line: rgba(250, 204, 21, 0.28);
-  --chip-ink: #fcd34d;
+  --chip-ink: #ffda44;
 
   /* "Cai na prova" highlighter: same solid yellow and dark text in both themes. */
-  --marker: #ffff00;
+  --marker: #ffda44;
   --marker-ink: #1a1a00;
 
   --measure: 68ch;
@@ -87,7 +87,7 @@
   --code-bg: #e6eeff;
   --code-ink: #1a2f8f;
 
-  --chip-bg: #ffff00;
+  --chip-bg: #ffda44;
   --chip-line: transparent;
   --chip-ink: #1a1a00;
 }
@@ -170,7 +170,7 @@ img {
 
 /* Destaque amarelo "Cai na prova": mesmo efeito do link, em amarelo */
 .prose .cai-prova {
-  --cai-line: #ffff00;
+  --cai-line: #ffda44;
   background-image: linear-gradient(var(--cai-line), var(--cai-line));
   background-repeat: no-repeat;
   background-position: 0 92%;
@@ -195,7 +195,7 @@ img {
 /* Variante <span class="cai-prova lima">: amarelo vivo, igual nos dois temas (usada nos blocos do simulado Cebraspe) */
 .prose .cai-prova.lima,
 :root:not([data-theme='light']) .prose .cai-prova.lima {
-  --cai-line: #ffee00;
+  --cai-line: #ffda44;
   background-size: 100% 0.42em;
 }
 
