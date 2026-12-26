@@ -17,7 +17,7 @@ Resolver **questões Cebraspe** exige perceber quando uma frase troca a função
 
 Treine os seis eixos do site com **12 itens de Certo ou Errado e correção imediata**. Dez vieram da apostila, com comandos introdutórios omitidos e identificação da origem. Os dois de Hardware são autorais, no estilo da banca.
 
-> Amplie o treino com a [Apostila de Informática para Concursos Cebraspe](/apostilacebraspe/): **552 questões comentadas em PDF**, organizadas em cinco módulos. Consulte as amostras do material.
+<!--cebraspe-apostila-banner-->
 
 ## Como funcionam as questões Cebraspe de informática
 
@@ -53,7 +53,7 @@ No [Word para concursos](/microsoft-word-para-concursos/), compare comentários 
 
 <!--quiz:Office-->
 
-> Aprofunde os conceitos com a [apostila Cebraspe](/apostilacebraspe/), com gabaritos explicados e módulos de sistemas, documentos, redes, gerenciamento de informações e segurança.
+<!--cebraspe-apostila-banner-->
 
 ## Arquivos: organizar, compactar e converter
 
