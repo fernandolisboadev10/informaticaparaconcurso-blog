@@ -4,7 +4,7 @@ seoTitle: "Concurso INSS 2027: último edital, matérias e salários"
 description: "Concurso INSS 2027 sem edital confirmado: veja a banca do último concurso de Técnico, conteúdo programático, Informática e salários de referência."
 category: "Concursos"
 date: 2026-12-19T09:00:00-03:00
-updated: 2026-12-26T19:57:03.446Z
+updated: 2026-12-26T20:07:33.207Z
 draft: false
 readingTime: "12 min"
 image: "./images/concurso-inss-2027-fachada.png"
@@ -114,6 +114,10 @@ Você pode estudar cada bloco pelas aulas do site:
 
 Use as aulas para entender os conceitos e faça questões anteriores para identificar os pontos em que você ainda confunde termos. Anote a explicação do erro e retome o assunto antes de resolver uma nova lista.
 
+Para ampliar o treino, conheça a [apostila com 552 questões Cebraspe comentadas de Informática](/apostilacebraspe/). Use as questões dos assuntos presentes no edital de Técnico de 2022 como complemento às aulas e à prática no computador.
+
+<!--inss-cebraspe-banner-->
+
 ## Como foi a prova de Técnico do INSS em 2022?
 
 A primeira etapa tinha **120 itens de Certo ou Errado**, sendo 50 de conhecimentos básicos e 70 de conhecimentos específicos, com duração de três horas e meia. Havia também curso de formação na segunda etapa.
@@ -151,6 +155,8 @@ Comece com um plano que você consiga manter, usando a referência do cargo pret
 | Revisão | Questões anteriores e retomada dos conceitos com maior dificuldade. |
 
 Essa é uma sugestão de rotina, não uma distribuição oficial de questões ou uma promessa de aprovação. Ajuste as sessões à sua disponibilidade e reserve tempo regular para os conhecimentos específicos, que formavam a maior parte da objetiva anterior.
+
+<!--inss-cebraspe-banner-->
 
 Para organizar o processo, leia [como estudar para concurso](/como-estudar-para-concurso/) e o [roteiro de Informática para concursos](/como-estudar-informatica-para-concurso/). Quando um novo edital sair, compare cada disciplina com seu checklist e adapte o ciclo.
 
