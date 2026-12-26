@@ -164,7 +164,7 @@ const breadcrumbSchema = {
             />
           )) : inssSections ? inssSections.map((section, index) => (
             <>
-              {index > 0 && <ApostilaBanner slot={`inss-cebraspe-${index}`} variant="wide" />}
+              {index > 0 && <ApostilaBanner slot={`inss-cebraspe-${index}`} variant="compact" />}
               <Fragment set:html={section} />
             </>
           )) : anpdSections ? anpdSections.map((section, index) => index % 2 === 0 ? (

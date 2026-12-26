@@ -4,7 +4,7 @@ import { APOSTILA_URL, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_COVER, IBGE_
 
 interface Props {
   slot: string;
-  variant?: 'wide' | 'side' | 'hero';
+  variant?: 'wide' | 'side' | 'hero' | 'compact';
   product?: 'cebraspe' | 'ibge-recenseador';
 }
 
@@ -19,8 +19,8 @@ const offer = isIbge ? {
   href: IBGE_CHECKOUT_URL,
 } : {
   label: 'Apostila digital · Cebraspe',
-  title: `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de cada resposta.`,
-  description: '206 páginas em PDF, cinco módulos e um comentário em cada questão. Compra pela Hotmart.',
+  title: variant === 'compact' ? `${APOSTILA_QUESTIONS} questões Cebraspe comentadas` : `${APOSTILA_QUESTIONS} questões Cebraspe. Entenda o porquê de cada resposta.`,
+  description: variant === 'compact' ? '206 páginas em PDF, cinco módulos e gabaritos comentados.' : '206 páginas em PDF, cinco módulos e um comentário em cada questão. Compra pela Hotmart.',
   cover: APOSTILA_COVER,
   price: APOSTILA_PRICE,
   href: APOSTILA_URL,
@@ -32,7 +32,7 @@ const offer = isIbge ? {
     <div class="banner-meta"><p class="eyebrow">{offer.label}</p><span class="price" aria-hidden="true">{offer.price}</span></div>
     <p class="title">{offer.title}</p>
     <p class="text">{offer.description}</p>
-    <a class="btn" href={offer.href} data-banner-link data-cakto-checkout={isIbge ? product : undefined} data-cakto-placement={isIbge ? slot : undefined}><span class="label"><span class="lg">{isIbge ? 'Quero a apostila por ' : 'Conhecer a apostila por '}</span><span class="sm">{isIbge ? 'Comprar por ' : 'Ver apostila · '}</span>{offer.price}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
+    <a class="btn" href={offer.href} data-banner-link data-cakto-checkout={isIbge ? product : undefined} data-cakto-placement={isIbge ? slot : undefined}><span class="label">{variant === 'compact' ? 'Conhecer a apostila' : <><span class="lg">{isIbge ? 'Quero a apostila por ' : 'Conhecer a apostila por '}</span><span class="sm">{isIbge ? 'Comprar por ' : 'Ver apostila · '}</span>{offer.price}</>}</span> <svg width="18" height="18" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
   </div>
 </aside>
 <CaktoTracking />
@@ -131,6 +131,20 @@ const offer = isIbge ? {
     .hero .btn, .wide .btn { grid-area: cta; width: 100%; min-height: 50px; padding: 12px 14px; font-size: .95rem; }
     .btn .lg { display: none; }
     .btn .sm { display: inline; }
+  }
+  .apostila.compact { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; grid-template-areas: 'cover label price' 'cover title cta' 'cover text cta'; gap: 6px 20px; margin: 28px 0; padding: 20px; box-shadow: none; }
+  .compact .cover { grid-area: cover; width: 72px; box-shadow: none; }
+  .compact .body, .compact .banner-meta { display: contents; }
+  .compact .eyebrow { grid-area: label; margin: 0; color: #ffda44; font-size: .72rem; line-height: 1.4; }
+  .compact .price { grid-area: price; font-size: 1.4rem; }
+  .apostila.compact .title { grid-area: title; margin: 0; font-size: 1.1rem; line-height: 1.25; }
+  .compact .text { grid-area: text; display: block; margin: 0; font-size: .84rem; line-height: 1.5; }
+  .compact .btn { grid-area: cta; align-self: center; min-height: 44px; padding: 10px 14px; font-size: .82rem; gap: 8px; }
+  @media (max-width: 600px) {
+    .apostila.compact { grid-template-columns: 56px minmax(0, 1fr) auto; grid-template-areas: 'cover label label' 'cover title title' 'text text text' 'price price cta'; gap: 10px 12px; padding: 16px; border-radius: 12px; }
+    .compact .cover { width: 56px; }
+    .compact .price { font-size: 1.3rem; }
+    .compact .btn { font-size: .8rem; }
   }
 </style>
 
