@@ -70,3 +70,18 @@ export function subjectForPracticeEntry(entry) {
   if (module && exactModules.has(module)) return exactModules.get(module);
   return sourceSubjects.get(entry.href) ?? null;
 }
+
+export function subjectsForPracticeEntry(entry) {
+  const subject = subjectForPracticeEntry(entry);
+  if (subject !== 'sistemas-operacionais') return subject ? [subject] : [];
+
+  // Classify the prompt, not distractors or explanations mentioning the other OS.
+  const text = entry.question.text;
+  const windows = /\bwindows\b|explorador de arquivos|gerenciador de tarefas|powershell/i.test(text);
+  const linux = /\blinux\b|ubuntu|debian|fedora|\b(?:sudo|chmod|chown|bash|apt|grep)\b/i.test(text);
+  if (windows || linux) return [...(windows ? ['windows'] : []), ...(linux ? ['linux'] : [])];
+  if (/linux/.test(entry.href) && !/windows/.test(entry.href)) return ['linux'];
+  if (/windows/.test(entry.href) && !/linux/.test(entry.href)) return ['windows'];
+  // General OS concepts and comparisons can be studied under either filter.
+  return ['windows', 'linux'];
+}

@@ -1,9 +1,9 @@
 /** Assuntos com correspondência explícita no acervo do treino. */
 export const practiceSubjects = [
-  { name: 'Informática para concursos', key: 'informatica-concursos' },
   { name: 'Arquivos e sistemas de arquivos', key: 'arquivos' },
   { name: 'Hardware e periféricos', key: 'hardware' },
-  { name: 'Windows e Linux', key: 'sistemas-operacionais' },
+  { name: 'Sistema operacional Windows', key: 'windows' },
+  { name: 'Sistema operacional Linux', key: 'linux' },
   { name: 'Internet e navegação', key: 'internet-navegacao' },
   { name: 'Redes de computadores', key: 'redes' },
   { name: 'Correio eletrônico e Outlook', key: 'correio-eletronico' },

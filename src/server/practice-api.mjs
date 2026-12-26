@@ -2,7 +2,7 @@ import { createHash, randomBytes } from 'node:crypto';
 import { hashPassword, validPassword, verifyPassword } from './practice-password.mjs';
 
 const PRACTICE_SUBJECTS = new Set([
-  'informatica-concursos', 'arquivos', 'hardware', 'sistemas-operacionais',
+  'informatica-concursos', 'arquivos', 'hardware', 'windows', 'linux',
   'internet-navegacao', 'redes', 'correio-eletronico', 'computacao-nuvem',
   'word-writer', 'excel-calc', 'powerpoint-impress', 'banco-dados-access',
   'office-aplicativos', 'seguranca-informacao', 'inteligencia-artificial',

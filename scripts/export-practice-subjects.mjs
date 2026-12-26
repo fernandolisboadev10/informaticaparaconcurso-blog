@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { parseFrontmatter } from '@astrojs/markdown-remark';
 import { collectPracticeQuestions, practiceQuestionCount } from '../src/data/practice-bank.mjs';
-import { subjectForPracticeEntry } from '../src/data/practice-subject-map.mjs';
+import { subjectsForPracticeEntry } from '../src/data/practice-subject-map.mjs';
 
 const destination = process.argv[2];
 if (!destination) throw new Error('Uso: node scripts/export-practice-subjects.mjs <arquivo-sql>');
@@ -16,14 +16,15 @@ for (const file of readdirSync('src/content/blog').filter(file => file.endsWith(
 }
 const entries = collectPracticeQuestions(quizzes, posts);
 if (entries.length !== practiceQuestionCount) throw new Error(`Banco alterado: ${entries.length} questões.`);
-const rows = entries.map(entry => ({ id: entry.id, subject: subjectForPracticeEntry(entry) }));
-const missing = rows.filter(row => !row.subject);
+const rows = entries.flatMap(entry => subjectsForPracticeEntry(entry).map(subject => ({ id: entry.id, subject })));
+const mappedIds = new Set(rows.map(row => row.id));
+const missing = entries.filter(entry => !mappedIds.has(entry.id));
 if (missing.length) throw new Error(`Questões sem assunto: ${missing.map(row => row.id).join(', ')}`);
 const counts = Object.groupBy(rows, row => row.subject);
 const menuKeys = [...readFileSync('src/data/practice-subjects.ts', 'utf8').matchAll(/key:\s*'([^']+)'/g)].map(match => match[1]);
 const emptyMenuKeys = menuKeys.filter(key => !counts[key]?.length);
 if (emptyMenuKeys.length) throw new Error(`Assuntos do menu sem questões: ${emptyMenuKeys.join(', ')}`);
-console.log('Correspondência validada para', rows.length, 'questões.');
+console.log('Correspondência validada para', mappedIds.size, 'questões.');
 for (const [subject, items] of Object.entries(counts).sort()) console.log(`${subject}: ${items.length}`);
 
 const json = JSON.stringify(rows);
@@ -31,15 +32,19 @@ let delimiter = '$subjects$';
 while (json.includes(delimiter)) delimiter = delimiter.replace(/\$$/, '_$');
 writeFileSync(destination, `begin;
 create table if not exists practice_private.question_subjects (
-  question_id text primary key references practice_private.questions(id) on delete cascade,
-  subject text not null check (subject in (
-    'informatica-concursos','arquivos','hardware','sistemas-operacionais','internet-navegacao',
+  question_id text not null references practice_private.questions(id) on delete cascade,
+  subject text not null
+);
+alter table practice_private.question_subjects drop constraint if exists question_subjects_pkey;
+alter table practice_private.question_subjects add primary key (question_id, subject);
+alter table practice_private.question_subjects drop constraint if exists question_subjects_subject_check;
+delete from practice_private.question_subjects;
+alter table practice_private.question_subjects add constraint question_subjects_subject_check check (subject in (
+    'informatica-concursos','arquivos','hardware','windows','linux','internet-navegacao',
     'redes','correio-eletronico','computacao-nuvem','word-writer','excel-calc',
     'powerpoint-impress','banco-dados-access','office-aplicativos','seguranca-informacao',
     'inteligencia-artificial','criptomoedas-blockchain'
-  ))
-);
-delete from practice_private.question_subjects;
+));
 insert into practice_private.question_subjects(question_id, subject)
 select id, subject from jsonb_to_recordset(${delimiter}${json}${delimiter}::jsonb) as mapped(id text, subject text);
 
