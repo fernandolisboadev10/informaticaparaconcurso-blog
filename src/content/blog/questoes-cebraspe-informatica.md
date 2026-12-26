@@ -4,10 +4,11 @@ seoTitle: "Questões Cebraspe: o que revisar em informática para a prova"
 description: "Resolva 12 questões Cebraspe de informática com gabarito comentado. Revise seis temas, evite pegadinhas e treine com correção imediata."
 category: "Dicas"
 date: 2026-12-26T07:00:00-03:00
+updated: 2026-12-25T23:19:00-03:00
 draft: false
 readingTime: "8 min"
 image: "./images/questoes-cebraspe-informatica.webp"
-imageAlt: "Mockup da apostila Questões Cebraspe de Informática, com a capa e uma página real de questões comentadas"
+imageAlt: "Mockup da apostila Questões Cebraspe de Informática sobre uma mesa de estudo com caderno, caneta e luminária"
 tags: ["questões Cebraspe", "Informática para concursos", "Certo ou Errado", "Questões comentadas"]
 related: ["cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica", "simulado-cebraspe-informatica", "como-estudar-informatica-para-concurso"]
 ---
