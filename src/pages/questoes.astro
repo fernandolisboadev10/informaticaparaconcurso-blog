@@ -533,6 +533,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   .questions-page .generator-button {
+    --practice-yellow: #ffda44;
     position: relative;
     display: inline-flex;
     flex: none;
@@ -545,7 +546,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     border: 1px solid #ffe68a;
     border-radius: 11px;
     background: var(--practice-yellow);
-    color: #29203b;
+    color: #191d38;
     font-size: 0.94rem;
     font-weight: 800;
     line-height: 1.25;
@@ -560,7 +561,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   .questions-page .generator-button:hover {
-    background: #fff0ae;
+    background: #ffe36b;
     box-shadow: 0 7px 22px #fbe08138;
   }
 
@@ -1126,7 +1127,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 
   @media (prefers-reduced-motion: no-preference) {
     .questions-page .generator-button {
-      animation: generator-attention 2.4s ease-in-out 2;
+      animation: generator-attention 3.2s ease-in-out infinite;
     }
 
     .questions-page #q-complete:not([hidden]) .continue-practice {
@@ -1148,8 +1149,8 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   @keyframes generator-attention {
-    0%, 100% { box-shadow: 0 5px 18px #fbe08120; }
-    50% { box-shadow: 0 5px 23px #fbe08155; }
+    0%, 100% { background-color: #ffda44; box-shadow: 0 5px 18px #ffda4426; }
+    50% { background-color: #ffe36b; box-shadow: 0 5px 24px #ffda4459; }
   }
 
   @media (max-width: 820px) {
