@@ -1,0 +1,612 @@
+---
+import '../../styles/global.css';
+import { Font } from 'astro:assets';
+import { practiceSubjects } from '../../data/practice-subjects';
+import { practiceQuestionCount } from '../../data/practice-bank.mjs';
+import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
+
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Meu treino de Informática · Informática para Concurso</title>
+    <Font cssVariable="--f-inter" preload />
+    <Font cssVariable="--f-archivo" />
+    <script is:inline>
+      try {
+        document.documentElement.dataset.theme = localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+      } catch {
+        document.documentElement.dataset.theme = 'light';
+      }
+    </script>
+  </head>
+  <body>
+    <main class="practice" data-practice>
+      <nav class="topbar">
+        <a href="/questoes/">← Banco de Questões</a>
+        <button class="secondary" type="button" data-logout hidden>Sair</button>
+      </nav>
+      <header class="intro">
+        <div class="intro-copy">
+          <p class="intro-kicker"><span aria-hidden="true"></span> Sua área de treino</p>
+          <h1>Treine com <span>{practiceQuestionCount}</span> questões de Informática</h1>
+          <p>Monte seu bloco, acompanhe cada acerto e volte aos erros quando quiser.</p>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-tile tile-one">A</div><div class="art-tile tile-two">✓</div><div class="art-tile tile-three">?</div>
+          <div class="art-core"><span>Banco</span><strong>{practiceQuestionCount}</strong><span>questões</span></div>
+        </div>
+      </header>
+
+      <p class="notice" role="status" data-status></p>
+
+      <section class="card login" data-login hidden aria-labelledby="login-title">
+        <h2 id="login-title">Entre na sua conta</h2>
+        <p>Crie sua conta antes da compra e use o mesmo e-mail no checkout da Hotmart.</p>
+        <form data-login-form>
+          <label for="practice-email">E-mail</label>
+          <input id="practice-email" type="email" name="email" autocomplete="username" required maxlength="254" />
+          <label for="practice-password">Senha</label>
+          <input id="practice-password" type="password" name="password" autocomplete="current-password" required maxlength="128" />
+          <button type="submit">Entrar</button>
+          <button class="secondary" type="button" data-register-toggle aria-expanded="false" aria-controls="practice-register-form">
+            Criar conta
+          </button>
+          <button class="secondary" type="button" data-link-toggle aria-expanded="false" aria-controls="practice-link-form" hidden>
+            Esqueci a senha
+          </button>
+        </form>
+        <form id="practice-register-form" data-register-form hidden>
+          <label for="practice-register-email">Seu e-mail para a compra</label>
+          <input id="practice-register-email" type="email" name="email" autocomplete="email" required maxlength="254" />
+          <label for="practice-register-password">Senha (pelo menos 8 caracteres)</label>
+          <input id="practice-register-password" type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="128" />
+          <label for="practice-register-confirmation">Confirme a senha</label>
+          <input id="practice-register-confirmation" type="password" name="confirmation" autocomplete="new-password" required minlength="8" maxlength="128" />
+          <button type="submit">Criar minha conta</button>
+        </form>
+        <form id="practice-link-form" data-link-form hidden>
+          <label for="practice-link-email">E-mail usado na compra</label>
+          <input id="practice-link-email" type="email" name="email" autocomplete="email" required maxlength="254" />
+          <button type="submit">Enviar link para criar senha</button>
+        </form>
+      </section>
+
+      <section class="card login" data-redeem hidden aria-labelledby="redeem-title">
+        <h2 id="redeem-title">Defina sua senha</h2>
+        <p>Use pelo menos 8 caracteres. Você poderá entrar com seu e-mail e essa senha.</p>
+        <form data-redeem-form>
+          <label for="practice-new-password">Nova senha</label>
+          <input id="practice-new-password" type="password" name="password" autocomplete="new-password" required minlength="8" maxlength="128" />
+          <label for="practice-confirm-password">Confirme a nova senha</label>
+          <input id="practice-confirm-password" type="password" name="confirmation" autocomplete="new-password" required minlength="8" maxlength="128" />
+          <button type="submit">Salvar senha e entrar</button>
+        </form>
+      </section>
+
+      <section class="card login" data-pending hidden aria-labelledby="pending-title">
+        <h2 id="pending-title">Banco completo por R$ 9,90</h2>
+        <p>Pagamento único e acesso vitalício. Use o e-mail abaixo na Hotmart para liberar o treino nesta conta.</p>
+        <p class="account-email" data-account-email></p>
+        <button type="button" data-checkout hidden>Comprar pela Hotmart ↗</button>
+        <button class="secondary" type="button" data-check-access>Verificar acesso</button>
+      </section>
+
+      <div class="workspace" data-workspace hidden>
+        <div class="main">
+          <form class="card filters" data-filters>
+            <h2>Monte seu bloco de questões</h2>
+            <p class="filters-intro">Escolha os assuntos e o formato para começar a praticar.</p>
+            <div class="fields">
+              <label>Assunto
+                <select name="category">
+                  <option value="">Todos os assuntos</option>
+                  {practiceSubjects.map(({ name, key }) => <option value={key}>{name}</option>)}
+                </select>
+              </label>
+              <label>Formato
+                <select name="format">
+                  <option value="">Todos os formatos</option>
+                  <option value="ce">Certo ou errado</option>
+                  <option value="mc">Múltipla escolha</option>
+                </select>
+              </label>
+              <label>Quantidade
+                <select name="size">
+                  <option value="5">5 questões</option>
+                  <option value="10">10 questões</option>
+                  <option value="20">20 questões</option>
+                </select>
+              </label>
+            </div>
+            <label class="checkbox"><input name="review" type="checkbox" /> Revisar apenas questões que errei</label>
+            <button class="start" type="submit" data-start>Iniciar treino <span aria-hidden="true">↗</span></button>
+          </form>
+
+          <section class="card question" data-question hidden aria-label="Questão do treino">
+            <div class="question-head">
+              <span data-number></span><span data-category></span>
+            </div>
+            <form data-answer-form>
+              <fieldset>
+                <legend data-prompt tabindex="-1"></legend>
+                <div class="options" data-options></div>
+              </fieldset>
+              <button type="submit" data-submit>Conferir resposta</button>
+            </form>
+            <div class="feedback" data-feedback hidden tabindex="-1" role="group" aria-labelledby="practice-verdict">
+              <strong id="practice-verdict" data-verdict></strong>
+              <p data-explanation></p>
+              <a data-lesson>Revisar a aula ↗</a>
+            </div>
+            <button class="next" type="button" data-next hidden>Próxima questão →</button>
+          </section>
+
+          <section class="card finished" data-finished hidden aria-labelledby="finished-title">
+            <h2 id="finished-title" tabindex="-1">Rodada concluída</h2>
+            <p data-summary></p>
+            <button type="button" class="secondary" data-reset>Montar outro treino</button>
+          </section>
+        </div>
+
+        <aside class="side" aria-label="Desempenho e estudo personalizado">
+          <section class="card score">
+            <div class="card-heading">
+              <h2>Desempenho da rodada</h2>
+              <span class="live-tag"><span aria-hidden="true"></span> Ao vivo</span>
+            </div>
+            <div class="score-overview">
+              <div class="score-ring" data-score-ring role="progressbar" aria-label="Taxa de acerto da rodada" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <span class="accuracy" data-accuracy>—</span>
+              </div>
+              <p data-score-message>Responda às questões para ver sua taxa de acerto.</p>
+            </div>
+            <div class="round-stats" aria-label="Resultado da rodada">
+              <div class="round-stat correct-stat"><strong data-correct-count>0</strong><span>Acertos</span></div>
+              <div class="round-stat error-stat"><strong data-error-count>0</strong><span>Erros</span></div>
+              <div class="round-stat pending-stat"><strong data-pending-count>0</strong><span>Pendentes</span></div>
+            </div>
+            <div class="segments" role="img" aria-label="Proporção de acertos, erros e questões pendentes">
+              <span data-correct-bar></span><span data-error-bar></span><span data-pending-bar></span>
+            </div>
+          </section>
+          <section class="card history">
+            <div class="card-heading">
+              <h2>Seu progresso no banco</h2>
+              <span class="progress-label">{practiceQuestionCount} questões</span>
+            </div>
+            <div class="history-stats" aria-label="Seu progresso acumulado">
+              <div><strong data-history-answered>0</strong><span>Respondidas</span></div>
+              <div><strong data-history-correct>0</strong><span>Acertos</span></div>
+              <div><strong data-history-errors>0</strong><span>Para revisar</span></div>
+            </div>
+            <div class="bank-progress-track" data-bank-progress-track role="progressbar" aria-label="Parte do banco já respondida" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span data-bank-progress></span>
+            </div>
+            <p class="progress-caption" data-bank-progress-caption>0% do banco respondido</p>
+          </section>
+          <section class="card generator">
+            <h2>Personalize seu estudo</h2>
+            <p>Use o Gerador para criar novas questões com IA por assunto, banca e dificuldade.</p>
+            <a class="secondary" href={QUESTOES_URL}>Acessar o Gerador de Questões ↗</a>
+          </section>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
+
+<script>
+  import { initPractice } from '../../scripts/practice';
+
+  const root = document.querySelector<HTMLElement>('[data-practice]');
+  if (root) initPractice(root);
+</script>
+
+<style>
+  .practice {
+    width: min(1120px, calc(100% - 32px));
+    margin: 0 auto;
+    padding-block: 20px 56px;
+  }
+  .practice [hidden], .notice:empty { display: none !important; }
+  .topbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+  a { color: var(--violet); font-weight: 700; text-underline-offset: 4px; }
+  .intro {
+    margin-block: 15px 20px;
+    padding: 8px 0 4px;
+    color: var(--ink-strong);
+  }
+  .intro h1 {
+    color: var(--ink-strong);
+    font-size: clamp(1.8rem, 4vw, 2.55rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+  }
+  .intro p { max-width: 68ch; color: var(--ink-soft); }
+  p { margin: 8px 0 0; }
+  .notice { margin-block: 12px; padding: 10px 14px; border-inline-start: 3px solid var(--violet); }
+  .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(245px, .42fr); gap: 18px; align-items: start; }
+  .main, .side { display: grid; min-width: 0; gap: 15px; }
+  .card {
+    padding: clamp(15px, 3vw, 24px);
+    border: 1px solid #cbd5e1;
+    border-radius: 12px;
+    background: var(--surface);
+  }
+  .card h2 { font-size: 1.175rem; }
+  .card-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .card-heading h2 { margin: 0; }
+  .login { max-width: 550px; }
+  .login form { margin-top: 16px; }
+  .login form button { margin-top: 4px; }
+  .account-email { margin-bottom: 12px; font-weight: 700; overflow-wrap: anywhere; }
+  .filters-intro { color: var(--ink-soft); margin-top: 5px; }
+  .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
+  label { color: var(--ink-strong); font-size: .88rem; font-weight: 600; }
+  select, .login :is(input[type='email'], input[type='password']) {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    margin-top: 6px;
+    padding: 8px 12px;
+    border: 1px solid #9aa9bf;
+    border-radius: 6px;
+    color: var(--ink-strong);
+    background: var(--bg);
+    font-size: 1rem;
+  }
+  .login :is(input[type='email'], input[type='password']) { margin-bottom: 12px; }
+  .checkbox { display: flex; align-items: center; gap: 9px; min-height: 44px; margin-block: 14px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 6px; background: #f1f5f9; }
+  .checkbox input { width: 16px; height: 16px; margin: 0; accent-color: #2864e8; }
+  .question :global(input[type='radio']) { accent-color: #2864e8; }
+  button, .secondary {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 13px;
+    border: 1px solid #2864e8;
+    border-radius: 8px;
+    color: white;
+    background: #2864e8;
+    font: 700 .9rem var(--font-body);
+    cursor: pointer;
+    text-decoration: none;
+    touch-action: manipulation;
+  }
+  button:hover { background: #1e50c7; }
+  button:disabled { opacity: .58; cursor: wait; }
+  .secondary { color: #194fbd; background: var(--surface); border-color: #b8c8e0; }
+  .secondary:hover { background: var(--surface-2); }
+  .start { width: 100%; min-height: 46px; margin-top: 2px; border-radius: 7px; }
+  :focus-visible { outline: 3px solid #2864e8; outline-offset: 3px; }
+  .question-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: .85rem; font-weight: 700; color: #194fbd; }
+  fieldset { min-width: 0; border: 0; padding: 0; margin: 10px 0 14px; }
+  legend { padding: 0; font-size: 1.12rem; font-weight: 700; overflow-wrap: anywhere; }
+  .options { display: grid; gap: 8px; margin-top: 12px; }
+  .question :global(.practice-option) {
+    display: flex;
+    align-items: flex-start;
+    min-height: 44px;
+    gap: 9px;
+    padding: 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    background: var(--bg);
+    cursor: pointer;
+    overflow-wrap: anywhere;
+  }
+  .question :global(.practice-option.is-correct) { border-color: var(--ok); }
+  .question :global(.practice-option.is-wrong) { border-color: var(--bad); }
+  .feedback { margin-block: 10px 15px; padding: 12px; border-inline-start: 3px solid var(--violet); background: var(--bg); overflow-wrap: anywhere; }
+  .feedback a { display: inline-flex; align-items: center; min-height: 44px; }
+  .finished p { margin-bottom: 12px; }
+  .score { background: linear-gradient(145deg, #f1f6ff, #e6efff); border-color: #b8c8e0; color: var(--ink-strong); }
+  .score h2 { color: #173f91; }
+  .live-tag { display: inline-flex; align-items: center; gap: 6px; padding: 5px 8px; border-radius: 999px; color: #176846; background: #e3f7ee; font-size: .72rem; font-weight: 700; white-space: nowrap; }
+  .live-tag span { width: 7px; height: 7px; border-radius: 50%; background: #1eaa76; }
+  .score-overview { display: grid; grid-template-columns: 78px minmax(0, 1fr); align-items: center; gap: 13px; margin-top: 16px; }
+  .score-overview p { margin: 0; color: var(--ink-soft); font-size: .9rem; line-height: 1.45; }
+  .score-ring { display: grid; width: 78px; aspect-ratio: 1; place-items: center; border-radius: 50%; background: conic-gradient(#1eaa76 var(--score-progress, 0%), #cbd8eb 0); }
+  .score-ring::before { grid-area: 1 / 1; width: 60px; aspect-ratio: 1; border-radius: 50%; background: var(--surface); content: ''; }
+  .accuracy { z-index: 1; grid-area: 1 / 1; color: #173f91; font-size: 1.15rem; font-weight: 800; }
+  .round-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+  .round-stat { display: grid; gap: 2px; padding: 9px; border-radius: 8px; background: rgba(255,255,255,.72); }
+  .round-stat strong { font-size: 1.1rem; line-height: 1.2; }
+  .round-stat span { color: var(--ink-soft); font-size: .72rem; }
+  .correct-stat strong { color: #16825b; }
+  .error-stat strong { color: #c44d42; }
+  .pending-stat strong { color: #536784; }
+  .segments { display: flex; height: 8px; margin-top: 13px; overflow: hidden; border-radius: 999px; background: #cbd8eb; }
+  .segments span { width: 0; flex: none; transition: width .3s ease; }
+  .segments [data-correct-bar] { background: #1eaa76; }
+  .segments [data-error-bar] { background: #e78848; }
+  .segments [data-pending-bar] { background: #bdcadd; }
+  .history-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 15px; }
+  .history-stats div { display: grid; gap: 3px; }
+  .history-stats strong { color: var(--ink-strong); font-size: 1.25rem; }
+  .history-stats span { color: var(--ink-soft); font-size: .75rem; }
+  .bank-progress-track { height: 9px; margin-top: 15px; overflow: hidden; border-radius: 999px; background: #e4eaf2; }
+  .bank-progress-track span { display: block; width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #2864e8, #1eaa76); transition: width .35s ease; }
+  .progress-caption { margin-top: 7px; color: var(--ink-soft); font-size: .78rem; }
+  .progress-label { color: #45638f; font-size: .74rem; font-weight: 700; white-space: nowrap; }
+  .generator a { display: inline-flex; margin-top: 14px; text-align: center; }
+
+  .intro {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    align-items: center;
+    gap: 22px;
+    min-height: 240px;
+    overflow: hidden;
+    margin-block: 18px 24px;
+    padding: clamp(24px, 4.5vw, 44px);
+    border: 1px solid #5c50b7;
+    border-radius: 24px;
+    background: radial-gradient(ellipse at 93% 8%, #6958d788, transparent 35%),
+      linear-gradient(120deg, #141b3c 0%, #20235a 57%, #392b8e 100%);
+    color: #fff;
+  }
+  .intro::before {
+    position: absolute;
+    z-index: -1;
+    top: -80px;
+    right: 105px;
+    width: 270px;
+    aspect-ratio: 1;
+    border: 1px solid #d9d3ff1c;
+    border-radius: 50%;
+    box-shadow: 0 0 0 30px #d9d3ff0a, 0 0 0 63px #d9d3ff08;
+    content: '';
+  }
+  .intro-copy { position: relative; z-index: 1; min-width: 0; }
+  .intro-kicker {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 12px;
+    color: #d7dcff !important;
+    font-size: .83rem;
+    font-weight: 750;
+  }
+  .intro-kicker span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #fbe081;
+    box-shadow: 0 0 0 5px #fbe08120, 0 0 16px #fbe08170;
+  }
+  .intro h1 {
+    max-width: 19ch;
+    margin: 0;
+    color: #fff;
+    font-size: clamp(2.15rem, 4.5vw, 3.35rem);
+    font-weight: 850;
+    line-height: 1.02;
+    letter-spacing: -.055em;
+    text-wrap: balance;
+  }
+  .intro h1 span { color: #fbe081; }
+  .intro-copy > p:last-child {
+    max-width: 56ch;
+    margin: 12px 0 0;
+    color: #e0e5ff;
+    font-size: 1.02rem;
+    line-height: 1.55;
+  }
+  .intro-art {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 178px;
+  }
+  .art-orbit {
+    position: absolute;
+    width: 150px;
+    aspect-ratio: 1;
+    border: 1px solid #c8c2ff48;
+    border-radius: 50%;
+  }
+  .orbit-two { width: 185px; border-style: dashed; opacity: .65; }
+  .art-core {
+    z-index: 1;
+    display: grid;
+    place-items: center;
+    width: 112px;
+    aspect-ratio: 1;
+    border: 1px solid #ffffff48;
+    border-radius: 30px;
+    background: linear-gradient(145deg, #fbe081, #f4bd50);
+    color: #1c2147;
+    box-shadow: 0 14px 38px #0a0c2e55;
+    transform: rotate(-5deg);
+  }
+  .art-core span { font-size: .72rem; font-weight: 750; }
+  .art-core strong { font-size: 1.65rem; line-height: 1; letter-spacing: -.05em; }
+  .art-tile {
+    position: absolute;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 35px;
+    aspect-ratio: 1;
+    border: 1px solid #d8d5ff38;
+    border-radius: 11px;
+    background: #292761;
+    color: #fff;
+    font-weight: 850;
+    box-shadow: 0 8px 22px #070b2b3d;
+  }
+  .tile-one { top: 13px; left: 14px; color: #fbe081; transform: rotate(-9deg); }
+  .tile-two { right: 5px; top: 28px; background: #145b56; color: #8ff0cf; transform: rotate(8deg); }
+  .tile-three { bottom: 8px; left: 22px; background: #4d347a; color: #e3c9ff; transform: rotate(8deg); }
+
+  .card { border-radius: 17px; box-shadow: 0 14px 36px #15234a0c; }
+  .filters {
+    position: relative;
+    overflow: hidden;
+    border-color: #b9c8e8;
+    box-shadow: 0 16px 42px #16275b0d;
+  }
+  .filters::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #5639d0 0%, #8272ec 53%, #45c9ad 100%);
+    content: '';
+  }
+  .filters > h2 { margin: 1px 0 0; color: #191f45; font-size: 1.24rem; letter-spacing: -.025em; }
+  .filters-intro { line-height: 1.5; }
+  .fields { gap: 12px; }
+  .fields label { display: grid; gap: 3px; color: #22294c; font-size: .82rem; font-weight: 750; }
+  select {
+    min-height: 49px;
+    margin-top: 3px;
+    border-color: #aebfdf;
+    border-radius: 10px;
+    background-color: #f7f8ff;
+    color: #171d3b;
+    font-size: .91rem;
+    font-weight: 600;
+    transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+  }
+  select:hover { border-color: #7566d9; background-color: #fff; }
+  select:focus-visible { border-color: #5b45d2; outline-color: #7566d9; box-shadow: 0 0 0 4px #7259df20; }
+  .checkbox {
+    border-color: #c7d2e8;
+    border-radius: 10px;
+    background: #f4f6fc;
+    color: #252b4c;
+    font-size: .84rem;
+  }
+  .checkbox:hover { border-color: #9587df; background: #f2efff; }
+  .start {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    margin-top: 4px;
+    border: 1px solid #6450da;
+    border-radius: 11px;
+    background: linear-gradient(105deg, #5639d0, #3f58d9 70%, #366fe4);
+    box-shadow: 0 9px 20px #443acb2c;
+    font-size: .98rem;
+  }
+  .start span { font-size: 1.15rem; transition: transform 160ms ease; }
+  .start:hover { background: linear-gradient(105deg, #4830b6, #344ccd 70%, #2e60cd); box-shadow: 0 12px 24px #443acb3b; }
+  .start:hover span { transform: translate(2px, -2px); }
+
+  .score {
+    overflow: hidden;
+    border-color: #353d79;
+    background: radial-gradient(ellipse at 100% 0, #37377c 0%, transparent 48%), linear-gradient(145deg, #171d42, #202653);
+    color: #e3e7ff;
+    box-shadow: 0 18px 42px #15183d24;
+  }
+  .score .card-heading h2 { color: #fff; }
+  .live-tag { border: 1px solid #68e4b650; background: #58dab01b; color: #a0f5d8; }
+  .live-tag span { box-shadow: 0 0 0 4px #64e8b21c; }
+  .score-overview { grid-template-columns: 88px minmax(0, 1fr); gap: 16px; }
+  .score-overview p { color: #c9d0f2; }
+  .score-ring {
+    width: 88px;
+    background: conic-gradient(#69e6b5 var(--score-progress, 0%), #f5cd69 var(--score-progress, 0%) 100%);
+    box-shadow: 0 0 26px #8d87ff19;
+  }
+  .score-ring::before { width: 68px; background: #1a2048; }
+  .accuracy { color: #fff; font-size: 1.2rem; }
+  .round-stat { padding: 10px 9px; border: 1px solid #ffffff17; background: #ffffff0c; }
+  .round-stat span { color: #c9d0f2; }
+  .correct-stat strong { color: #75ecc1; }
+  .error-stat strong { color: #ffac8c; }
+  .pending-stat strong { color: #d1d8f7; }
+  .segments { height: 9px; background: #ffffff1e; }
+  .segments [data-pending-bar] { background: #747fa8; }
+
+  .history { border-color: #d4daf0; background: linear-gradient(155deg, #fff, #f7f7ff); }
+  .history .card-heading h2 { color: #1d2348; }
+  .progress-label { padding: 5px 8px; border-radius: 999px; background: #ece9ff; color: #4d3bb8; }
+  .history-stats div {
+    padding: 10px 9px;
+    border: 1px solid #e5e7f5;
+    border-radius: 10px;
+    background: #fff;
+  }
+  .history-stats strong { color: #272558; font-size: 1.32rem; }
+  .history-stats span { color: #68718b; font-weight: 650; }
+  .bank-progress-track { height: 10px; background: #e5e7f2; }
+  .bank-progress-track span { background: linear-gradient(90deg, #5b43d2, #9079f0 55%, #3bc7a0); }
+  .progress-caption { color: #59637e; }
+
+  .generator {
+    border-color: #d6c9ff;
+    background: linear-gradient(145deg, #f2efff, #fbf9ff);
+  }
+  .generator h2 { color: #29245b; }
+  .generator p { color: #515675; line-height: 1.5; }
+  .generator a {
+    justify-self: start;
+    border-color: #8370df;
+    border-radius: 10px;
+    background: #4934b4;
+    color: #fff;
+    box-shadow: 0 7px 16px #4934b426;
+  }
+  .generator a:hover { background: #392894; }
+
+  .question { border-color: #c7c5ed; border-top: 3px solid #6650d5; }
+  .question-head { color: #4e3cc1; }
+  .question :global(.practice-option) { border-radius: 11px; transition: transform 150ms ease, border-color 150ms ease, background-color 150ms ease; }
+  .question :global(.practice-option:hover) { border-color: #8674e1; background: #f8f6ff; transform: translateY(-1px); }
+  .feedback { border-radius: 10px; }
+
+  @media (max-width: 760px) {
+    .workspace { grid-template-columns: minmax(0, 1fr); }
+    .intro { grid-template-columns: minmax(0, 1fr) 170px; }
+    .intro-art { min-height: 150px; }
+    .art-core { width: 96px; border-radius: 25px; }
+    .art-orbit { width: 132px; }
+    .orbit-two { width: 158px; }
+  }
+  @media (max-width: 520px) {
+    .practice { width: min(100% - 24px, 1120px); padding-block: 12px 40px; }
+    .intro { grid-template-columns: minmax(0, 1fr); gap: 8px; min-height: 0; padding: 22px 20px 15px; border-radius: 20px; }
+    .intro h1 { max-width: 100%; font-size: clamp(2rem, 9.5vw, 2.7rem); }
+    .intro-copy > p:last-child { font-size: .94rem; }
+    .intro-art { min-height: 110px; justify-self: center; width: 170px; }
+    .art-core { width: 78px; border-radius: 21px; }
+    .art-core strong { font-size: 1.35rem; }
+    .art-orbit { width: 108px; }
+    .orbit-two { width: 136px; }
+    .tile-one { top: 2px; left: 10px; }
+    .tile-two { right: 8px; top: 8px; }
+    .tile-three { bottom: 1px; left: 20px; }
+    .fields { grid-template-columns: minmax(0, 1fr); }
+    .filters button, .generator a { width: 100%; }
+    .filters { padding: 18px; }
+    .filters > h2 { font-size: 1.12rem; }
+    .card { border-radius: 15px; }
+    .score-overview { grid-template-columns: 68px minmax(0, 1fr); }
+    .score-ring { width: 68px; }
+    .score-ring::before { width: 52px; }
+    .round-stats { gap: 6px; }
+    .round-stat { padding: 8px 6px; }
+    .round-stat span { font-size: .67rem; }
+    .generator a { justify-self: stretch; }
+    .start:hover span { transform: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .segments span, .bank-progress-track span, .start span, .question :global(.practice-option), select { transition: none; }
+  }
+</style>

@@ -18,6 +18,8 @@
     "@astrojs/markdown-remark": "^7.3.1",
     "@astrojs/rss": "^4.0.19",
     "@astrojs/sitemap": "^3.7.4",
+    "@neondatabase/serverless": "^1.2.2",
+    "@supabase/supabase-js": "^2.120.1",
     "astro": "^7.3.1",
     "rehype-external-links": "^3.0.0"
   },
