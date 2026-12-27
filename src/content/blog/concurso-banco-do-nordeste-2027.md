@@ -35,6 +35,8 @@ O [comunicado oficial do Banco do Nordeste, publicado em 24 de dezembro](https:/
 
 O anúncio também contempla outras especialidades de nível superior. Os valores são os informados pelo banco na data do comunicado; as condições de ingresso deverão ser conferidas no edital.
 
+<!--bnb-apostila-banner-->
+
 ## Vai cair informática no concurso Banco do Nordeste 2027?
 
 A inclusão da disciplina está **prevista no planejamento noticiado**, mas o detalhamento dos assuntos precisa ser confirmado no edital. Segundo a [reportagem do Gran sobre o termo de referência do concurso BNB](https://blog.grancursosonline.com.br/concurso-banco-do-nordeste-banca-termo-referencia-2026/), a estrutura prevista para **Analista Bancário, de nível médio**, reúne:
@@ -181,6 +183,8 @@ Este ciclo é uma sugestão para o período anterior ao edital. Ele deve ocupar 
 Com uma hora disponível por sessão de informática, uma divisão possível é **20 minutos de teoria, 20 de prática e 20 de questões com correção**. Ajuste a distribuição conforme suas dificuldades. Quando o edital for publicado, o peso das disciplinas e o tempo até a prova devem orientar o novo cronograma.
 
 Se você está começando, o guia de [Noções de Informática para concursos](/nocoes-de-informatica/) reúne os fundamentos para acompanhar esse ciclo.
+
+<!--bnb-apostila-banner-->
 
 ## E quem vai disputar Analista de Sistema?
 

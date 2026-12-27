@@ -12,6 +12,7 @@ import ReadingProgress from '../components/ReadingProgress.astro';
 import CaktoTracking from '../components/CaktoTracking.astro';
 import ApostilaBanner from '../../monetização/src/components/ApostilaBanner.astro';
 import AnpdApostilaBanner from '../components/AnpdApostilaBanner.astro';
+import BnbApostilaBanner from '../components/BnbApostilaBanner.astro';
 import type { MarkdownHeading } from 'astro';
 import { categoryHref } from '../data/categories';
 import { categoryColor } from '../utils/categoryColor';
@@ -48,6 +49,8 @@ const ibgeSections = showIbgeOffer ? (await Astro.slots.render('default'))?.spli
 const ibgePlacement = slug === 'concurso-ibge-2026' ? 'concurso-ibge' : 'conteudo-programatico';
 const ibgeInlineSlots = [`${ibgePlacement}-banner`, `${ibgePlacement}-contextual`];
 const inssSections = slug === 'concurso-inss-2027' ? (await Astro.slots.render('default'))?.split('<!--inss-cebraspe-banner-->') : undefined;
+const showBnbOffer = slug === 'concurso-banco-do-nordeste-2027';
+const bnbSections = showBnbOffer ? (await Astro.slots.render('default'))?.split('<!--bnb-apostila-banner-->') : undefined;
 const showAnpdOffer = slug === 'concurso-anpd-2027';
 const anpdSections = showAnpdOffer ? (await Astro.slots.render('default'))?.split(/<!--(anpd|cebraspe)-apostila-banner-->/g) : undefined;
 
@@ -174,6 +177,11 @@ const breadcrumbSchema = {
               {index > 0 && <ApostilaBanner slot={`inss-cebraspe-${index}`} variant="compact" />}
               <Fragment set:html={section} />
             </>
+          )) : bnbSections ? bnbSections.map((section, index) => (
+            <>
+              {index > 0 && <BnbApostilaBanner slot={`bnb-artigo-${index}`} />}
+              <Fragment set:html={section} />
+            </>
           )) : anpdSections ? anpdSections.map((section, index) => index % 2 === 0 ? (
             <Fragment set:html={section} />
           ) : section === 'cebraspe' ? (
@@ -189,6 +197,7 @@ const breadcrumbSchema = {
         </div>
 
         {quiz && !quiz.inline && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
+        {showBnbOffer && <div class="prose"><BnbApostilaBanner slot="bnb-artigo-final" /></div>}
         {showIbgeOffer && (
           <div class="prose">
             <ApostilaBanner product="ibge-recenseador" slot={`${slug}-final`} />

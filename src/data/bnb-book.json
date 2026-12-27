@@ -1,0 +1,74 @@
+{
+  "pages": 118,
+  "samplePages": 14,
+  "chapterCount": 10,
+  "questionCount": 100,
+  "previews": [
+    7,
+    32,
+    12,
+    16
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "title": "Computadores, sistemas e organização de arquivos",
+      "description": "Diferencie componentes, reconheça o papel do sistema operacional e antecipe o resultado de operações com arquivos.",
+      "page": 6
+    },
+    {
+      "id": 2,
+      "title": "Documentos, edição de textos e revisão",
+      "description": "Escolha recursos de edição, estruturação e revisão de documentos conforme o resultado solicitado.",
+      "page": 18
+    },
+    {
+      "id": 3,
+      "title": "Planilhas: estrutura, cálculos e referências",
+      "description": "Leia fórmulas, acompanhe referências ao copiar células e calcule resultados sem confundir valor com formatação.",
+      "page": 30
+    },
+    {
+      "id": 4,
+      "title": "Planilhas: funções, pesquisas e análise de dados",
+      "description": "Combine condições, procure dados e escolha recursos de análise preservando a coerência dos registros.",
+      "page": 40
+    },
+    {
+      "id": 5,
+      "title": "Internet, redes e navegação segura",
+      "description": "Reconheça serviços de rede, interprete endereços e diferencie privacidade local de proteção da comunicação.",
+      "page": 50
+    },
+    {
+      "id": 6,
+      "title": "E-mail, comunicação profissional e apresentações",
+      "description": "Escolha destinatários e formas de comunicação adequadas e diferencie os recursos essenciais de apresentações.",
+      "page": 60
+    },
+    {
+      "id": 7,
+      "title": "Nuvem, colaboração e produtividade digital",
+      "description": "Diferencie sincronização, compartilhamento e backup e escolha permissões compatíveis com a tarefa.",
+      "page": 72
+    },
+    {
+      "id": 8,
+      "title": "Segurança da informação, golpes e proteção de contas",
+      "description": "Relacione princípios de segurança a controles e reconheça condutas defensivas diante de mensagens, contas e dispositivos suspeitos.",
+      "page": 84
+    },
+    {
+      "id": 9,
+      "title": "Backup, recuperação e proteção de dados pessoais",
+      "description": "Escolha estratégias básicas de recuperação e aplique cuidados de proteção de dados às rotinas de documentos e atendimento.",
+      "page": 96
+    },
+    {
+      "id": 10,
+      "title": "Competências digitais, acessibilidade e uso responsável de IA",
+      "description": "Avalie fontes, interprete dados e use ferramentas digitais com acessibilidade, conferência e responsabilidade.",
+      "page": 107
+    }
+  ]
+}
