@@ -1,13 +1,11 @@
 ---
 import { categories as categoryList } from '../data/categories';
-import { QUESTOES_URL } from '../../monetização/src/data/questoes';
 
+const studentHref = '/questoes/treinar/';
 const nav = [
   { label: 'Início', href: '/' },
   ...categoryList.map((c) => ({ label: c.name, href: `/category/${c.slug}/` })),
-  { label: 'Banco de Questões', href: '/questoes/' },
-  { label: 'Gerador com IA', href: QUESTOES_URL },
-  { label: 'Área do aluno', href: '/questoes/treinar/' },
+  { label: 'Área do aluno', href: studentHref },
 ];
 
 const currentHref = Astro.url.pathname;
@@ -27,7 +25,7 @@ const currentHref = Astro.url.pathname;
     </a>
     <nav class="nav" aria-label="Principal">
       {nav.map((item) => (
-        <a href={item.href} data-questao-event={item.href === QUESTOES_URL ? 'practice_generator_click' : undefined} data-placement="menu" class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+        <a href={item.href} class:list={{ active: item.href === currentHref, 'student-link': item.href === studentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
       ))}
     </nav>
     <div class="right-controls">
@@ -60,7 +58,7 @@ const currentHref = Astro.url.pathname;
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Menu">
     {nav.map((item) => (
-      <a href={item.href} data-questao-event={item.href === QUESTOES_URL ? 'practice_generator_click' : undefined} data-placement="menu" class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+      <a href={item.href} class:list={{ active: item.href === currentHref, 'student-link': item.href === studentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
     ))}
   </nav>
 </header>
@@ -147,13 +145,15 @@ const currentHref = Astro.url.pathname;
         !menuToggle?.contains(event.target as Node)) setMenuOpen(false);
   });
 
-  window.matchMedia('(min-width: 1261px)').addEventListener('change', (event) => {
-    if (event.matches) setMenuOpen(false);
+  window.matchMedia('(max-width: 1260px)').addEventListener('change', (event) => {
+    if (!event.matches) setMenuOpen(false);
   });
 </script>
 
 <style>
   .site-header {
+    --header-max-width: 1680px;
+    --header-padding: 24px;
     border-bottom: 1px solid var(--line);
     background: var(--bg);
     position: sticky;
@@ -162,9 +162,9 @@ const currentHref = Astro.url.pathname;
   }
 
   .bar {
-    max-width: 1320px;
+    max-width: var(--header-max-width);
     margin-inline: auto;
-    padding: 12px 24px;
+    padding: 12px var(--header-padding);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -212,25 +212,26 @@ const currentHref = Astro.url.pathname;
 
   .nav {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    gap: 4px;
+    gap: 2px;
     flex: 1;
   }
 
   .nav a {
+    --nav-link-padding: clamp(6px, .48vw, 9px);
     position: relative;
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding: 0 11px;
+    padding-inline: var(--nav-link-padding);
     border-radius: 10px;
     text-decoration: none;
     font-family: var(--font-body);
     font-weight: 700;
-    font-size: 13px;
-    letter-spacing: 0.04em;
+    font-size: 12.5px;
+    letter-spacing: 0.02em;
     text-transform: uppercase;
     color: var(--ink-soft);
     white-space: nowrap;
@@ -239,7 +240,7 @@ const currentHref = Astro.url.pathname;
   .nav a::after {
     content: '';
     position: absolute;
-    inset: auto 11px 6px;
+    inset: auto var(--nav-link-padding) 6px;
     height: 2px;
     border-radius: 1px;
     background: var(--violet);
@@ -250,6 +251,41 @@ const currentHref = Astro.url.pathname;
   .nav a.active {
     color: var(--ink-strong);
     background: color-mix(in srgb, var(--violet) 18%, var(--bg));
+  }
+
+  :is(.nav, .mobile-nav) a.student-link {
+    background: color-mix(in srgb, var(--teal) 18%, var(--surface));
+    color: var(--ink-strong);
+  }
+
+  :is(.nav, .mobile-nav) a.student-link:hover {
+    background: color-mix(in srgb, var(--teal) 26%, var(--surface));
+  }
+
+  .nav a.student-link::after {
+    background: var(--teal);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .nav a.student-link,
+    .mobile-nav.open a.student-link {
+      animation: student-highlight 1.35s ease-out;
+    }
+
+    .nav a.student-link {
+      transition: background-color 180ms ease, transform 180ms ease;
+    }
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .nav a.student-link:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  @keyframes student-highlight {
+    from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--teal) 38%, transparent); }
+    to { box-shadow: 0 0 0 7px transparent; }
   }
 
   .right-controls {
@@ -296,7 +332,7 @@ const currentHref = Astro.url.pathname;
   .search-form {
     position: absolute;
     top: 100%;
-    right: max(12px, calc((100% - 1320px) / 2 + 24px));
+    right: max(var(--header-padding), calc((100% - var(--header-max-width)) / 2 + var(--header-padding)));
     margin-top: 12px;
     width: min(440px, calc(100% - 24px));
     display: flex;
@@ -443,6 +479,29 @@ const currentHref = Astro.url.pathname;
   }
 
   @media (max-width: 1500px) {
+    .site-header {
+      --header-padding: 16px;
+    }
+
+    .bar {
+      column-gap: 10px;
+    }
+
+    .nav {
+      gap: 0;
+    }
+
+    .nav a {
+      --nav-link-padding: 4px;
+      letter-spacing: 0;
+    }
+  }
+
+  @media (max-width: 1260px) {
+    .site-header {
+      --header-padding: 12px;
+    }
+
     .nav {
       display: none;
     }
@@ -460,7 +519,6 @@ const currentHref = Astro.url.pathname;
       display: grid;
       grid-template-columns: auto minmax(0, 1fr) auto;
       gap: 10px;
-      padding-inline: 12px;
     }
 
     .brand {
