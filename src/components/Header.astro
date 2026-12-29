@@ -1,10 +1,11 @@
 ---
 import { categories as categoryList } from '../data/categories';
 
+const studentHref = '/questoes/treinar/';
 const nav = [
   { label: 'Início', href: '/' },
   ...categoryList.map((c) => ({ label: c.name, href: `/category/${c.slug}/` })),
-  { label: 'Área do aluno', href: '/questoes/treinar/' },
+  { label: 'Área do aluno', href: studentHref },
 ];
 
 const currentHref = Astro.url.pathname;
@@ -24,7 +25,7 @@ const currentHref = Astro.url.pathname;
     </a>
     <nav class="nav" aria-label="Principal">
       {nav.map((item) => (
-        <a href={item.href} class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+        <a href={item.href} class:list={{ active: item.href === currentHref, 'student-link': item.href === studentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
       ))}
     </nav>
     <div class="right-controls">
@@ -57,7 +58,7 @@ const currentHref = Astro.url.pathname;
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Menu">
     {nav.map((item) => (
-      <a href={item.href} class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+      <a href={item.href} class:list={{ active: item.href === currentHref, 'student-link': item.href === studentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
     ))}
   </nav>
 </header>
@@ -250,6 +251,41 @@ const currentHref = Astro.url.pathname;
   .nav a.active {
     color: var(--ink-strong);
     background: color-mix(in srgb, var(--violet) 18%, var(--bg));
+  }
+
+  :is(.nav, .mobile-nav) a.student-link {
+    background: color-mix(in srgb, var(--teal) 18%, var(--surface));
+    color: var(--ink-strong);
+  }
+
+  :is(.nav, .mobile-nav) a.student-link:hover {
+    background: color-mix(in srgb, var(--teal) 26%, var(--surface));
+  }
+
+  .nav a.student-link::after {
+    background: var(--teal);
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .nav a.student-link,
+    .mobile-nav.open a.student-link {
+      animation: student-highlight 1.35s ease-out;
+    }
+
+    .nav a.student-link {
+      transition: background-color 180ms ease, transform 180ms ease;
+    }
+  }
+
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .nav a.student-link:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  @keyframes student-highlight {
+    from { box-shadow: 0 0 0 0 color-mix(in srgb, var(--teal) 38%, transparent); }
+    to { box-shadow: 0 0 0 7px transparent; }
   }
 
   .right-controls {
