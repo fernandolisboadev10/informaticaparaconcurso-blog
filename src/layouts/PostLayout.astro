@@ -40,6 +40,16 @@ const { title, seoTitle, description, category, date, updated, related, tags, re
 
 // Questões ficam em src/data/quizzes/<slug>.json, ao final ou nos marcadores de cada módulo.
 const quiz = getArticleQuiz(slug);
+const contextualTopics = new Map([
+  ['nocoes-de-informatica', { key: 'nocoes-de-informatica', label: 'Noções de Informática' }],
+  ['sistema-windows-7-10-11-para-concursos', { key: 'windows', label: 'Windows' }],
+  ['microsoft-word-para-concursos', { key: 'word-writer', label: 'Word' }],
+]);
+const topic = contextualTopics.get(slug);
+const sampleQuiz = !!topic && topic.key !== 'nocoes-de-informatica' && !!quiz && !quiz.inline;
+const bankHref = topic
+  ? `/questoes/?assunto=${topic.key}#degustacao`
+  : `/questoes/?materia=${encodeURIComponent(category)}#degustacao`;
 const inlineQuizSections = quiz?.inline
   ? (await Astro.slots.render('default')).split(/<!--quiz:([^>]+)-->/g)
   : undefined;
@@ -151,6 +161,7 @@ const breadcrumbSchema = {
         )}
 
         <TableOfContents headings={headings} />
+        {topic && <a class="qchip practice-topic" href={bankHref} data-questao-event="article_bank_click" data-placement="article_contents">Praticar {topic.label}</a>}
       </header>
 
       <div class="post-body">
@@ -171,6 +182,7 @@ const breadcrumbSchema = {
               title={`Questões de ${section}`}
               id={index === 1 ? 'questoes' : `questoes-${index}`}
               startNumber={quiz!.questions.findIndex((question) => question.module === section) + 1}
+              articleVariant="full"
             />
           )) : inssSections ? inssSections.map((section, index) => (
             <>
@@ -196,7 +208,7 @@ const breadcrumbSchema = {
           )) : <slot />}
         </div>
 
-        {quiz && !quiz.inline && <Quiz questions={quiz.questions} mode={quiz.mode} title={quiz.title} />}
+        {quiz && !quiz.inline && <Quiz questions={quiz.questions} mode={sampleQuiz ? 'instant' : quiz.mode} title={sampleQuiz ? 'Experimente 2 questões comentadas' : quiz.title} articleVariant={topic ? 'sample' : 'full'} />}
         {showBnbOffer && <div class="prose"><BnbApostilaBanner slot="bnb-artigo-final" /></div>}
         {showIbgeOffer && (
           <div class="prose">
@@ -204,7 +216,7 @@ const breadcrumbSchema = {
           </div>
         )}
 
-        {slug !== 'concurso-inss-2027' && <QuestionsBanner />}
+        {slug !== 'concurso-inss-2027' && <QuestionsBanner href={bankHref} subject={topic?.label} label={topic ? `Continuar treino de ${topic.label}` : undefined} />}
 
         <AuthorBio />
 

@@ -4,6 +4,8 @@ import { Font } from 'astro:assets';
 import { practiceSubjects } from '../../data/practice-subjects';
 import { practiceQuestionCount } from '../../data/practice-bank.mjs';
 import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
+import SiteAnalytics from '../../components/SiteAnalytics.astro';
+import CookieBanner from '../../components/CookieBanner.astro';
 
 ---
 <!doctype html>
@@ -14,6 +16,7 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
     <meta name="robots" content="noindex, nofollow" />
     <meta name="referrer" content="no-referrer" />
     <title>Meu treino de Informática · Informática para Concurso</title>
+    <SiteAnalytics />
     <Font cssVariable="--f-inter" preload />
     <Font cssVariable="--f-archivo" />
     <script is:inline>
@@ -32,9 +35,8 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
       </nav>
       <header class="intro">
         <div class="intro-copy">
-          <p class="intro-kicker"><span aria-hidden="true"></span> Sua área de treino</p>
-          <h1>Treine com <span>{practiceQuestionCount}</span> questões de Informática</h1>
-          <p>Monte seu bloco, acompanhe cada acerto e volte aos erros quando quiser.</p>
+          <h1>Área do aluno</h1>
+          <p>Banco de Questões de Informática</p>
         </div>
         <div class="intro-art" aria-hidden="true">
           <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
@@ -47,7 +49,7 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
 
       <section class="card login" data-login hidden aria-labelledby="login-title">
         <h2 id="login-title">Entre na sua conta</h2>
-        <p>Crie sua conta antes da compra e use o mesmo e-mail no checkout da Hotmart.</p>
+        <p>Já comprou? Entre com a sua conta. Para comprar o banco por R$ 9,90, crie sua conta e use o mesmo e-mail na Hotmart.</p>
         <form data-login-form>
           <label for="practice-email">E-mail</label>
           <input id="practice-email" type="email" name="email" autocomplete="username" required maxlength="254" />
@@ -99,6 +101,16 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
 
       <div class="workspace" data-workspace hidden>
         <div class="main">
+          <section class="card student-home" aria-labelledby="student-home-title">
+            <div>
+              <h2 id="student-home-title">Meu painel</h2>
+              <p data-student-message>Escolha um assunto e comece seu primeiro treino.</p>
+            </div>
+            <div class="student-actions">
+              <button type="button" data-new-training>Montar treino</button>
+              <button class="secondary" type="button" data-review-errors hidden>Revisar meus erros</button>
+            </div>
+          </section>
           <form class="card filters" data-filters>
             <h2>Monte seu bloco de questões</h2>
             <p class="filters-intro">Escolha os assuntos e o formato para começar a praticar.</p>
@@ -155,7 +167,7 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
         </div>
 
         <aside class="side" aria-label="Desempenho e estudo personalizado">
-          <section class="card score">
+          <section class="card score" data-round-score hidden>
             <div class="card-heading">
               <h2>Desempenho da rodada</h2>
               <span class="live-tag"><span aria-hidden="true"></span> Ao vivo</span>
@@ -193,11 +205,12 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
           <section class="card generator">
             <h2>Personalize seu estudo</h2>
             <p>Use o Gerador para criar novas questões com IA por assunto, banca e dificuldade.</p>
-            <a class="secondary" href={QUESTOES_URL}>Acessar o Gerador de Questões ↗</a>
+            <a class="secondary" data-generator href={QUESTOES_URL}>Acessar o Gerador de Questões ↗</a>
           </section>
         </aside>
       </div>
     </main>
+    <CookieBanner />
   </body>
 </html>
 
@@ -233,6 +246,10 @@ import { QUESTOES_URL } from '../../../monetização/src/data/questoes';
   .notice { margin-block: 12px; padding: 10px 14px; border-inline-start: 3px solid var(--violet); }
   .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(245px, .42fr); gap: 18px; align-items: start; }
   .main, .side { display: grid; min-width: 0; gap: 15px; }
+  .student-home { display: grid; gap: 14px; }
+  .student-home p { color: var(--ink-soft); }
+  .student-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .filters { scroll-margin-top: 24px; }
   .card {
     padding: clamp(15px, 3vw, 24px);
     border: 1px solid #cbd5e1;

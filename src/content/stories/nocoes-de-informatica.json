@@ -1,6 +1,6 @@
 {
   "title": "Noções de Informática para Concursos",
-  "description": "Veja os cinco blocos de noções de informática, exemplos de pegadinhas e como estudar pelo edital. O guia inclui 40 questões comentadas.",
+  "description": "Veja os cinco blocos de noções de informática, exemplos de pegadinhas e como estudar pelo edital. O guia inclui 20 questões comentadas.",
   "date": "2026-11-24T00:00:00-03:00",
   "post": "nocoes-de-informatica",
   "poster": "./images/nocoes-de-informatica/poster.jpg",
@@ -77,7 +77,7 @@
     }
   ],
   "closing": {
-    "title": "Pratique com 40 questões comentadas",
+    "title": "Pratique com 20 questões comentadas",
     "text": "Abra o guia completo, confira as aulas por bloco e faça o simulado de Certo ou Errado."
   }
 }

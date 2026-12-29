@@ -3,6 +3,10 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { isPublished } from '../utils/posts';
 import { collectPracticeQuestions, practiceQuestionCount, type RawQuestion } from '../data/practice-bank.mjs';
+import { subjectsForPracticeEntry } from '../data/practice-subject-map.mjs';
+import { practiceSubjects } from '../data/practice-subjects';
+import { getArticleQuiz } from '../utils/quizzes';
+import { QUESTOES_URL } from '../../monetização/src/data/questoes';
 
 const sources = import.meta.glob<{ questions: RawQuestion[] }>('../data/quizzes/*.json', { eager: true, import: 'default' });
 const quizzes = Object.fromEntries(Object.entries(sources).map(([path, quiz]) => [path.split('/').at(-1)!.slice(0, -5), quiz]));
@@ -20,16 +24,31 @@ const sample = sampleIds.map(id => {
   return entry;
 });
 const blockSize = sample.length;
-const lessons = sample.map(({ title, href, category }) => ({ title, href, cat: category }));
-const questions = sample.map(({ question: q }, index) => [index, q.type, q.text, q.options ?? 0, q.answer, q.comment ?? '']);
+const publicQuestions = bank.filter(({ id, href, question }) => {
+  const slug = href.slice(1, -1);
+  const index = Number(id.split(':').at(-1)) - 1;
+  return quizzes[slug]?.questions[index] === question && getArticleQuiz(slug)?.questions.includes(question);
+});
+const subjects = practiceSubjects.flatMap(({ name, key }) => {
+  const pool = publicQuestions.filter(entry => subjectsForPracticeEntry(entry).includes(key));
+  const entries = ['ce', 'mc'].flatMap(format => pool.filter(({ question }) => question.type === format).slice(0, blockSize));
+  return entries.length ? [{ name, key, entries }] : [];
+});
+const generalEntries = publicQuestions.filter(({ id }) => [1, 9, 17, 25, 33].some(number => id === `nocoes-de-informatica:${number}`));
+if (generalEntries.length) subjects.unshift({ name: 'Noções de Informática', key: 'nocoes-de-informatica', entries: generalEntries });
+const generalSample = [...new Map([...sample, ...subjects.flatMap(({ entries }) => entries)].map(entry => [entry.id, entry])).values()];
+const lessons = generalSample.map(({ title, href, category }) => ({ title, href, cat: category }));
+const questions = generalSample.map(({ question: q }, index) => [index, q.type, q.text, q.options ?? 0, q.answer, q.comment ?? '']);
+const questionIndexes = new Map(generalSample.map(({ id }, index) => [id, index]));
+const blocks = Object.fromEntries(subjects.map(({ key, entries }) => [key, entries.map(({ id }) => questionIndexes.get(id))]));
 const studentUrl = '/questoes/treinar/';
 const checkout = URL.canParse(import.meta.env.PUBLIC_PRACTICE_HOTMART_CHECKOUT_URL ?? '')
   ? new URL(import.meta.env.PUBLIC_PRACTICE_HOTMART_CHECKOUT_URL)
   : null;
-const checkoutUrl = checkout?.origin === 'https://pay.hotmart.com' ? checkout.href : null;
+const checkoutAvailable = checkout?.origin === 'https://pay.hotmart.com' && checkout.pathname !== '/' && !checkout.username && !checkout.password;
 const startPurchaseUrl = `${studentUrl}?compra=1`;
 
-const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, '\\u003c');
+const payload = JSON.stringify({ lessons, questions, blocks, blockSize }).replace(/</g, '\\u003c');
 ---
 <BaseLayout
   title="Questões comentadas de Informática para concursos"
@@ -37,15 +56,29 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 >
   <div class="questions-page">
     <header class="intro">
-      <div class="intro-text">
-        <a class="back" href="/#materias">← Voltar às matérias</a>
-        <p class="hero-kicker"><span aria-hidden="true"></span> Treino de Informática para concursos</p>
-        <h1>Treine hoje.<br /><span>Acerte na prova.</span></h1>
-        <p class="hero-description">Questões comentadas para transformar dúvidas em confiança na hora da prova.</p>
-        <div class="intro-actions">
-          <a class="sample-link" href="#degustacao">Começar as 5 questões grátis <span aria-hidden="true">↓</span></a>
-          <a class="back" href={studentUrl}>Já comprei. Entrar na área do aluno ↗</a>
-        </div>
+      <div class="intro-text" id="degustacao">
+        <h1>Banco de Questões de Informática</h1>
+        <p class="hero-description">Escolha o assunto e teste até 5 questões comentadas sem cadastro.</p>
+        <form class="sample-form" id="sample-form" hidden>
+          <h2>Monte seu treino</h2>
+          <div class="sample-fields">
+            <label for="sample-subject">Assunto
+              <select id="sample-subject">
+                <option value="">Todos os assuntos</option>
+                {subjects.map(({ name, key }) => <option value={key}>{name}</option>)}
+              </select>
+            </label>
+            <label for="sample-format">Formato
+              <select id="sample-format">
+                <option value="">Todos os formatos</option>
+                <option value="ce">Certo ou errado</option>
+                <option value="mc">Múltipla escolha</option>
+              </select>
+            </label>
+          </div>
+          <p id="sample-availability" role="status"></p>
+          <button class="sample-link" type="submit">Começar treino grátis</button>
+        </form>
       </div>
       <section class="offer" aria-labelledby="offer-title">
         <p class="offer-label" id="offer-title"><span aria-hidden="true">✦</span> Banco completo</p>
@@ -55,22 +88,12 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
           <li><span aria-hidden="true">✓</span> {practiceQuestionCount} questões comentadas</li>
           <li><span aria-hidden="true">✓</span> Treine no seu ritmo</li>
         </ul>
-        {checkoutUrl
-          ? <a class="continue-practice" href={startPurchaseUrl}>Quero o banco completo <span aria-hidden="true">↗</span></a>
+        {checkoutAvailable
+          ? <a class="continue-practice" data-questao-event="practice_offer_click" data-placement="bank_offer" href={startPurchaseUrl}>Comprar por R$ 9,90 na Hotmart</a>
           : <p class="offer-pending">Abertura das vendas em breve.</p>}
+        <a class="offer-login" href={studentUrl}>Já comprei. Entrar na área do aluno</a>
       </section>
-      <div class="hero-proof" aria-label="O que você encontra no treino">
-        <div><span class="proof-icon proof-yellow" aria-hidden="true">05</span><p><strong>Questões grátis</strong><span>Experimente sem cadastro</span></p></div>
-        <div><span class="proof-icon proof-mint" aria-hidden="true">✓</span><p><strong>Gabarito comentado</strong><span>Entenda cada resposta</span></p></div>
-        <div><span class="proof-icon proof-lilac" aria-hidden="true">↗</span><p><strong>Progresso visível</strong><span>Acompanhe seu desempenho</span></p></div>
-      </div>
     </header>
-
-    <div class="sample-heading" id="degustacao">
-      <div class="sample-index" aria-hidden="true">01<span>/05</span></div>
-      <div><h2>Faça o primeiro bloco</h2><p>São 5 questões comentadas, liberadas para você experimentar agora.</p></div>
-      <span class="sample-free">Grátis · sem cadastro</span>
-    </div>
 
     <div class="layout" id="player" hidden>
       <section class="main" aria-labelledby="q-title">
@@ -103,8 +126,8 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
         <section id="q-complete" class="panel" aria-labelledby="q-summary" hidden>
           <h2 id="q-summary" aria-live="polite"></h2>
           <p>Continue com o banco de {practiceQuestionCount} questões por R$ 9,90, em pagamento único.</p>
-          {checkoutUrl
-            ? <a class="continue-practice" href={startPurchaseUrl}>Comprar o banco completo <span aria-hidden="true">↗</span></a>
+          {checkoutAvailable
+            ? <a class="continue-practice" data-questao-event="practice_offer_click" data-placement="round_result" href={startPurchaseUrl}>Comprar por R$ 9,90 na Hotmart</a>
             : <>
                 <button class="continue-practice" type="button" disabled aria-describedby="checkout-availability">
                   Comprar o banco completo
@@ -145,7 +168,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
           <p>Monte questões de acordo com sua banca, matéria e nível de dificuldade no Gerador de Questões.</p>
         </div>
       </div>
-      <a class="generator-button" href="https://geradordequestoes.site/">
+      <a class="generator-button" data-questao-event="practice_generator_click" data-placement="bank" href={QUESTOES_URL}>
         Acessar o Gerador <span aria-hidden="true">→</span>
       </a>
     </aside>
@@ -157,14 +180,28 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 </BaseLayout>
 
 <script>
+  import { trackPractice } from '../scripts/practice-analytics';
+
   type Q = [number, 'ce' | 'mc', string, string[] | 0, string, string];
-  type Data = { lessons: { title: string; href: string; cat: string }[]; questions: Q[]; blockSize: number };
+  type Data = { lessons: { title: string; href: string; cat: string }[]; questions: Q[]; blocks: Record<string, number[]>; blockSize: number };
 
   const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
   const data: Data = JSON.parse(document.getElementById('q-data')!.textContent || '{}');
 
   const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
   const player = $('player');
+  const form = $<HTMLFormElement>('sample-form');
+  const subject = $<HTMLSelectElement>('sample-subject');
+  const format = $<HTMLSelectElement>('sample-format');
+  const availability = $('sample-availability');
+  const start = form.querySelector('button')!;
+  const params = new URLSearchParams(location.search);
+  const aliases = new Map([
+    ['Sistemas', 'windows'], ['Hardware', 'hardware'], ['Office', 'office-aplicativos'],
+    ['Arquivos', 'arquivos'], ['Redes', 'redes'], ['Segurança', 'seguranca-informacao'],
+  ]);
+  const requestedSubject = params.get('assunto') ?? aliases.get(params.get('materia') ?? '') ?? '';
+  if (requestedSubject && Object.hasOwn(data.blocks, requestedSubject)) subject.value = requestedSubject;
   const els = {
     num: $('q-num'), total: $('q-total'), answered: $('q-answered'), progress: $('q-progress'), fill: $('q-fill'),
     cat: $('q-cat'), kind: $('q-kind'), text: $('q-text'), options: $('q-options'),
@@ -177,6 +214,7 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   let block: Q[] = [];
   let idx = 0;
   let answers: (number | undefined)[] = [];
+  let roundDetails = { practice_subject: '', practice_format: '', question_count: 0 };
 
   const correctIndex = (q: Q) => (q[1] === 'ce' ? (q[4] === 'C' ? 0 : 1) : LETTERS.indexOf(q[4]));
   const labels = (q: Q) => (q[1] === 'ce' ? ['Certo', 'Errado'] : (q[3] as string[]));
@@ -189,8 +227,22 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     return node;
   }
 
+  function availableQuestions() {
+    const pool = subject.value ? data.blocks[subject.value].map(index => data.questions[index]) : data.questions;
+    return pool.filter(question => !format.value || question[1] === format.value);
+  }
+
+  function updateAvailability() {
+    const count = Math.min(availableQuestions().length, data.blockSize);
+    start.disabled = count === 0;
+    availability.textContent = count === 0
+      ? 'Sem questões grátis com esses filtros. Escolha outro assunto ou formato.'
+      : `${count} ${count === 1 ? 'questão comentada' : 'questões comentadas'} neste treino grátis.`;
+  }
+
   function newBlock() {
-    const pick = data.questions.slice();
+    const pick = availableQuestions();
+    if (!pick.length) return;
     for (let i = pick.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [pick[i], pick[j]] = [pick[j], pick[i]];
@@ -198,7 +250,11 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     block = pick.slice(0, data.blockSize);
     idx = 0;
     answers = [];
+    roundDetails = { practice_subject: subject.value || 'all', practice_format: format.value || 'all', question_count: block.length };
+    trackPractice('practice_sample_start', roundDetails);
+    player.hidden = false;
     render();
+    els.text.focus();
   }
 
   function render() {
@@ -237,7 +293,10 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
         btn.append(el('span', 'opt-badge', badge(q, i)), el('span', 'opt-label', label), status);
         btn.addEventListener('click', () => {
           if (answers[idx] !== undefined) return;
+          const previousCount = answers.filter(answer => answer !== undefined).length;
           answers[idx] = i;
+          if (previousCount === 0) trackPractice('practice_sample_first_answer', roundDetails);
+          if (previousCount + 1 === block.length) trackPractice('practice_sample_complete', roundDetails);
           render();
           els.feedback.focus();
         });
@@ -306,8 +365,13 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     els.text.focus();
   });
 
-  player.hidden = false;
-  newBlock();
+  form.addEventListener('change', updateAvailability);
+  form.addEventListener('submit', event => {
+    event.preventDefault();
+    newBlock();
+  });
+  updateAvailability();
+  form.hidden = false;
 </script>
 
 <style is:global>
@@ -337,63 +401,22 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
   }
 
   .questions-page .intro {
-    position: relative;
-    isolation: isolate;
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(250px, 310px);
-    align-items: center;
-    gap: 24px clamp(28px, 6vw, 72px);
-    overflow: hidden;
-    padding: clamp(26px, 5vw, 52px);
-    border: 1px solid #7d8cff55;
-    border-radius: 28px;
-    background: radial-gradient(ellipse at 90% 8%, #7161d655 0, transparent 31%),
-      linear-gradient(118deg, #101a39 2%, #19224a 55%, #33267f 100%);
-    color: white;
+    align-items: start;
+    gap: 24px clamp(24px, 4vw, 48px);
   }
 
-  .questions-page .intro::before {
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    background: radial-gradient(circle, transparent 0 43px, #c4caff16 44px 45px, transparent 46px 62px, #c4caff10 63px 64px, transparent 65px);
-    background-size: 210px 210px;
-    background-position: right -56px top -65px;
-    mask-image: linear-gradient(100deg, transparent 28%, black);
-    content: '';
-  }
-
-  .questions-page .intro-text { min-width: 0; }
-
-  .questions-page .hero-kicker {
-    display: flex;
-    align-items: center;
-    gap: 9px;
-    margin: 22px 0 14px;
-    color: #d7dcff;
-    font-size: .82rem;
-    font-weight: 750;
-  }
-
-  .questions-page .hero-kicker span {
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--practice-yellow);
-    box-shadow: 0 0 0 5px #ffda4420, 0 0 16px #ffda4470;
-  }
+  .questions-page .intro-text { min-width: 0; scroll-margin-top: 96px; }
 
   .questions-page .intro h1 {
-    margin: 0 0 14px;
-    color: white;
-    font-size: clamp(2.55rem, 5.8vw, 4.35rem);
+    margin: 0 0 10px;
+    color: var(--ink-strong);
+    font-size: clamp(1.85rem, 3.9vw, 3.2rem);
     font-weight: 800;
     line-height: .99;
-    letter-spacing: -0.058em;
-    text-wrap: balance;
+    letter-spacing: -0.042em;
   }
-
-  .questions-page .intro h1 span { color: var(--practice-yellow); }
 
   .questions-page .intro p {
     max-width: 49ch;
@@ -403,23 +426,9 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 
   .questions-page .intro .hero-description {
     max-width: 42ch;
-    color: #e0e5ff;
+    color: var(--ink-soft);
     font-size: clamp(1rem, 1.4vw, 1.12rem);
     line-height: 1.58;
-  }
-
-  .questions-page .back {
-    display: inline-flex;
-    align-items: center;
-    min-height: 28px;
-    color: var(--practice-lavender);
-    font-size: 0.875rem;
-    font-weight: 700;
-    text-underline-offset: 4px;
-  }
-
-  .questions-page .back:hover {
-    color: white;
   }
 
   .questions-page .continue-practice {
@@ -455,14 +464,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
 
   .questions-page :is(.intro, #q-complete) a:focus-visible {
     outline-color: var(--practice-yellow);
-  }
-
-  .questions-page .intro-actions {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 8px 18px;
-    margin-top: 23px;
   }
 
   .questions-page .generator-cta {
@@ -589,6 +590,37 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     background: #b8c5ff22;
   }
 
+  .questions-page .sample-form {
+    display: grid;
+    gap: 14px;
+    margin-top: 24px;
+    padding: clamp(14px, 2.4vw, 24px);
+    border: 1px solid var(--line-strong);
+    border-radius: 14px;
+    background: var(--surface);
+    color: var(--ink-strong);
+  }
+
+  .questions-page .sample-form h2 { margin: 0; font-size: 1.22rem; }
+  .questions-page .sample-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 12px; }
+  .questions-page .sample-fields label { display: grid; gap: 5px; font-size: .88rem; font-weight: 700; }
+  .questions-page .sample-fields select {
+    width: 100%;
+    min-height: 44px;
+    padding: 7px 9px;
+    border: 1px solid var(--line-strong);
+    border-radius: 7px;
+    background: var(--bg);
+    color: var(--ink-strong);
+    font: inherit;
+  }
+  .questions-page .intro .sample-form p { color: var(--ink-soft); font-size: .86rem; }
+  .questions-page .sample-form .sample-link { justify-content: center; border: 0; background: var(--cta); color: var(--cta-ink); }
+  .questions-page .sample-form .sample-link:hover { filter: brightness(.94); }
+  .questions-page .sample-form .sample-link:disabled { opacity: .6; cursor: not-allowed; }
+  .questions-page .offer-login { color: #272056; font-weight: 700; font-size: .85rem; }
+  .questions-page #player { margin-top: 24px; }
+
   .questions-page .offer {
     display: grid;
     gap: 9px;
@@ -660,62 +692,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     color: #424464 !important;
     font-size: .88rem;
     font-weight: 700;
-  }
-
-  .questions-page .sample-heading {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin-top: 32px;
-    padding: 18px 20px;
-    border: 1px solid var(--line);
-    border-inline-start: 4px solid var(--practice-yellow);
-    border-radius: 15px;
-    background: var(--surface);
-    scroll-margin-top: 72px;
-  }
-
-  .questions-page .sample-heading h2 {
-    margin: 0 0 4px;
-    color: var(--ink-strong);
-    font-size: 1.16rem;
-    letter-spacing: -.025em;
-  }
-
-  .questions-page .sample-heading p {
-    margin: 0;
-    color: var(--ink-soft);
-    font-size: .9rem;
-  }
-
-  .questions-page .sample-index {
-    display: grid;
-    flex: none;
-    place-items: center;
-    width: 55px;
-    height: 55px;
-    border-radius: 13px;
-    background: #ffda4418;
-    color: var(--practice-yellow);
-    font: 850 1.1rem/1 var(--font-display);
-  }
-
-  .questions-page .sample-index span {
-    color: var(--ink-soft);
-    font-size: .62rem;
-    font-weight: 700;
-  }
-
-  .questions-page .sample-free {
-    flex: none;
-    margin-inline-start: auto;
-    padding: 7px 10px;
-    border: 1px solid #67e2b447;
-    border-radius: 999px;
-    background: #67e2b412;
-    color: var(--practice-mint);
-    font-size: .75rem;
-    font-weight: 750;
   }
 
   .questions-page .layout {
@@ -1157,7 +1133,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     .questions-page .intro {
       grid-template-columns: minmax(0, 1fr) minmax(225px, 275px);
       gap: 22px;
-      padding: 28px;
     }
 
     .questions-page .layout {
@@ -1177,15 +1152,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
     .questions-page .intro {
       grid-template-columns: minmax(0, 1fr);
       gap: 20px;
-      padding: 20px 18px 18px;
-      border-radius: 19px;
-    }
-
-    .questions-page .hero-kicker { margin-top: 17px; }
-
-    .questions-page .intro h1 {
-      margin-bottom: 11px;
-      font-size: clamp(2.45rem, 11vw, 3.2rem);
     }
 
     .questions-page .intro p {
@@ -1202,41 +1168,6 @@ const payload = JSON.stringify({ lessons, questions, blockSize }).replace(/</g, 
       padding: 19px;
       border-radius: 16px;
     }
-
-    .questions-page .hero-proof {
-      grid-template-columns: minmax(0, 1fr);
-      gap: 13px;
-      padding-top: 17px;
-    }
-
-    .questions-page .proof-icon {
-      width: 37px;
-      height: 37px;
-      border-radius: 11px;
-    }
-
-    .questions-page .sample-heading {
-      align-items: flex-start;
-      flex-wrap: wrap;
-      gap: 11px;
-      margin-top: 23px;
-      padding: 15px;
-    }
-
-    .questions-page .sample-index {
-      width: 46px;
-      height: 46px;
-      border-radius: 11px;
-      font-size: .95rem;
-    }
-
-    .questions-page .sample-heading > div:nth-child(2) { flex: 1 1 180px; }
-
-    .questions-page .sample-free {
-      margin-inline-start: 57px;
-    }
-
-    .questions-page .sample-heading p { line-height: 1.45; }
 
     .questions-page .side {
       grid-template-columns: minmax(0, 1fr);

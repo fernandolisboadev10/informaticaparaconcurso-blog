@@ -13,7 +13,7 @@ tags: ["Noções de Informática", "Concurso Público", "Roteiro de Estudo", "Si
 
 Você abre o edital, chega à disciplina de noções de informática e encontra uma lista longa: **Windows, Linux, Word, Excel, redes, segurança, backup**. Diante de tanto assunto, muita gente estuda tudo ao mesmo tempo, sem ordem e sem prioridade.
 
-Por isso, este guia funciona como o mapa da matéria. Aqui você entende o que são as noções de informática, como a banca cobra cada assunto e quais são os cinco blocos que aparecem nos editais. Além disso, cada bloco leva você direto à aula completa, e o final traz um roteiro de estudo, uma tabela de revisão com cronograma e um simulado com 40 itens comentados para testar o que aprendeu.
+Por isso, este guia funciona como o mapa da matéria. Aqui você entende o que são as noções de informática, como a banca cobra cada assunto e quais são os cinco blocos que aparecem nos editais. Além disso, cada bloco leva você direto à aula completa, e o final traz um roteiro de estudo, uma tabela de revisão com cronograma e 20 questões comentadas para testar o que aprendeu.
 
 ## O que são noções de informática em concursos
 
@@ -165,7 +165,7 @@ Da mesma forma, quem estuda por materiais antigos pode se confundir quando a pro
 
 Portanto, as noções de informática funcionam como uma disciplina de base: cinco blocos, muita precisão e **pegadinhas** que se repetem. Quem entende a lógica de cada bloco e treina com questões enxerga o padrão da banca.
 
-Agora, escolha o primeiro bloco do seu edital, abra a aula correspondente e, ao terminar, resolva o simulado logo abaixo. São 40 itens no estilo Certo ou Errado, com gabarito comentado a cada clique e um relatório final que mostra em qual bloco você mais errou. Repita o ciclo até completar o mapa e volte a este guia sempre que precisar reorganizar os estudos.
+Agora, escolha o primeiro bloco do seu edital, abra a aula correspondente e, ao terminar, resolva as questões abaixo. São 20 itens no estilo Certo ou Errado, com gabarito comentado a cada resposta. Repita o ciclo até completar o mapa e volte a este guia sempre que precisar reorganizar os estudos.
 
 ## Fontes e Referências
 

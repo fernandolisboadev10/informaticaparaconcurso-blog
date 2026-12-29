@@ -14,12 +14,13 @@ interface Props {
   title?: string;
   id?: string;
   startNumber?: number;
+  articleVariant?: 'full' | 'sample';
   // 'instant': feedback right after each answer. 'final': nothing is revealed until the reader
   // finishes; then score, per-module performance and the commented answer key appear below.
   mode?: 'instant' | 'final' | 'live';
 }
 
-const { questions, title = 'Questões comentadas', mode = 'instant', id = 'questoes', startNumber = 1 } = Astro.props;
+const { questions, title = 'Questões comentadas', mode = 'instant', id = 'questoes', startNumber = 1, articleVariant } = Astro.props;
 const titleId = `${id}-title`;
 // 'live': como 'final' (nota e desempenho por módulo ao clicar em “Ver resultado”), mas o gabarito comentado
 // de cada questão aparece na hora em que o aluno marca a alternativa.
@@ -35,7 +36,7 @@ const optionLabel = (q: Question, value: string) =>
     : `${value}) ${(q.options ?? [])[letters.indexOf(value)] ?? ''}`.trim();
 const answerLabel = (q: Question) => optionLabel(q, q.answer);
 ---
-<section class="quiz" id={id} data-total={total} data-mode={mode} aria-labelledby={titleId}>
+<section class="quiz" id={id} data-total={total} data-mode={mode} data-article-variant={articleVariant} aria-labelledby={titleId}>
   <noscript><style>.quiz .q-fb[hidden], .quiz .gabarito[hidden] { display: block !important; } .quiz-bar, .quiz-reset, .quiz-submit { display: none; }</style></noscript>
   <h2 id={titleId} class:list={{ "quiz-title-neon": final }}>{title}</h2>
   {live ? (
@@ -139,6 +140,8 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
 </section>
 
 <script>
+  import { trackPractice } from '../scripts/practice-analytics';
+
   document.querySelectorAll<HTMLElement>('.quiz').forEach((quiz) => {
     const items = Array.from(quiz.querySelectorAll<HTMLElement>('.q'));
     const total = items.length;
@@ -150,6 +153,23 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
     const reset = quiz.querySelector<HTMLButtonElement>('.quiz-reset')!;
     let answered = 0;
     let hits = 0;
+    const variant = quiz.dataset.articleVariant;
+    const details = { quiz_variant: variant ?? '', quiz_id: quiz.id, question_count: total };
+    if (variant && total && 'IntersectionObserver' in window) {
+      const heading = quiz.querySelector('h2')!;
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        trackPractice('article_quiz_view', details);
+        observer.disconnect();
+      }, { threshold: 0.5 });
+      observer.observe(heading);
+    }
+    let firstAnswer = true;
+    function trackAnswer() {
+      if (!variant || !firstAnswer) return;
+      firstAnswer = false;
+      trackPractice('article_quiz_first_answer', details);
+    }
 
     if (quiz.dataset.mode === 'final' || quiz.dataset.mode === 'live') {
       const live = quiz.dataset.mode === 'live';
@@ -185,6 +205,7 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
               if (item.classList.contains('done')) return;
               const ok = btn.dataset.value === item.dataset.answer;
               picks.set(item, btn.dataset.value!);
+              trackAnswer();
               item.classList.add('done', ok ? 'right' : 'wrong');
               buttons.forEach((b) => {
                 b.disabled = true;
@@ -200,7 +221,10 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
             const value = btn.dataset.value!;
             const again = picks.get(item) === value;
             if (again) picks.delete(item);
-            else picks.set(item, value);
+            else {
+              picks.set(item, value);
+              trackAnswer();
+            }
             buttons.forEach((b) => {
               const on = !again && b === btn;
               b.classList.toggle('is-selected', on);
@@ -374,6 +398,7 @@ const answerLabel = (q: Question) => optionLabel(q, q.answer);
           item.querySelector<HTMLElement>('.q-status')!.textContent = ok ? '✓ Você acertou!' : '✗ Você errou.';
           item.querySelector<HTMLElement>('.q-fb')!.hidden = false;
           answered += 1;
+          trackAnswer();
           if (ok) hits += 1;
           update();
         });
