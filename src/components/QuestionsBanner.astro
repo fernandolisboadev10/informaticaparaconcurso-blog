@@ -1,9 +1,18 @@
+---
+interface Props {
+  href?: string;
+  subject?: string;
+  label?: string;
+}
+
+const { href = '/questoes/#degustacao', subject, label = 'Continuar no Banco de Questões' } = Astro.props;
+---
 <aside class="questions-banner" aria-labelledby="questions-banner-title">
   <div class="questions-banner__copy">
-    <h2 id="questions-banner-title">Transforme o estudo em acertos.</h2>
-    <p>Pratique com questões de Informática e entenda cada resposta com o gabarito comentado.</p>
-    <a class="questions-banner__button" href="/questoes/">
-      Resolver questões
+    <h2 id="questions-banner-title">{subject ? `Pratique ${subject}` : 'Pratique com questões comentadas'}</h2>
+    <p>Monte um treino e confira o comentário a cada resposta.</p>
+    <a class="questions-banner__button" href={href} data-questao-event="article_bank_click" data-placement="article_end">
+      {label}
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
         <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
       </svg>

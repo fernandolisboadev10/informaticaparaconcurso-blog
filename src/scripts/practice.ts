@@ -10,6 +10,7 @@ type Question = {
   href: string;
 };
 import { practiceSubjects } from '../data/practice-subjects';
+import { trackPractice } from './practice-analytics';
 type Correction = { correct: boolean; correctIndex: number; explanation: string };
 
 async function request<T>(action: string, fields: Record<string, unknown> = {}): Promise<T> {
@@ -40,6 +41,10 @@ export function initPractice(root: HTMLElement) {
   const refresh = find<HTMLButtonElement>('check-access');
   const checkout = find<HTMLButtonElement>('checkout');
   const filters = find<HTMLFormElement>('filters');
+  const subject = filters.querySelector<HTMLSelectElement>('[name="category"]')!;
+  const format = filters.querySelector<HTMLSelectElement>('[name="format"]')!;
+  const review = filters.querySelector<HTMLInputElement>('[name="review"]')!;
+  const reviewErrors = find<HTMLButtonElement>('review-errors');
   const questionPanel = find('question');
   const prompt = find('prompt');
   const options = find('options');
@@ -48,7 +53,7 @@ export function initPractice(root: HTMLElement) {
   const submit = find<HTMLButtonElement>('submit');
   const next = find<HTMLButtonElement>('next');
   const finished = find('finished');
-  const controls = [find<HTMLButtonElement>('start'), submit, next, refresh, checkout];
+  const controls = [find<HTMLButtonElement>('start'), submit, next, refresh, checkout, reviewErrors];
 
   let signedIn = false;
   let sessionVersion = 0;
@@ -61,6 +66,7 @@ export function initPractice(root: HTMLElement) {
   if (token) history.replaceState(null, '', location.pathname + location.search);
 
   function drawScore() {
+    find('round-score').hidden = !block.length;
     const percentage = answered ? Math.round(correct / answered * 100) : 0;
     const errors = answered - correct;
     const pendingAnswers = Math.max(0, block.length - answered);
@@ -109,6 +115,10 @@ export function initPractice(root: HTMLElement) {
       return;
     }
     const errors = dashboard.answered - dashboard.correct;
+    reviewErrors.hidden = errors === 0;
+    find('student-message').textContent = dashboard.answered
+      ? 'Seu progresso está salvo. Monte outro bloco ou volte às questões que errou.'
+      : 'Escolha um assunto e comece seu primeiro treino.';
     const completion = dashboard.total ? Math.round(dashboard.answered / dashboard.total * 100) : 0;
     find('history-answered').textContent = String(dashboard.answered);
     find('history-correct').textContent = String(dashboard.correct);
@@ -235,6 +245,7 @@ export function initPractice(root: HTMLElement) {
     registerToggle.setAttribute('aria-expanded', String(!registerForm.hidden));
     if (!registerForm.hidden) registerForm.querySelector('input')?.focus();
   });
+  registerForm.addEventListener('focusin', () => trackPractice('practice_register_start'), { once: true });
   registerForm.addEventListener('submit', async event => {
     event.preventDefault();
     const button = registerForm.querySelector('button')!;
@@ -247,6 +258,7 @@ export function initPractice(root: HTMLElement) {
     button.disabled = true;
     try {
       await request('register', { email: values.get('email'), password });
+      trackPractice('practice_register_complete');
       registerForm.reset();
       await checkSession();
     } catch (error) {
@@ -305,8 +317,21 @@ export function initPractice(root: HTMLElement) {
   checkout.addEventListener('click', () => void run(async version => {
     status.textContent = 'Abrindo o checkout da Hotmart…';
     const { url } = await request<{ url: string }>('checkout');
-    if (version === sessionVersion) location.assign(url);
+    if (version !== sessionVersion) return;
+    trackPractice('practice_hotmart_checkout_open');
+    location.assign(url);
   }));
+  find('new-training').addEventListener('click', () => {
+    review.checked = false;
+    subject.focus();
+  });
+  reviewErrors.addEventListener('click', () => {
+    subject.value = '';
+    format.value = '';
+    review.checked = true;
+    filters.requestSubmit();
+  });
+  find('generator').addEventListener('click', () => trackPractice('practice_generator_click', { placement: 'student_area' }));
   filters.addEventListener('submit', event => {
     event.preventDefault();
     void run(async version => {

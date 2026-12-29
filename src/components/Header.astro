@@ -1,10 +1,13 @@
 ---
 import { categories as categoryList } from '../data/categories';
+import { QUESTOES_URL } from '../../monetização/src/data/questoes';
 
 const nav = [
   { label: 'Início', href: '/' },
   ...categoryList.map((c) => ({ label: c.name, href: `/category/${c.slug}/` })),
-  { label: 'Questões', href: '/questoes/' },
+  { label: 'Banco de Questões', href: '/questoes/' },
+  { label: 'Gerador com IA', href: QUESTOES_URL },
+  { label: 'Área do aluno', href: '/questoes/treinar/' },
 ];
 
 const currentHref = Astro.url.pathname;
@@ -24,7 +27,7 @@ const currentHref = Astro.url.pathname;
     </a>
     <nav class="nav" aria-label="Principal">
       {nav.map((item) => (
-        <a href={item.href} class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+        <a href={item.href} data-questao-event={item.href === QUESTOES_URL ? 'practice_generator_click' : undefined} data-placement="menu" class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
       ))}
     </nav>
     <div class="right-controls">
@@ -57,7 +60,7 @@ const currentHref = Astro.url.pathname;
   </div>
   <nav class="mobile-nav" id="mobile-nav" aria-label="Menu">
     {nav.map((item) => (
-      <a href={item.href} class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
+      <a href={item.href} data-questao-event={item.href === QUESTOES_URL ? 'practice_generator_click' : undefined} data-placement="menu" class:list={{ active: item.href === currentHref }} aria-current={item.href === currentHref ? 'page' : undefined}>{item.label}</a>
     ))}
   </nav>
 </header>
@@ -439,7 +442,7 @@ const currentHref = Astro.url.pathname;
     }
   }
 
-  @media (max-width: 1260px) {
+  @media (max-width: 1500px) {
     .nav {
       display: none;
     }
