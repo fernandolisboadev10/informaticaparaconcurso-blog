@@ -1,0 +1,103 @@
+{
+  "title": "Segurança da Informação para Concursos",
+  "description": "Revise a tríade CID, autenticação, malware, phishing, firewall e backup com desenhos e animações. Depois, continue no guia completo.",
+  "date": "2026-12-26T00:00:00-03:00",
+  "post": "seguranca-da-informacao-para-concursos",
+  "design": "illustrated-security",
+  "poster": "../blog/images/seguranca-da-informacao-destaque-v2.webp",
+  "cover": "../blog/images/seguranca-da-informacao-destaque-v2.webp",
+  "coverAlt": "Pessoa estudando segurança digital em um notebook com escudo neon violeta e ciano",
+  "coverText": "Confidencialidade, integridade ou disponibilidade? Aprenda a separar os conceitos que a banca costuma trocar.",
+  "pages": [
+    {
+      "id": "triade-cid",
+      "label": "A base da segurança",
+      "title": "Três pilares. Três objetivos.",
+      "text": "Confidencialidade limita o acesso. Integridade protege contra alteração indevida. Disponibilidade mantém o recurso acessível quando necessário.",
+      "cue": "CID: acesso, correção e continuidade",
+      "diagram": "triad"
+    },
+    {
+      "id": "autenticacao-autorizacao",
+      "label": "Identidade e acesso",
+      "title": "Quem é você? O que pode fazer?",
+      "text": "Autenticação verifica a identidade. Autorização define as permissões. Fazer login não significa poder editar ou excluir qualquer arquivo.",
+      "cue": "Autenticar ≠ autorizar",
+      "diagram": "access",
+      "light": true
+    },
+    {
+      "id": "multifator",
+      "label": "Proteção de contas",
+      "title": "Senha + PIN são dois fatores?",
+      "text": "Não. Ambos são conhecimento. A autenticação multifator combina categorias distintas, como senha e um autenticador sob posse do usuário.",
+      "cue": "Conhecimento + posse = fatores distintos",
+      "diagram": "mfa"
+    },
+    {
+      "id": "criptografia-hash-assinatura",
+      "label": "Proteção e verificação",
+      "title": "Cifrar, verificar ou assinar?",
+      "text": "Criptografia protege o conteúdo. Hash ajuda a verificar integridade. Assinatura digital permite verificar autoria e integridade; não é uma foto da assinatura.",
+      "cue": "Hash não é criptografia reversível",
+      "diagram": "crypto",
+      "light": true
+    },
+    {
+      "id": "malwares",
+      "label": "Reconheça a ameaça",
+      "title": "Malware não é tudo igual.",
+      "text": "Vírus infecta arquivos. Worm pode se propagar pela rede. Trojan se disfarça de legítimo. Ransomware pode bloquear dados e exigir resgate.",
+      "cue": "Compare o comportamento de cada um",
+      "diagram": "malware"
+    },
+    {
+      "id": "phishing",
+      "label": "Engenharia social",
+      "title": "Urgência não prova autenticidade.",
+      "text": "Mensagens falsas exploram medo e pressa. Confira remetente, domínio e contexto. Confirme pedidos suspeitos por um canal oficial já conhecido.",
+      "cue": "Pare. Confira. Confirme.",
+      "diagram": "phishing",
+      "light": true
+    },
+    {
+      "id": "camadas-de-protecao",
+      "label": "Ferramentas complementares",
+      "title": "Cada defesa tem sua função.",
+      "text": "Firewall controla tráfego. Antimalware atua contra códigos maliciosos. Backup apoia a recuperação. Uma ferramenta não substitui todas as outras.",
+      "cue": "Segurança funciona em camadas",
+      "diagram": "defenses"
+    },
+    {
+      "id": "backup-321",
+      "label": "Planeje a recuperação",
+      "title": "Lembre da regra 3–2–1.",
+      "text": "Mantenha três cópias, em dois tipos de mídia ou armazenamento, com uma fora do local principal. Teste a restauração e proteja o acesso às cópias.",
+      "cue": "Uma cópia útil precisa ser restaurável",
+      "diagram": "backup",
+      "light": true
+    },
+    {
+      "id": "backup-sincronizacao",
+      "label": "Uma diferença importante",
+      "title": "Sincronizar é fazer backup?",
+      "text": "Não necessariamente. Uma exclusão pode ser replicada pela sincronização. Backup mantém cópias ou versões destinadas à recuperação.",
+      "cue": "Estar na nuvem não garante backup",
+      "diagram": "sync"
+    },
+    {
+      "id": "pegadinha-firewall",
+      "label": "Teste seu raciocínio",
+      "title": "“Firewall elimina vírus.”",
+      "text": "Errado. Firewall filtra conexões conforme regras. Antivírus ou antimalware atua na detecção e no tratamento de códigos maliciosos.",
+      "cue": "Leia a função, não só o nome da ferramenta",
+      "diagram": "quiz",
+      "light": true
+    }
+  ],
+  "closing": {
+    "title": "Agora conecte os conceitos.",
+    "text": "Continue no guia completo, confira os exemplos e siga para o simulado de Segurança da Informação. Revise o motivo de cada erro.",
+    "diagram": "review"
+  }
+}

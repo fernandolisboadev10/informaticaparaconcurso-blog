@@ -2,6 +2,7 @@
 import { getImage } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import { getPublishedStories, storyHref } from '../../utils/stories';
+import SecurityStoryDiagram from '../../components/SecurityStoryDiagram.astro';
 
 export async function getStaticPaths() {
   return (await getPublishedStories()).map((story) => ({
@@ -16,7 +17,10 @@ interface Props {
 
 const { id, data } = Astro.props.story;
 const { title, description, date, post, poster, coverText, pages, closing } = data;
-const cover = await getImage({ src: data.cover, width: 760, height: 416, fit: 'cover', format: 'webp' });
+const illustratedSecurity = data.design === 'illustrated-security';
+const coverWidth = illustratedSecurity ? 900 : 760;
+const coverHeight = illustratedSecurity ? Math.round(coverWidth * data.cover.height / data.cover.width) : 416;
+const cover = await getImage({ src: data.cover, width: coverWidth, height: coverHeight, fit: 'cover', format: 'webp' });
 const closingImage = closing.visual
   ? await getImage({ src: closing.visual.image, width: 760, height: 416, fit: 'cover', format: 'webp' })
   : undefined;
@@ -166,31 +170,116 @@ const schema = {
       .closing {
         padding-bottom: calc(var(--story-page-vh, 1vh) * 13);
       }
+
+      .security-story .screen {
+        --accent: #71edfa;
+        --muted: #d0d7ed;
+        --background: radial-gradient(ellipse at 100% 60%, #182847, #101529 68%);
+        --diagram-panel: #1c2943;
+        --diagram-line: #47617e;
+        --diagram-warm: #ffccb3;
+      }
+      .security-story .screen.light {
+        --accent: #2653a1;
+        --text: #142641;
+        --muted: #314765;
+        --background: radial-gradient(ellipse at 100% 60%, #deebfb, #f5f7ff 72%);
+        --diagram-panel: #ffffff;
+        --diagram-line: #c0d0e6;
+        --diagram-warm: #923b24;
+      }
+      .security-story .slide { gap: clamp(10px, calc(var(--story-page-vh, 1vh) * 1.8), 17px); padding: 8% 7%; }
+      .security-story .slide, .security-story .slide * { font-family: 'Segoe UI', Arial, sans-serif; }
+      .security-story h1, .security-story h2 { font-size: clamp(25px, calc(var(--story-page-vh, 1vh) * 4.65), 37px); line-height: 1.1; }
+      .security-story .heading span { font-size: clamp(13px, calc(var(--story-page-vh, 1vh) * 2.2), 17px); color: var(--muted); }
+      .security-story .caption { font-size: clamp(15px, calc(var(--story-page-vh, 1vh) * 2.65), 20px); line-height: 1.4; }
+      .security-story .cue { font-family: inherit; font-size: clamp(12px, calc(var(--story-page-vh, 1vh) * 2.15), 16px); line-height: 1.35; }
+      .security-story .brand { font-size: 13px; }
+      .security-story .photo-cover { border-color: #71edfa80; }
+      .security-story .closing { padding-bottom: calc(var(--story-page-vh, 1vh) * 13); }
+      .security-diagram { width: 100%; height: clamp(184px, calc(var(--story-page-vh, 1vh) * 29), 240px); color: var(--accent); }
+      .security-diagram svg { display: block; width: 100%; height: 100%; }
+      .diagram-icon { display: block; flex: none; width: 40px; height: 40px; }
+      .diagram-icon.small { width: 28px; height: 28px; }
+      .security-diagram strong { color: var(--text); font-size: clamp(15px, calc(var(--story-page-vh, 1vh) * 2.45), 18px); line-height: 1.2; }
+      .diagram-rows { display: grid; grid-auto-rows: 1fr; gap: 8px; height: 100%; }
+      .diagram-row { display: flex; align-items: center; gap: 11px; min-height: 0; padding: 9px 12px; border: 1px solid var(--diagram-line); border-radius: 12px; background: var(--diagram-panel); }
+      .diagram-row-copy { display: grid; gap: 3px; }
+      .diagram-row-copy > span { color: var(--muted); font-size: 13px; line-height: 1.25; }
+      .diagram-letter { flex: none; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--accent); font-size: 22px; font-weight: 800; }
+      .diagram-triad .diagram-row > .diagram-icon { display: none; }
+      .access-layout { display: grid; grid-template-columns: 1fr 22px 1fr; align-items: stretch; gap: 5px; height: 100%; }
+      .diagram-panel { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; padding: 12px 8px; border: 1px solid var(--diagram-line); border-radius: 14px; background: var(--diagram-panel); text-align: center; }
+      .diagram-panel > span:not(.diagram-icon):not(.diagram-pill):not(.delete-symbol) { font-size: 13px; line-height: 1.3; color: var(--muted); }
+      .diagram-connector { align-self: center; font-size: 25px; text-align: center; }
+      .diagram-pill { display: block; padding: 5px 9px; border: 1px solid var(--diagram-line); border-radius: 6px; color: var(--accent); font-size: 12px; font-weight: 700; }
+      .factor-row { display: flex; gap: 9px; align-items: center; border: 1px solid var(--diagram-line); border-radius: 12px; background: var(--diagram-panel); padding: 12px 10px; }
+      .factor-row > div { display: grid; gap: 7px; }
+      .factor-row > div > span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+      .diagram-status { display: block; flex: none; width: 27px; height: 27px; margin-left: auto; }
+      .caution { color: var(--diagram-warm); }
+      .diagram-grid { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 9px; height: 100%; }
+      .diagram-grid .diagram-panel { gap: 5px; padding: 8px 6px; }
+      .diagram-grid .diagram-icon { width: 32px; height: 32px; }
+      .diagram-grid .diagram-panel > span:not(.diagram-icon) { font-size: 12px; }
+      .phishing-scene { display: grid; grid-template-rows: 1fr auto; gap: 9px; height: 100%; }
+      .fake-mail { display: grid; align-content: center; gap: 6px; padding: 12px; border: 1px solid var(--diagram-line); border-radius: 12px; background: var(--diagram-panel); }
+      .fake-mail-head { display: flex; gap: 7px; align-items: center; font-size: 12px; }
+      .fake-mail > strong { color: var(--diagram-warm); font-size: 23px; }
+      .fake-mail > span { font-size: 15px; color: var(--text); }
+      .mail-dots { margin-left: auto; display: flex; gap: 3px; }
+      .mail-dots i { width: 4px; height: 4px; border-radius: 50%; background: var(--diagram-line); }
+      .fake-link { padding: 6px 8px; border: 1px dashed var(--diagram-line); border-radius: 5px; font-size: 12px; color: var(--muted); }
+      .verify-message, .restore-test { display: flex; gap: 9px; align-items: center; justify-content: center; color: var(--accent); font-size: 15px; line-height: 1.3; }
+      .verify-message strong { font-size: 14px; }
+      .layer-number { margin-left: auto; color: var(--muted); font-size: 13px; }
+      .backup-scene { display: grid; grid-template-rows: 1fr auto; gap: 13px; height: 100%; }
+      .backup-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 9px; }
+      .backup-piece { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 7px; padding: 10px 4px; border: 1px solid var(--diagram-line); border-radius: 12px; background: var(--diagram-panel); text-align: center; }
+      .backup-number { display: grid; place-items: center; width: 41px; height: 41px; border-radius: 50%; background: var(--accent); color: var(--diagram-panel); font-size: 30px; font-weight: 800; }
+      .backup-piece .diagram-icon { width: 33px; height: 33px; }
+      .backup-piece strong { font-size: 14px; }
+      .sync-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; height: 100%; }
+      .delete-symbol { display: grid; place-items: center; width: 25px; height: 25px; border: 1px solid currentColor; border-radius: 50%; font-size: 23px; }
+      .quiz-scene { display: grid; grid-template-rows: 1fr auto; gap: 14px; height: 100%; }
+      .quiz-tools { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+      .quiz-tools > div { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; padding: 12px 6px; border-radius: 12px; border: 1px solid var(--diagram-line); background: var(--diagram-panel); text-align: center; }
+      .quiz-tools > div > span:not(.diagram-icon) { color: var(--muted); font-size: 12px; }
+      .quiz-answer { display: flex; align-items: center; gap: 8px; padding: 10px; border: 1px solid var(--diagram-warm); border-radius: 9px; color: var(--diagram-warm); }
+      .quiz-answer strong { color: inherit; font-size: 14px; }
+      @media (max-height: 660px) {
+        .security-story .slide { padding-top: 10%; padding-bottom: 10%; gap: 10px; }
+        .security-story .caption { font-size: 15px; line-height: 1.32; }
+        .security-story .heading span { font-size: 12px; }
+        .security-story .cue { font-size: 12px; padding: 6px 9px; }
+        .diagram-row { padding: 7px 9px; gap: 8px; }
+        .diagram-icon { width: 34px; height: 34px; }
+      }
     </style>
   </head>
   <body>
-    <amp-story standalone="" title={title} publisher={publisher} publisher-logo-src={logoUrl} poster-portrait-src={posterUrl}>
+    <amp-story standalone="" class:list={{ 'security-story': illustratedSecurity }} title={title} publisher={publisher} publisher-logo-src={logoUrl} poster-portrait-src={posterUrl}>
       <amp-story-page id="capa" class="screen" auto-advance-after="10s">
         <amp-story-grid-layer template="vertical" class="slide">
-          <p class="brand"><amp-img src={logoPath} width="26" height="26" alt=""></amp-img>{publisher}</p>
-          <h1>{title}</h1>
-          <div class="visual">
-            <amp-img src={cover.src} width="760" height="416" layout="responsive" alt=""></amp-img>
+          <p class="brand">{!illustratedSecurity && <amp-img src={logoPath} width="26" height="26" alt=""></amp-img>}{publisher}</p>
+          <h1 animate-in={illustratedSecurity ? 'fly-in-top' : undefined} animate-in-duration={illustratedSecurity ? '550ms' : undefined}>{title}</h1>
+          <div class:list={['visual', { 'photo-cover': illustratedSecurity }]} animate-in={illustratedSecurity ? 'fade-in' : undefined} animate-in-delay={illustratedSecurity ? '150ms' : undefined} animate-in-duration={illustratedSecurity ? '700ms' : undefined}>
+            <amp-img src={cover.src} width={coverWidth} height={coverHeight} layout="responsive" alt={data.coverAlt ?? ''}></amp-img>
           </div>
           <p class="caption">{coverText}</p>
         </amp-story-grid-layer>
       </amp-story-page>
 
-      {pages.map(({ id: pageId, label, title: heading, text, cue, image, imageAlt, light }) => (
+      {pages.map(({ id: pageId, label, title: heading, text, cue, image, imageAlt, light, diagram }) => (
         <amp-story-page id={pageId} class:list={['screen', { light }]} auto-advance-after="12s">
           <amp-story-grid-layer template="vertical" class="slide">
             <div class="heading" animate-in="fly-in-top" animate-in-duration="500ms">
               <span>{label}</span>
               <h2>{heading}</h2>
             </div>
-            <div class="visual" animate-in="fade-in" animate-in-delay="150ms" animate-in-duration="650ms">
+            {diagram ? <SecurityStoryDiagram kind={diagram} /> : image && <div class="visual" animate-in="fade-in" animate-in-delay="150ms" animate-in-duration="650ms">
               <amp-img src={image.src} width={image.width} height={image.height} layout="responsive" alt={imageAlt}></amp-img>
-            </div>
+            </div>}
             {cue && <div class="cue" animate-in="fly-in-bottom" animate-in-delay="250ms" animate-in-duration="500ms">{cue}</div>}
             <p class="caption" animate-in="fly-in-bottom" animate-in-delay="350ms" animate-in-duration="650ms">{text}</p>
           </amp-story-grid-layer>
@@ -200,7 +289,7 @@ const schema = {
       <amp-story-page id="guia-completo" class="screen">
         <amp-story-grid-layer template="vertical" class="slide closing">
           <h2>{closing.title}</h2>
-          {closingImage && closing.visual ? (
+          {closing.diagram ? <SecurityStoryDiagram kind={closing.diagram} /> : closingImage && closing.visual ? (
             <div class="visual">
               <amp-img src={closingImage.src} width="760" height="416" layout="responsive" alt={closing.visual.alt}></amp-img>
             </div>
