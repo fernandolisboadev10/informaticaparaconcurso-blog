@@ -65,7 +65,7 @@ O artigo 14 condiciona o provimento às necessidades do serviço e às exigênci
 
 Da mesma forma, a convocação de aprovados de uma seleção anterior não abre inscrições para novos candidatos. Quem ainda vai prestar a prova deve acompanhar especificamente os atos de uma nova seleção.
 
-## O que o concurso de 2025 serve de referência?
+## Como usar o concurso de 2025 como referência?
 
 A [PF anunciou o edital policial de 2025 com 1.000 vagas](https://www.gov.br/pf/pt-br/assuntos/noticias/2025/05/pf-publica-edital-de-concurso-com-1-000-vagas-para-cargos-policiais): 630 de Agente, 160 de Escrivão, 120 de Delegado, 69 de Perito e 21 de Papiloscopista. A organização foi do Cebraspe.
 
