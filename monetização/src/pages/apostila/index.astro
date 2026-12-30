@@ -527,9 +527,13 @@ h2 { font-size: clamp(1.75rem,6.7vw,2.5rem); line-height: 1.15; }
   .dialog-image { padding: 18px; }
   .dialog-controls { padding: 12px 18px; }
 }
+@keyframes sales-purchase-pulse { 0%, 55%, 100% { opacity: 0; } 25% { opacity: .24; } }
 @keyframes sales-arrive { from { opacity: .15; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 @keyframes sales-glint { from { transform: translateX(-350%) skewX(-20deg); } to { transform: translateX(500%) skewX(-20deg); } }
 @media (prefers-reduced-motion: no-preference) {
+  .hero-actions .primary::before, .offer-card .primary::before { content: ''; position: absolute; z-index: -1; inset: 0; border-radius: inherit; background: #fff; pointer-events: none; opacity: 0; animation: sales-purchase-pulse 4.8s ease-in-out 1.2s infinite; }
+  .hero-actions .primary:hover::before, .hero-actions .primary:focus-visible::before, .offer-card .primary:hover::before, .offer-card .primary:focus-visible::before { animation: none; opacity: 0; }
+
   .product-image { animation: sales-arrive .6s ease-out both; }
   .effect-reveal { transition: opacity .45s ease-out,transform .45s ease-out; }
   .effect-pending { opacity: 0; transform: translateY(12px); }
