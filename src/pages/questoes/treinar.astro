@@ -55,13 +55,15 @@ import CookieBanner from '../../components/CookieBanner.astro';
           <input id="practice-email" type="email" name="email" autocomplete="username" required maxlength="254" />
           <label for="practice-password">Senha</label>
           <input id="practice-password" type="password" name="password" autocomplete="current-password" required maxlength="128" />
-          <button type="submit">Entrar</button>
-          <button class="secondary" type="button" data-register-toggle aria-expanded="false" aria-controls="practice-register-form">
-            Criar conta
-          </button>
-          <button class="secondary" type="button" data-link-toggle aria-expanded="false" aria-controls="practice-link-form" hidden>
-            Esqueci a senha
-          </button>
+          <div class="login-actions">
+            <button type="submit">Entrar</button>
+            <button class="secondary" type="button" data-register-toggle aria-expanded="false" aria-controls="practice-register-form">
+              Criar conta
+            </button>
+            <button class="secondary" type="button" data-link-toggle aria-expanded="false" aria-controls="practice-link-form" hidden>
+              Esqueci a senha
+            </button>
+          </div>
         </form>
         <form id="practice-register-form" data-register-form hidden>
           <label for="practice-register-email">Seu e-mail para a compra</label>
@@ -262,6 +264,8 @@ import CookieBanner from '../../components/CookieBanner.astro';
   .login { max-width: 550px; }
   .login form { margin-top: 16px; }
   .login form button { margin-top: 4px; }
+  .login-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; padding-top: 4px; }
+  .login-actions button { margin-top: 0; }
   .account-email { margin-bottom: 12px; font-weight: 700; overflow-wrap: anywhere; }
   .filters-intro { color: var(--ink-soft); margin-top: 5px; }
   .fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 18px; }
