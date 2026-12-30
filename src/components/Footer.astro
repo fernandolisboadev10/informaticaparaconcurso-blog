@@ -1,6 +1,7 @@
 ---
 import { categories as categoryList } from "../data/categories";
 import { blogSocials } from '../data/socials';
+import WhatsAppSupport from './WhatsAppSupport.astro';
 
 const categories = [
   { label: "Início", href: "/" },
@@ -28,6 +29,10 @@ const quickLinks = [
           <li><a href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>
         ))}
       </ul>
+      <div class="footer-support">
+        <p>Dúvidas sobre os conteúdos do site?</p>
+        <WhatsAppSupport context="site" label="Falar com Fernando" />
+      </div>
     </div>
 
     <div>
@@ -123,6 +128,8 @@ const quickLinks = [
     max-width: 38ch;
     margin: 0 0 20px;
   }
+  .footer-support { margin-top: 20px; }
+  .footer-support > p { margin: 0 0 10px; color: var(--ink-soft); font-size: .85rem; }
 
   .col-title {
     font-family: var(--font-display);

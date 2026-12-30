@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
 import HotmartTracking from '../../../../src/components/HotmartTracking.astro';
+import WhatsAppSupport from '../../../../src/components/WhatsAppSupport.astro';
 import ApostilaSample from '../../components/ApostilaSample.astro';
 import SalesArrow from '../../components/SalesArrow.astro';
 import { APOSTILA_CHECKOUT_URL, APOSTILA_COVER, APOSTILA_PRICE, APOSTILA_QUESTIONS, APOSTILA_URL } from '../../data/apostila';
@@ -169,17 +170,17 @@ const faqs = [
           <p class="payment-note">Pagamento único · PDF · Sem assinatura</p>
           <a class="action primary" href={APOSTILA_CHECKOUT_URL} data-hotmart-checkout="cebraspe" data-hotmart-placement="oferta">Quero as 552 questões por {APOSTILA_PRICE} <SalesArrow /></a>
           <p class="availability-note">Você será direcionado ao checkout da Hotmart para concluir sua compra.</p>
-          <a class="support-link" href="mailto:fernandolisboa.dev@gmail.com">Tem uma dúvida? Fale comigo</a>
+          <div class="sales-support"><WhatsAppSupport context="apostila" label="Tirar dúvida sobre a apostila" variant="link" /></div>
         </div>
       </div>
     </section>
 
     <section class="section faq-section" aria-labelledby="faq-heading">
-      <div class="wrap faq-grid"><div><p class="section-label">Antes de decidir</p><h2 id="faq-heading">Ficou alguma dúvida?</h2><p>Conheça o formato e o que faz parte do material.</p></div><div class="faq-list">{faqs.map((faq) => (<details><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>))}</div></div>
+      <div class="wrap faq-grid"><div><p class="section-label">Antes de decidir</p><h2 id="faq-heading">Ficou alguma dúvida?</h2><p>Conheça o formato e o que faz parte do material.</p><div class="customer-support"><p>Já comprou a apostila?</p><WhatsAppSupport context="cliente" label="Preciso de ajuda com minha compra" /></div></div><div class="faq-list">{faqs.map((faq) => (<details><summary>{faq.question}<span aria-hidden="true">+</span></summary><p>{faq.answer}</p></details>))}</div></div>
     </section>
 
     <footer class="sales-footer">
-      <div class="wrap footer-top"><a class="footer-brand" href="/">Informática para Concurso</a><p>O estudo continua no blog.<br /><a href="/questoes/">Pratique com as questões gratuitas <SalesArrow direction="diagonal" /></a></p></div>
+      <div class="wrap footer-top"><a class="footer-brand" href="/">Informática para Concurso</a><div><WhatsAppSupport context="apostila" label="Falar pelo WhatsApp" variant="link" /><p class="email-support">Prefere e-mail? <a href="mailto:fernandolisboa.dev@gmail.com">Fale comigo por e-mail</a></p></div></div>
       <div class="wrap footer-bottom"><p>© {new Date().getFullYear()} Informática para Concurso</p><nav aria-label="Informações legais"><a href="/politica-de-privacidade/">Privacidade</a><a href="/politica-de-cookies/">Cookies</a><a href="#" data-open-cookie-settings>Configurações de cookies</a><a href="/fale-conosco/">Contato</a></nav></div>
     </footer>
 
@@ -434,6 +435,10 @@ const faqs = [
   .availability-note { font-size: .85rem; line-height: 1.7; color: #b9c7df; margin: 14px 0 24px; }
   .offer-card .action { width: 100%; }
   .support-link { display: inline-block; margin-top: 20px; color: #c4d0e4; font-size: .76rem; text-underline-offset: 4px; }
+  .sales-support { margin-top: 12px; color: #d6dfef; }
+  .customer-support { margin-top: 24px; }
+  .customer-support > p { margin: 0 0 10px; color: #566780; font-size: .9rem; }
+  .email-support { margin: 4px 0 0; font-size: .78rem; line-height: 1.7; }
   .faq-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 70px; }
   .faq-grid > div > p:not(.section-label) { color: #566780; font-size: .95rem; }
   .faq-list { border-top: 1px solid #dce3ef; }
