@@ -20,6 +20,14 @@ Na primeira apostila, o foco é o conteúdo de nível médio. Na segunda, retoma
 
 ### Capítulo 1 — Sistemas operacionais e arquivos
 
+**Na prova:** diferencie sistema operacional, aplicativo e hardware. O Windows ou o Ubuntu coordena a execução de programas e o acesso aos dispositivos. Um editor de texto depende desses serviços para abrir arquivos. A memória RAM perde seu conteúdo quando a energia é interrompida, enquanto um SSD mantém os dados.
+
+O sistema de arquivos organiza os dados em diretórios e controla metadados. No Explorador de Arquivos, recortar e colar normalmente move o item. Copiar e colar cria outra cópia. A lixeira pode receber arquivos excluídos, mas exclusões em determinadas unidades ou feitas com atalhos podem ignorá-la.
+
+Estude também backup completo, incremental e diferencial. Imagine um completo no domingo e incrementais na segunda e terça. Para restaurar até terça, normalmente são necessários o completo e os incrementais posteriores. Com um diferencial de terça, bastam o completo e esse diferencial. Sincronização pode propagar exclusões e exige cuidado ao planejar a recuperação.
+
+Aprofunde com [gerenciamento de arquivos e pastas](/informatica-concursos-gerenciamento-arquivos-pastas/), [Windows para concursos](/sistema-windows-7-10-11-para-concursos/) e [backup e segurança da informação](/backup-seguranca-da-informacao/).
+
 O sistema operacional administra os recursos do computador e oferece meios para executar programas. A CPU processa instruções, a memória RAM mantém dados em uso e o armazenamento conserva arquivos após o desligamento. A RAM é volátil.
 
 No Windows 11 e no Ubuntu Linux, pratique criar pastas, copiar e mover arquivos, pesquisar nomes e identificar extensões. Copiar mantém o original; mover transfere o item para outro local. Uma extensão como .pdf indica um formato, mas alterar apenas o nome não converte o conteúdo.
@@ -29,6 +37,16 @@ No Windows, caminhos normalmente usam barra invertida, como C:\\Documentos. No L
 Backup é uma cópia destinada à recuperação. No modelo 3-2-1, mantenha três cópias dos dados, em dois tipos de mídia, com uma fora do local principal. O backup incremental registra mudanças desde o último backup relevante, enquanto o diferencial registra mudanças desde o último completo. Teste a restauração periodicamente.
 
 ### Capítulo 2 — Microsoft Office e Google Workspace
+
+**Pratique as ferramentas por finalidade.** No Word ou no Google Docs, um estilo de título permite organizar seções e construir um sumário automático. Quebra de página inicia uma página nova. Pressionar Enter várias vezes pode desalinhar o documento após edições.
+
+No Excel e no Google Planilhas, compare referências relativas, absolutas e mistas. Se =B2*$D$1 estiver em C2 e for copiada para C3, ela vira =B3*$D$1. O valor de D1 continua fixo. A referência $D1 fixa apenas a coluna. Já D$1 fixa apenas a linha.
+
+Uma secretaria pode usar CONT.SE para contar inscrições com determinado status e SOMASE para somar valores de uma categoria. Em uma configuração em português, =CONT.SE(C2:C20;"Deferida") conta as células que correspondem ao critério. Os nomes das funções e separadores podem variar conforme idioma e região.
+
+Em apresentações, o slide mestre ou recurso equivalente ajuda a padronizar o conjunto. Em um banco relacional, uma tabela de inscrições pode se relacionar com uma tabela de candidatos por uma chave. Uma planilha pode armazenar dados tabulares, mas não oferece automaticamente todas as garantias de um banco relacional.
+
+Consulte [fórmulas do Excel](/formulas-do-excel/), [Word para concursos](/microsoft-word-para-concursos/) e [PowerPoint em provas](/powerpoint-o-que-cai-nos-concursos/).
 
 Em editores de texto, estude formatação, estilos, alinhamento, margens, cabeçalhos e revisão. Estilos ajudam a padronizar títulos e gerar sumários. No Word e no Google Docs, comentários e recursos de revisão facilitam o trabalho colaborativo.
 
@@ -40,6 +58,14 @@ Em apresentações, revise slides, layouts, temas, transições e animações. T
 
 ### Capítulo 3 — Redes, internet e navegação
 
+**Compare os equipamentos.** Um switch de camada 2 encaminha quadros usando endereços MAC. Um roteador encaminha pacotes entre redes usando informações de roteamento. O ponto de acesso fornece conexão sem fio à rede. Um endereço IP pode ser configurado manualmente ou recebido por DHCP.
+
+Imagine que um computador abre um serviço pelo IP, mas falha ao usar o nome. Uma hipótese é problema de resolução DNS. Se recebe um endereço automático incompatível com a rede esperada, investigue a configuração e o serviço DHCP. O comando de diagnóstico adequado depende do sistema e do problema.
+
+Uma URL pode conter protocolo, domínio, caminho e parâmetros. Em https://exemplo.org/servicos?tipo=1, o domínio é exemplo.org. O navegador interpreta a URL e solicita recursos ao servidor. Um mecanismo de busca indexa páginas e apresenta resultados para consultas.
+
+Na revisão, diferencie largura de banda, quantidade de dados transmitida por unidade de tempo, e latência, tempo de atraso da comunicação. Uma conexão de alta velocidade pode apresentar latência elevada. Revise [redes de computadores](/redes-de-computadores-para-concursos/) e [internet e intranet](/internet-intranet-extranet/).
+
 Uma rede conecta dispositivos para compartilhar dados e recursos. LAN designa uma rede local. Um roteador encaminha pacotes entre redes; um switch comum encaminha quadros na rede local com base em endereços MAC. Endereços IP identificam interfaces na comunicação entre redes.
 
 O DNS resolve nomes de domínio para informações como endereços IP. O DHCP pode atribuir configurações de rede automaticamente. Internet é a rede global de redes, enquanto uma intranet é um ambiente de acesso restrito que pode usar tecnologias da internet.
@@ -50,6 +76,12 @@ Para pesquisas, use termos específicos e aspas quando precisar buscar uma expre
 
 ### Capítulo 4 — E-mail e comunicação
 
+**Cuidado com os campos de mensagem.** Se Ana envia para Bruno em Para, copia Carla em Cc e inclui Diego em Cco, Bruno e Carla não veem Diego no cabeçalho de destinatários. Diego pode ver os destinatários visíveis. Responder a todos normalmente inclui os destinatários visíveis.
+
+SMTP participa do envio e da transferência de e-mails. IMAP mantém acesso às mensagens no servidor e sincroniza estados e pastas conforme o cliente. POP pode baixar mensagens para o dispositivo. Uma prova pode trocar os papéis desses protocolos.
+
+Em aplicativos de comunicação, mensagens, chamadas e arquivos podem ter controles distintos. Antes de compartilhar documentos de cidadãos, confira os participantes e a política do órgão. Grupos públicos podem expor dados a pessoas sem autorização. Recursos de criptografia dependem do aplicativo e do tipo de conversa.
+
 O campo Para identifica destinatários principais. Cc envia cópia visível aos demais destinatários e Cco oculta os destinatários desse campo dos demais. Confira anexos e endereços antes de enviar documentos.
 
 SMTP é utilizado no envio de mensagens. IMAP permite acessar e sincronizar mensagens no servidor. POP pode baixar mensagens para o cliente, conforme a configuração. Reconheça esses conceitos ao estudar clientes como Thunderbird e aplicativos de e-mail do Windows.
@@ -58,11 +90,27 @@ WhatsApp, Telegram, Skype e Discord ilustram ferramentas de comunicação mencio
 
 ### Capítulo 5 — Computação em nuvem
 
+**Memorize pela responsabilidade.** Em IaaS, a organização pode administrar o sistema operacional de uma máquina virtual. Em PaaS, o provedor oferece o ambiente de execução para a aplicação. Em SaaS, o usuário acessa a aplicação pronta e administra as configurações que lhe cabem.
+
+Nuvem pública utiliza infraestrutura oferecida para uso por diversos clientes com mecanismos de isolamento. Nuvem privada é destinada ao uso exclusivo de uma organização. A híbrida integra ambientes distintos para permitir o uso combinado. O modelo de serviço e o modelo de implantação são classificações diferentes.
+
+Uma prefeitura que usa uma suíte de escritório pela web consome um exemplo de SaaS. Se desenvolve uma aplicação e a publica em uma plataforma gerenciada, pode usar PaaS. Contratar máquinas virtuais para administrar o sistema e o software pode caracterizar IaaS.
+
+Revise [armazenamento em nuvem](/cloud-storage-armazenamento-de-dados-na-nuvem/).
+
 Na nuvem, recursos como armazenamento, processamento e aplicações podem ser oferecidos pela rede. IaaS fornece infraestrutura virtualizada; PaaS oferece uma plataforma para desenvolver e executar aplicações; SaaS entrega software ao usuário.
 
 Uma aplicação de escritório acessada pelo navegador pode exemplificar SaaS. Uma máquina virtual contratada é um exemplo de IaaS. Os modelos de implantação incluem nuvem pública, privada e híbrida. Google, Amazon e Microsoft oferecem diferentes serviços de nuvem.
 
 ### Capítulo 6 — Segurança da informação
+
+**Aplique os princípios a situações.** Se um cadastro é lido por pessoa sem permissão, há comprometimento da confidencialidade. Se valores são alterados indevidamente, a integridade é afetada. Se o sistema fica inacessível durante o atendimento, a disponibilidade é prejudicada.
+
+Uma mensagem falsa que imita o setor de TI e pede senha é um exemplo de phishing. O endereço exibido pode ser enganoso. Confirme a solicitação por um canal conhecido, evite links suspeitos e reporte a mensagem conforme a política institucional.
+
+O firewall permite ou bloqueia tráfego segundo regras. Um antivírus procura detectar e tratar ameaças em arquivos e processos. A autenticação multifator combina fatores de categorias diferentes, como senha e dispositivo. Atualizações corrigem vulnerabilidades conhecidas e devem seguir o processo de gestão do órgão.
+
+Estude [malwares e ameaças](/malwares-e-ameacas-seguranca-da-informacao/) e [antivírus, firewall e antisspyware](/aplicativos-para-seguranca-antivirus-firewall-antispyware/).
 
 Confidencialidade limita o acesso a pessoas autorizadas, integridade protege contra alterações indevidas e disponibilidade busca manter os recursos acessíveis quando necessários.
 
@@ -83,6 +131,10 @@ Para revisar redes, associe cada tarefa ao recurso correspondente. Resolver o no
 ![Conteúdo programático de informática para nível superior](./images/prefeitura-informatica-edital-superior.png)
 
 ### Capítulo 1 — Algoritmos e programação estruturada
+
+**Exemplo de análise:** uma condição com E exige que ambas as expressões sejam verdadeiras. Para aceitar uma inscrição com idade mínima de 18 anos e documentação válida, teste as duas condições. Com OU, basta uma delas ser verdadeira. Essa troca muda o resultado do algoritmo.
+
+Em um laço, confira inicialização, condição e atualização. Se o contador nunca muda e a condição continua verdadeira, pode ocorrer um laço infinito. Ao estudar funções, identifique parâmetros, valor de retorno e escopo das variáveis.
 
 Um algoritmo é uma sequência de passos para resolver um problema. Entradas fornecem dados, o processamento transforma esses dados e a saída apresenta o resultado. Uma sequência executa instruções em ordem, uma condição escolhe caminhos e uma repetição executa um bloco enquanto uma condição permitir.
 
@@ -110,6 +162,10 @@ Em Python, a expressão `len(lista)` informa a quantidade de elementos de uma li
 
 ### Capítulo 2 — Sistemas operacionais e arquitetura
 
+A memória virtual permite ao sistema gerenciar espaços de endereçamento e pode usar armazenamento para apoiar a memória física. A paginação excessiva pode prejudicar o desempenho. No gerenciador de tarefas, observe processos, uso de CPU e memória antes de encerrar um programa.
+
+Para um plano de recuperação, registre dependências entre serviços, responsáveis e ordem de restauração. A existência de uma cópia sem teste de recuperação deixa dúvidas sobre sua utilidade durante um incidente. Compare [Linux para concursos](/linux-para-concursos/) e [permissões Linux](/permissoes-linux-chmod-concursos/).
+
 Revise CPU, RAM, armazenamento e periféricos. O sistema operacional gerencia processos, memória e dispositivos. Um processo é uma instância de programa em execução. Em Windows 11 e Ubuntu, pratique gerenciamento de arquivos e permissões.
 
 No Linux, permissões de leitura, escrita e execução podem ser atribuídas ao proprietário, grupo e outros usuários. No Windows, permissões de arquivos e pastas podem ser administradas por listas de controle de acesso. Em recuperação de desastres, diferencie restaurar arquivos de recuperar serviços completos.
@@ -118,11 +174,19 @@ Um servidor pode precisar recuperar uma base de dados e sua aplicação depois d
 
 ### Capítulo 3 — Dispositivos de entrada e saída
 
+Um scanner converte documentos físicos em imagens digitais. Uma impressora multifuncional pode reunir entrada e saída. A resolução de impressão costuma ser expressa em pontos por polegada. Diferencie a resolução do dispositivo da qualidade efetiva do documento original.
+
+Em uma questão de instalação, identifique se o problema está na conexão, no driver, na fila ou nas permissões. Revise [periféricos de entrada e saída](/perifericos-entrada-saida-concurso/).
+
 Teclado e mouse fornecem entrada, enquanto monitor e impressora apresentam saída. Uma tela sensível ao toque combina entrada e saída. Dispositivos dependem de interfaces e, em muitos casos, de drivers para funcionar corretamente.
 
 Ao instalar uma impressora, confira conexão, compatibilidade do driver e configuração da fila. Se o equipamento estiver em rede, verifique também a conectividade e as permissões de uso.
 
 ### Capítulo 4 — Escritório, bancos de dados e conversão
+
+Em uma consulta relacional, SELECT recupera dados e WHERE filtra registros conforme uma condição. Uma junção pode combinar informações de tabelas relacionadas. Uma chave primária deve identificar cada registro de forma única.
+
+Na importação de uma planilha, confira se datas como 03/04 foram interpretadas no padrão esperado. Compare contagem de linhas e totais antes e depois da conversão. Guarde o arquivo original para permitir nova importação. Pratique [Excel em concursos](/excel-em-concursos-publicos/).
 
 No Office e no Google Workspace, aprofunde fórmulas, referências, filtros, colaboração e controle de acesso. Em uma planilha, uma referência absoluta mantém linha e coluna ao copiar a fórmula. Em bancos relacionais, uma chave primária identifica registros e uma chave estrangeira pode referenciar registros de outra tabela.
 
@@ -132,11 +196,19 @@ Ao importar dados, confira codificação, separador, datas e zeros à esquerda. 
 
 ### Capítulo 5 — Redes, internet e comunicação
 
+Na rede 192.168.1.0/24, os primeiros 24 bits identificam a rede. Em exercícios básicos, o endereço de rede e o de broadcast são reservados. A máscara /24 corresponde a 255.255.255.0 em IPv4.
+
+Uma conexão TCP oferece entrega ordenada de um fluxo de bytes. UDP envia datagramas sem garantir entrega ou ordem. A escolha depende das necessidades da aplicação. Consulte [tipos de redes](/tipos-redes-computadores-concursos/) e [topologias de rede](/topologias-de-rede-concursos/).
+
 Revise IP, DNS, DHCP, roteamento e redes locais. Uma máscara ou prefixo ajuda a determinar a parte de rede de um endereço IP. Em IPv4, endereços privados são usados em redes internas e normalmente precisam de tradução de endereços para acesso à internet pública.
 
 No navegador, analise cache, cookies, certificados e sessões. Em correio eletrônico, diferencie SMTP, IMAP e POP. Em plataformas de mensagens, considere a identidade dos participantes, as permissões de canais e a proteção de arquivos compartilhados.
 
 ### Capítulo 6 — Nuvem e segurança
+
+Em um serviço SaaS, a prefeitura continua responsável por controlar contas, compartilhar documentos com critério e revisar acessos. Uma política de segurança deve definir como comunicar incidentes e recuperar dados.
+
+A criptografia protege dados conforme o método e a gestão das chaves. Dados em trânsito e em repouso exigem controles adequados. Para aprofundar, consulte [segurança da informação para concursos](/seguranca-da-informacao-para-concursos/).
 
 Compare IaaS, PaaS e SaaS pela responsabilidade de gerenciamento. Em IaaS, o cliente geralmente administra o sistema operacional e suas aplicações. Em SaaS, o fornecedor opera a aplicação, enquanto o cliente ainda precisa gerenciar contas e configurações de acesso.
 
@@ -145,6 +217,10 @@ Revise confidencialidade, integridade e disponibilidade. A autenticação verifi
 Antivírus, firewall e antisspyware atuam em camadas distintas. Um firewall pode filtrar conexões, mas sua eficácia depende das regras e do contexto. Backups isolados e restaurações testadas ajudam a reduzir o impacto de incidentes.
 
 ### Capítulo 7 — Ambientes corporativos
+
+Considere uma pasta compartilhada com permissão de leitura no compartilhamento e de edição no sistema de arquivos. No acesso pela rede, ambas as camadas podem restringir a operação. Avalie as permissões efetivas e as regras de herança.
+
+Em um domínio, contas e grupos podem ser administrados centralmente. A saída de um servidor da equipe exige revisar seus acessos, encerrar sessões quando necessário e preservar registros de auditoria. Aplique o menor privilégio também às contas de serviço.
 
 Uma prefeitura pode compartilhar impressoras, pastas e sistemas entre secretarias. Serviços de rede fornecem recursos como resolução de nomes e atribuição de configurações. Um domínio pode centralizar a administração de identidades e políticas em ambientes corporativos.
 
@@ -161,19 +237,6 @@ Em um cenário com grupos de usuários, atribuir acesso ao grupo da secretaria f
 | Segurança | Princípios e ferramentas | Princípios, controles e acesso |
 | Algoritmos e programação | Não constam no recorte fornecido | Fundamentos, análise e programação estruturada |
 | Dispositivos e formatos de dados | Sem tópicos próprios no recorte | Tópicos específicos |
-
-## Exercícios de revisão
-
-1. Ao copiar uma fórmula no Excel, qual referência mantém linha e coluna fixas? **Resposta** $A$1.
-2. Qual campo de e-mail oculta os destinatários desse campo dos demais? **Resposta** Cco.
-3. Qual serviço resolve nomes de domínio? **Resposta** DNS.
-4. Qual modelo oferece uma aplicação pronta ao usuário pela rede? **Resposta** SaaS.
-5. Qual princípio limita o acesso aos dados? **Resposta** Confidencialidade.
-6. Qual estrutura de fluxograma representa uma decisão? **Resposta** O losango.
-7. Qual busca exige uma coleção ordenada para funcionar corretamente? **Resposta** Busca binária.
-8. Por que importar 00123 como texto pode ser importante? **Resposta** Para preservar os zeros iniciais.
-9. Verificar a identidade é autenticação ou autorização? **Resposta** Autenticação.
-10. Uma tela sensível ao toque é apenas um dispositivo de saída? **Resposta** Ela combina entrada e saída.
 
 ## Como organizar a preparação
 
