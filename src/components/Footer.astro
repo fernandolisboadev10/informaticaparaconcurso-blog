@@ -1,6 +1,6 @@
 ---
 import { categories as categoryList } from "../data/categories";
-import { blogSocials } from '../data/socials';
+import FooterSocialLinks from './FooterSocialLinks.astro';
 import WhatsAppSupport from './WhatsAppSupport.astro';
 
 const categories = [
@@ -24,11 +24,7 @@ const quickLinks = [
       <p class="tagline">
         Resumos, simulados e análises das bancas para você estudar informática com foco no que realmente cai nas provas de concursos públicos.
       </p>
-      <ul class="social-links" aria-label="Redes sociais do blog">
-        {blogSocials.map(({ label, href }) => (
-          <li><a href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>
-        ))}
-      </ul>
+      <FooterSocialLinks />
       <div class="footer-support">
         <p>Dúvidas sobre os conteúdos do site?</p>
         <WhatsAppSupport context="site" label="Falar com suporte" />

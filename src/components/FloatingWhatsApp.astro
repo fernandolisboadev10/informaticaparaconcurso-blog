@@ -1,0 +1,56 @@
+---
+import WhatsAppSupport from './WhatsAppSupport.astro';
+import type { WhatsAppSupportContext } from '../data/whatsapp-support';
+
+interface Props { context: WhatsAppSupportContext; }
+const { context } = Astro.props;
+---
+<div class="whatsapp-float" id="whatsapp-floating">
+  <WhatsAppSupport context={context} label="Falar com suporte" variant="floating" />
+</div>
+
+<style>
+  :global(:root) { --whatsapp-float-bottom: calc(20px + env(safe-area-inset-bottom, 0px)); }
+  .whatsapp-float { position: fixed; right: max(20px, env(safe-area-inset-right, 0px)); bottom: var(--whatsapp-float-bottom); width: 56px; height: 56px; z-index: 39; }
+  .whatsapp-float[data-colliding],
+  :global(body:has(#cookie-banner:not([hidden]))) .whatsapp-float,
+  :global(body:has(dialog[open])) .whatsapp-float { visibility: hidden; pointer-events: none; }
+  :global(body:not(:has(#cookie-banner:not([hidden]))) #back-to-top) { bottom: calc(var(--whatsapp-float-bottom) + 68px); }
+  @media (max-width: 760px) {
+    :global(html:has(.sticky-offer:not([hidden]))) { --whatsapp-float-bottom: calc(108px + env(safe-area-inset-bottom, 0px)); }
+  }
+</style>
+
+<script>
+  const floating = document.getElementById('whatsapp-floating');
+  if (floating) {
+    let pending = false;
+    const update = () => {
+      pending = false;
+      let clearance = 20;
+      document.querySelectorAll<HTMLElement>('.sticky-offer').forEach((bar) => {
+        const rect = bar.getBoundingClientRect();
+        if (getComputedStyle(bar).position === 'fixed' && rect.height > 0 && rect.top < window.innerHeight && rect.bottom > 0) {
+          clearance = Math.max(clearance, window.innerHeight - rect.top + 12);
+        }
+      });
+      document.documentElement.style.setProperty('--whatsapp-float-bottom', `calc(${Math.ceil(clearance)}px + env(safe-area-inset-bottom, 0px))`);
+      const area = floating.getBoundingClientRect();
+      const colliding = Array.from(document.querySelectorAll<HTMLElement>('[data-hotmart-checkout], [data-cakto-checkout], [data-bnb-checkout], footer a, [data-whatsapp-support]:not(.is-floating)')).some((button) => {
+        const rect = button.getBoundingClientRect();
+        return rect.width > 0 && rect.height > 0 && rect.left < area.right + 8 && rect.right > area.left - 8 && rect.top < area.bottom + 8 && rect.bottom > area.top - 8;
+      });
+      floating.toggleAttribute('data-colliding', colliding);
+    };
+    const schedule = () => {
+      if (!pending) { pending = true; requestAnimationFrame(update); }
+    };
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('load', schedule, { once: true });
+    new MutationObserver(schedule).observe(document.body, { subtree: true, attributes: true, attributeFilter: ['hidden', 'open'] });
+    if ('ResizeObserver' in window) new ResizeObserver(schedule).observe(document.documentElement);
+    document.fonts.ready.then(schedule);
+    update();
+  }
+</script>

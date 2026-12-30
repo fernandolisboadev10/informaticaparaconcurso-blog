@@ -4,6 +4,7 @@ import Footer from '../components/Footer.astro';
 import SiteAnalytics from '../components/SiteAnalytics.astro';
 import CookieBanner from '../components/CookieBanner.astro';
 import BackToTop from '../components/BackToTop.astro';
+import FloatingWhatsApp from '../components/FloatingWhatsApp.astro';
 import { Font } from 'astro:assets';
 import '../styles/global.css';
 
@@ -100,6 +101,7 @@ const organizationSchema = {
     </main>
     {showSiteNavigation && <Footer />}
     <BackToTop />
+    <FloatingWhatsApp context={Astro.url.pathname.replace(/\/+$/, '') === '/apostilacebraspe' ? 'apostila' : 'site'} />
     <CookieBanner />
   </body>
 </html>

@@ -36,4 +36,4 @@ Podemos atualizar nossa Política de Cookies periodicamente. Recomendamos que vo
 
 ## 6. Fale Conosco
 Se você tiver alguma dúvida sobre o uso de cookies, entre em contato conosco:  
-E-mail: [fernandolisboa.dev@gmail.com](mailto:fernandolisboa.dev@gmail.com)
+**WhatsApp:** [(99) 98491-2523](https://wa.me/5599984912523?text=Ol%C3%A1%2C%20suporte!%20Vim%20pelo%20site%20Inform%C3%A1tica%20para%20Concurso%20e%20gostaria%20de%20tirar%20uma%20d%C3%BAvida%3A%20)

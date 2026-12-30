@@ -1,4 +1,5 @@
 ---
+import { getWhatsAppSupportUrl } from '../../../../src/data/whatsapp-support';
 import BaseLayout from '../../../../src/layouts/BaseLayout.astro';
 import ApostilaCheckout from '../../components/ApostilaCheckout.astro';
 ---
@@ -11,7 +12,7 @@ import ApostilaCheckout from '../../components/ApostilaCheckout.astro';
     <div class="notice"><strong>Use somente dados de teste.</strong><p>Informe o e-mail da conta de <strong>comprador de teste</strong> criada no Mercado Pago. No checkout, utilize apenas os cartões de teste fornecidos pelo painel. A conta compradora deve ser diferente da conta vendedora.</p></div>
     <div class="form-card"><ApostilaCheckout testing /></div>
     <p class="footnote">O botão da página pública permanece desativado. A entrega automática do PDF ainda não faz parte deste teste.</p>
-    <a class="support" href="mailto:fernandolisboa.dev@gmail.com">Entrar em contato</a>
+    <a class="support" href={getWhatsAppSupportUrl('site')} target="_blank" rel="noopener noreferrer">Entrar em contato</a>
   </div>
 </BaseLayout>
 

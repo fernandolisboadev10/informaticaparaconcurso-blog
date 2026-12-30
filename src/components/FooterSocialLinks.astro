@@ -1,0 +1,30 @@
+---
+import { blogSocials } from '../data/socials';
+const links = blogSocials.map((social) => ({
+  ...social,
+  href: social.label === 'Instagram' ? 'https://www.instagram.com/informatica.para.concurso/' : social.href,
+}));
+---
+<nav class="footer-socials" aria-label="Redes sociais do Informática para Concurso">
+  <ul>
+    {links.map(({ label, href, path }) => (
+      <li><a href={href} class={label.toLowerCase()} target="_blank" rel="noopener noreferrer" aria-label={`${label} — Informática para Concurso (abre em nova aba)`}>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={path} /></svg>
+        <span>{label}</span>
+      </a></li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  .footer-socials { margin-top: 20px; }
+  .footer-socials ul { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+  .footer-socials li { margin: 0; padding: 0; }
+  .footer-socials a { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 9px 12px; border: 1px solid #405675; border-radius: 8px; color: #fff; background: #17253b; font: 600 .85rem/1.5 var(--f-inter, Arial), sans-serif; text-decoration: none; box-sizing: border-box; }
+  .footer-socials svg { flex-shrink: 0; }
+  .instagram svg { color: #ffb0d2; }
+  .facebook svg { color: #9dcaff; }
+  .youtube svg { color: #ffaaa6; }
+  .footer-socials a:hover { background: #263c5c; border-color: #b0c7e8; }
+  .footer-socials a:focus-visible { outline: 3px solid #ffda44; outline-offset: 4px; }
+</style>
