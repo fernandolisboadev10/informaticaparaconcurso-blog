@@ -214,8 +214,8 @@ const currentHref = Astro.url.pathname;
     display: flex;
     flex-wrap: nowrap;
     align-items: center;
-    justify-content: space-evenly;
-    gap: 6px;
+    justify-content: center;
+    gap: clamp(8px, 1.3vw, 24px);
     flex: 1;
   }
 
@@ -485,10 +485,6 @@ const currentHref = Astro.url.pathname;
 
     .bar {
       column-gap: 10px;
-    }
-
-    .nav {
-      gap: 4px;
     }
 
     .nav a {
