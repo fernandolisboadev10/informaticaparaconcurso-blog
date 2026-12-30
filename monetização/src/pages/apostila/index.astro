@@ -457,6 +457,10 @@ h2 { font-size: clamp(1.75rem,6.7vw,2.5rem); line-height: 1.15; }
 .dialog-controls { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px; border-top: 1px solid #dbe3ed; font-size: .78rem; }
 .dialog-controls button { min-height: 44px; padding: 10px 12px; border: 1px solid #d3dfee; border-radius: 8px; color: #193b65; background: #edf3fb; font: inherit; font-weight: 600; cursor: pointer; }
 :global(html.apostila-preview-open) { overflow: hidden; }
+@media (max-width: 559px) {
+  .hero-grid { grid-template-columns: minmax(0,1fr) minmax(118px,.7fr); column-gap: 14px; row-gap: 16px; padding-top: 26px; }
+  .hero-offer strong { font-size: clamp(1.75rem,8vw,2.45rem); }
+}
 @media (min-width: 560px) and (max-width: 760px) {
   .wrap { width: min(620px,calc(100% - 56px)); }
   .hero-grid { column-gap: 32px; }
