@@ -27,7 +27,7 @@ const href = isApostila ? APOSTILA_URL : QUESTOES_URL;
 
 <aside class:list={['study-offer', { apostila: isApostila, compact, 'with-phone': showPhone }]} aria-label={productName} data-banner={product} data-slot={placement}>
   {isApostila && (
-    <img class="offer-cover" src={APOSTILA_COVER} width="108" height="144" alt="" loading="lazy" decoding="async" />
+    <img class="offer-cover" src={APOSTILA_COVER} width="108" height="108" alt="" loading="lazy" decoding="async" />
   )}
   <div class="offer-copy">
     <span class="offer-product">{productName}</span>

@@ -28,7 +28,7 @@ const offer = isIbge ? {
 };
 ---
 <aside class:list={['apostila', variant]} data-banner={isIbge ? product : 'apostila'} data-slot={slot} aria-label={offer.label}>
-  <img class="cover" src={offer.cover} alt="" width="128" height="171" loading="lazy" decoding="async" />
+  <img class:list={['cover', { 'cover-square': !isIbge }]} src={offer.cover} alt="" width="128" height={isIbge ? 171 : 128} loading="lazy" decoding="async" />
   <div class="body">
     <div class="banner-meta"><p class="eyebrow">{offer.label}</p><span class="price" aria-hidden={variant === 'compact' ? undefined : 'true'}>{offer.price}</span></div>
     <p class="title">{offer.title}</p>
@@ -55,6 +55,7 @@ const offer = isIbge ? {
     font-family: var(--f-inter, Arial), sans-serif;
   }
   .cover { flex: none; width: 128px; height: auto; aspect-ratio: 3 / 4; margin: 0; max-width: none; border-radius: 4px; border: 1px solid #ffffff26; box-shadow: 5px 9px 20px #0005; }
+  .cover-square { aspect-ratio: 1; }
   .body { min-width: 0; flex: 1; }
   .apostila p { font-family: inherit; }
   .banner-meta { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 12px; }
