@@ -1,141 +1,155 @@
 ---
-title: "Previsão Concurso Polícia Federal: Quando Sai o Próximo Edital"
-seoTitle: "Previsão Concurso Polícia Federal: Próximo Edital e Prova"
-description: "Previsão do concurso Polícia Federal: quando deve sair o próximo edital, vagas, banca e o que cai de Informática, com base no último edital."
+title: "Previsão concurso Polícia Federal 2027: edital e preparação"
+seoTitle: "Previsão concurso Polícia Federal 2027: próximo edital"
+description: "Veja a situação do concurso PF 2027, os 600 cargos criados, o que falta para um novo edital e como estudar Informática pelo último concurso Cebraspe."
 category: "Concursos"
 date: 2026-11-02T16:45:00-03:00
-readingTime: "10 min"
-tags: ["Previsão Concurso Polícia Federal", "Concurso PF", "Próximo Edital", "Cebraspe", "Agente de Polícia Federal", "Noções de Informática"]
-image: "./images/previsao-concurso-policia-federal.webp"
-imageAlt: "Agente de costas, de colete tático preto, caminhando ao lado de viaturas pretas com faixa dourada em um estacionamento (imagem ilustrativa gerada por inteligência artificial)"
+updated: 2026-12-30T19:20:22.949Z
+readingTime: "8 min"
+tags: ["Previsão Concurso Polícia Federal", "Concurso PF 2027", "Próximo Edital", "Cebraspe", "Agente de Polícia Federal", "Noções de Informática"]
+image: "./images/concurso-policia-federal-fachada-oficial.jpg"
+imageAlt: "Fachada de vidro da sede da Polícia Federal em Brasília, com os brasões da instituição nas duas torres"
 related:
-  - concurso-publico-2026
+  - concursos-publicos-2027
   - cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica
   - como-estudar-informatica-para-concurso
   - nocoes-de-informatica
 ---
 
-A **previsão do concurso Polícia Federal** é uma das buscas que mais crescem entre os concurseiros, e a resposta direta é esta: **ainda não há edital nem autorização para um novo concurso**. O que existe são sinais, um histórico e um último edital que serve de régua para projetar prazos, vagas, banca e conteúdo.
+A **previsão do concurso Polícia Federal para 2027** ganhou força com a expectativa manifestada pela direção da instituição e com a criação de 600 cargos policiais. Porém, **até esta atualização, não foi localizado um novo edital de abertura nem uma autorização específica para outra seleção policial**. Vagas, banca e datas do próximo concurso ainda dependem de confirmação.
 
-Neste artigo você vê o que já é oficial, como foi o ciclo do concurso de 2025 do começo ao fim, quando o próximo edital deve sair (com cenários, e não com data inventada) e o que esperar de Informática, com base no programa do último edital.
+Para quem pretende começar a estudar, o caminho é acompanhar os atos oficiais e usar o último edital como referência provisória. Abaixo, veja o que mudou, o que continua indefinido e como organizar o estudo de Informática sem esperar uma data de prova.
 
-## Situação atual do concurso da PF
+## Concurso PF 2027: situação em resumo
 
-Os dados abaixo vêm do edital de 2025 e de notícias de acompanhamento:
-
--   **Último concurso:** edital de 20 de maio de 2025, organizado pelo Cebraspe, com 1.000 vagas imediatas: 630 para Agente, 160 para Escrivão, 120 para Delegado, 69 para Perito Criminal e 21 para Papiloscopista;
--   **Resultado final:** homologado pelo Edital nº 45/2026, publicado no Diário Oficial da União de 2 de setembro de 2026, segundo a página oficial de concursos da PF. Não há nenhum edital da PF com inscrições abertas hoje;
--   **Excedentes:** o governo autorizou em abril de 2026 a convocação de cerca de 1.000 aprovados além das vagas do edital, e a PF já chamou turmas de Agentes para o curso de formação;
--   **Validade:** pelo edital, seis meses a partir da homologação do resultado final, prorrogável uma única vez por igual período. Com a homologação em setembro de 2026, isso leva a março de 2027, ou a setembro de 2027 se houver prorrogação;
--   **Novo concurso:** sem autorização. A PF informou que não havia previsão de novo concurso em 2026, e as autorizações recentes serviram para chamar excedentes. Como em 2025 o edital saiu cerca de três meses depois da autorização, um edital ainda em 2026 está praticamente descartado: não há autorização publicada e o ano está acabando.
-
-## Como foi o ciclo do último concurso (a régua da previsão)
-
-Entender o tempo que cada etapa levou em 2025 é o melhor jeito de prever o próximo. Segundo o edital e o cronograma oficial:
-
-| Etapa | Data |
+| Ponto | Situação verificada em 30/12/2026 |
 | --- | --- |
-| Autorização do Diretor-Geral da PF (publicada no Diário Oficial) | 13 e 14 de fevereiro de 2025 |
-| Publicação do edital | 20 de maio de 2025 |
-| Inscrições | 26 de maio a 13 de junho de 2025 |
-| Prova objetiva e discursiva | 27 de julho de 2025 |
-| Cursos de formação (Agente) | 26 de janeiro a 8 de maio de 2026 |
-| Cursos de formação (demais cargos) | 18 de maio a 28 de agosto de 2026 |
-| Homologação do resultado final (Diário Oficial) | 2 de setembro de 2026 |
+| Novo concurso policial | Há expectativa para 2027, sem cronograma confirmado |
+| Autorização e novo edital | Não localizados nas fontes consultadas |
+| Vagas da próxima seleção | Ainda não definidas |
+| Ampliação do quadro | MP nº 1.405/2026 criou 600 cargos policiais |
+| Banca do próximo concurso | Ainda não confirmada; o Cebraspe organizou a seleção de 2025 |
+| Inscrições e prova do próximo concurso | Sem datas oficiais |
 
-Dá para tirar quatro lições práticas:
+Consulte os [concursos e editais da Polícia Federal](https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/concursos/) para acompanhar publicações. O resumo acima trata da **carreira policial**; o concurso administrativo da PF é uma seleção diferente.
 
--   **Da autorização ao edital:** cerca de três meses;
--   **Do edital à prova:** cerca de dez semanas, e só seis semanas depois do fim das inscrições. Quem espera o edital para começar a estudar perde a corrida;
--   **Da prova à homologação:** mais de um ano, por causa das etapas físicas, médicas, psicológicas e do curso de formação;
--   **Entre editais:** o concurso anterior teve edital em 15 de janeiro de 2021, ou seja, houve um intervalo de pouco mais de quatro anos até o de 2025.
+## Quando sai o próximo edital da Polícia Federal?
 
-## Previsão do próximo edital: três cenários
+**Ainda não há data oficial para o próximo edital.** Segundo reportagem da [Folha Dirigida publicada em dezembro de 2026](https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital), o diretor-geral Andrei Rodrigues manifestou, na formatura de agentes de 18 de dezembro, a expectativa de realizar um novo concurso e outro curso de formação em 2027.
 
-Reunindo o que se sabe, a nossa leitura (e não uma informação oficial) é esta:
+Essa declaração sinaliza interesse da instituição, mas não define mês, semestre ou quantidade de vagas. Por isso, não há base suficiente para apresentar o segundo semestre de 2027 como uma data provável já estabelecida.
 
-1.  **Cenário mais provável: edital a partir do segundo semestre de 2027.** A PF pediu à Agenda Legislativa de 2027 o aproveitamento dos excedentes e um novo concurso para vagas remanescentes da área administrativa. Com a validade do concurso atual indo até 2027 e a chamada de excedentes em andamento, a necessidade de um novo edital tende a aparecer só depois;
-2.  **Cenário de adiamento: 2028 ou mais.** Se os excedentes absorverem a demanda de pessoal e o orçamento ficar apertado, o edital pode ficar para depois;
-3.  **Cenário de antecipação: autorização no fim de 2026 ou início de 2027.** Seria possível se houver pressão política, ampliação de vagas pela PEC da Segurança Pública ou um novo plano de reposição. Nesse caso, pelo histórico de 2025, o edital sairia cerca de três meses depois da autorização.
+Para avaliar uma notícia sobre o próximo concurso, procure o documento que a sustenta:
 
-Números como "1.500 vagas" e "inscrições em junho e julho de 2026" circulam em sites de preparação, mas não têm confirmação oficial. Trate-os como especulação.
+- **Declaração de intenção:** indica uma expectativa da gestão.
+- **Criação de cargos:** amplia o quadro previsto para a instituição.
+- **Autorização de concurso:** permite avançar com uma nova seleção nos termos do ato publicado.
+- **Edital de abertura:** informa os requisitos, as vagas oferecidas, as inscrições e as regras da prova.
 
-**Sinais para acompanhar:** uma portaria de autorização da PF no Diário Oficial da União, a confirmação do Ministério da Gestão (MGI) sobre as vagas e a contratação da banca. Quando esses três aparecerem, o edital está a poucos meses.
+Use essa distinção para decidir quando ajustar o planejamento. Uma entrevista pode justificar atenção ao concurso; a leitura do novo edital é que permitirá conferir o programa definitivo do seu cargo.
 
-## O que esperar do próximo edital
+## Os 600 cargos criados já são vagas de concurso?
 
-Com base no último edital, e sempre sujeito a mudança:
+A [Medida Provisória nº 1.405, de 3 de dezembro de 2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm), publicada no dia 4, criou por transformação **600 cargos da carreira policial federal**, distribuídos assim:
 
--   **Banca:** o Cebraspe organizou o concurso de 2025 e é a banca mais provável. Prova no formato Certo ou Errado;
--   **Cargos:** Delegado, Perito Criminal, Escrivão, Agente e Papiloscopista, todos de nível superior;
--   **Remuneração:** em 2025, R$ 26.800,00 para Delegado e Perito no edital, com reajustes depois. Agente, Escrivão e Papiloscopista começam em cerca de R$ 14,7 mil, segundo os sites de acompanhamento;
--   **Taxa:** em 2025, R$ 250,00 para Delegado e Perito, e R$ 180,00 para os demais;
--   **Lotação:** o concurso é nacional, com atividades em qualquer Unidade da Federação, e a lotação é decidida depois da aprovação. A prova é a mesma para todos os estados.
+| Cargo | Quantidade criada pela MP |
+| --- | ---: |
+| Agente de Polícia Federal | 290 |
+| Perito Criminal Federal | 165 |
+| Escrivão de Polícia Federal | 100 |
+| Delegado de Polícia Federal | 35 |
+| Papiloscopista Policial Federal | 10 |
+| **Total** | **600** |
 
-## Informática no próximo edital: o que o último cobrou
+O artigo 14 condiciona o provimento às necessidades do serviço e às exigências constitucionais de orçamento. A MP também depende de apreciação do Congresso Nacional. **Esses números representam cargos criados, não uma oferta de 600 vagas já anunciada em novo edital.**
 
-Esse é o ponto que mais interessa a quem estuda aqui. Segundo o [edital de 2025 da PF](http://www.cebraspe.org.br/concursos/pf_25), a prova de Agente, Escrivão e Papiloscopista tem **120 itens Certo ou Errado em três blocos**:
+Da mesma forma, a convocação de aprovados de uma seleção anterior não abre inscrições para novos candidatos. Quem ainda vai prestar a prova deve acompanhar especificamente os atos de uma nova seleção.
 
-| Bloco | Itens | Conteúdo |
+## O que o concurso de 2025 serve de referência?
+
+A [PF anunciou o edital policial de 2025 com 1.000 vagas](https://www.gov.br/pf/pt-br/assuntos/noticias/2025/05/pf-publica-edital-de-concurso-com-1-000-vagas-para-cargos-policiais): 630 de Agente, 160 de Escrivão, 120 de Delegado, 69 de Perito e 21 de Papiloscopista. A organização foi do Cebraspe.
+
+A página oficial de concursos registra a homologação do resultado final pelo Edital nº 45/2026, publicado no DOU de 2 de setembro de 2026, com retificação pelo Edital nº 48/2026. Esses atos dizem respeito à seleção anterior, não a um novo concurso em 2027.
+
+Para estudar antes do edital, aproveite o programa do cargo desejado e a forma de cobrança. Requisitos de formação, remuneração, taxas e etapas precisam ser conferidos novamente quando houver outra seleção. Também não se deve presumir que o Cebraspe já esteja contratado para o próximo concurso.
+
+## Qual foi o peso de Informática na PF?
+
+No [edital policial de 2025](https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.html), Agente, Escrivão e Papiloscopista tiveram objetiva de **120 itens**, distribuídos em três blocos:
+
+| Bloco | Itens | Área |
+| --- | ---: | --- |
+| I | 60 | Demais conhecimentos básicos |
+| II | 36 | Informática |
+| III | 24 | Conhecimentos específicos do cargo |
+
+Os 36 itens corresponderam a **30% da objetiva**, não da pontuação total de todas as etapas do concurso. Essa distribuição é uma referência histórica; o próximo edital poderá alterá-la. Para Delegado e Perito, consulte os quadros e programas próprios.
+
+### Quais assuntos revisar primeiro?
+
+O programa anterior reuniu sistemas operacionais, aplicativos de escritório, internet, redes, segurança, nuvem, bancos de dados, programação e inteligência artificial. Confira a lista integral do seu cargo no edital de referência.
+
+Para transformar esse programa em estudo, organize os temas em três frentes:
+
+1. **Fundamentos:** entenda o funcionamento dos sistemas, dos arquivos e das ferramentas. Compare conceitos próximos e faça pequenos exemplos práticos.
+2. **Conexões entre assuntos:** relacione redes, serviços de internet e proteção de dados. Um resumo deve explicar para que cada recurso serve e em que situação ele é usado.
+3. **Conteúdo que exige aprofundamento:** reserve sessões próprias para dados e programação. Um acerto isolado em uma questão não substitui a compreensão do assunto.
+
+Evite estudar apenas os temas mais familiares. Marque no programa o que você já consegue explicar, o que depende de revisão e o que ainda precisa aprender.
+
+## Como estudar Informática para a PF antes do edital
+
+Comece com um ciclo que caiba na sua semana. A proposta abaixo é um ponto de partida, que você pode repetir e ajustar conforme os erros aparecerem:
+
+| Sessão | Trabalho sugerido | Resultado esperado |
 | --- | --- | --- |
-| Bloco I | 60 | Língua Portuguesa, Direito, Raciocínio Lógico e outras disciplinas |
-| Bloco II | 36 | **Informática** |
-| Bloco III | 24 | Conhecimentos específicos do cargo |
+| 1 | [Windows e Linux](/windows-vs-linux-para-concursos/) e [arquivos e pastas](/informatica-concursos-gerenciamento-arquivos-pastas/) | Um quadro de diferenças e exemplos de uso |
+| 2 | [Word](/microsoft-word-para-concursos/), [Excel](/excel-em-concursos-publicos/) e [LibreOffice](/libreoffice-para-concursos/) | Questões resolvidas com justificativa |
+| 3 | [Redes de computadores](/redes-de-computadores-para-concursos/) e [serviços de nuvem](/saas-paas-iaas/) | Um mapa de conceitos e funções |
+| 4 | [Malwares](/malwares-e-ameacas-seguranca-da-informacao/) e [ferramentas de segurança](/aplicativos-para-seguranca-antivirus-firewall-antispyware/) | Revisão dos erros de interpretação |
+| 5 | Um tema avançado do programa do seu cargo | Um resumo curto e questões do tema |
+| 6 | Revisão e um bloco misto de questões | Lista das prioridades do próximo ciclo |
 
-Informática, sozinha, valeu 30% da prova, e o edital previa nota mínima por bloco, então ignorar a matéria podia eliminar o candidato. Se o próximo edital repetir essa estrutura, o peso será o mesmo.
+Em cada sessão, tente responder antes de consultar o comentário. Depois, registre **por que errou**: desconhecimento do conceito, confusão entre termos ou leitura apressada. Na revisão seguinte, volte primeiro aos erros recorrentes.
 
-### Conteúdo de Informática do último edital
+Para conhecer o estilo da organizadora anterior, leia [como o Cebraspe cobra Informática](/cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica/). O guia [como estudar Informática para concurso](/como-estudar-informatica-para-concurso/) ajuda a montar uma rotina mais ampla.
 
-O programa do Bloco II é profundo. Resumindo o que constava:
+### Material para treinar questões reais do Cebraspe
 
--   **Internet, redes e navegação:** internet e intranet, navegadores, correio eletrônico, grupos de discussão, redes sociais, acesso remoto, IPv4 e IPv6;
--   **Redes de computadores:** modelos OSI e TCP/IP, protocolos (Ethernet, IP, TCP, UDP, DNS, DHCP e SNMP), VPN, SSL/TLS e redes sem fio (padrões IEEE 802.11, WPA e WPA2);
--   **Sistemas operacionais e Office:** Linux e Windows, edição de textos, planilhas e apresentações no Microsoft Office e no LibreOffice, e colaboração online (Microsoft Teams);
--   **Segurança:** vírus, worms, trojans, ransomware, spyware, rootkits e botnets, antivírus, firewall, autenticação multifator, hash criptográfico (MD5, SHA-1 e SHA-256), assinatura digital e controle de acesso;
--   **Nuvem:** nuvens públicas e privadas, e os modelos IaaS, PaaS e SaaS;
--   **Dados e sistemas:** bancos de dados relacionais, noções de SQL, modelagem, Data Warehouse, Data Lake, mineração de dados, big data, Business Intelligence, API e ETL;
--   **Inteligência artificial:** machine learning e ferramentas de mercado (Copilot, ChatGPT e Meta);
--   **Tópicos próprios da PF:** metadados, formatos de intercâmbio biométrico (NIST, XML e JSON), falso positivo e falso negativo (FPIR e FNIR) e noções de Python e R.
+A [apostila com 552 questões reais de Informática do Cebraspe](/apostilacebraspe/) reúne gabarito comentado e organização por assunto, por **R$ 14,90**. Na página, você pode experimentar questões gratuitas e visualizar páginas do PDF antes de comprar.
 
-O próximo edital pode atualizar esse programa, mas o histórico mostra uma tendência: a cada edital, entram mais tópicos de dados, segurança e inteligência artificial.
+Use o material para reforçar os assuntos que coincidam com o programa do cargo escolhido. As questões são de provas anteriores de diferentes concursos; **a apostila é complementar e não cobre, sozinha, todo o conteúdo específico da PF**. Para banco de dados, programação e outros tópicos avançados, complete o estudo conforme o edital de referência.
 
-## Como estudar enquanto o edital não sai
+## Perguntas frequentes
 
-Com seis semanas entre o fim das inscrições e a prova, o estudo precisa começar antes. Um caminho com os nossos conteúdos:
+### O concurso Polícia Federal 2027 está confirmado?
 
-1.  **Base:** [Windows e Linux](/windows-vs-linux-para-concursos/), [arquivos e pastas](/informatica-concursos-gerenciamento-arquivos-pastas/) e o pacote de escritório, com [Word](/microsoft-word-para-concursos/), [Excel](/excel-em-concursos-publicos/) e [LibreOffice](/libreoffice-para-concursos/);
-2.  **Redes:** [redes de computadores](/redes-de-computadores-para-concursos/), [tipos de rede](/tipos-redes-computadores-concursos/) e [topologias](/topologias-de-rede-concursos/). Na PF, vale ir mais fundo em protocolos e no modelo TCP/IP;
-3.  **Segurança:** [malwares e ameaças](/malwares-e-ameacas-seguranca-da-informacao/), [antivírus e firewall](/aplicativos-para-seguranca-antivirus-firewall-antispyware/) e a [regra 3-2-1 de backup](/regra-3-2-1/);
-4.  **Nuvem:** [SaaS, PaaS e IaaS](/saas-paas-iaas/) e [armazenamento em nuvem](/cloud-storage-armazenamento-de-dados-na-nuvem/);
-5.  **Tópicos avançados:** banco de dados, IA, Python e metadados. Há menos material pronto, então monte um resumo de uma página por tópico.
+Há expectativa manifestada pela direção da PF, mas, até 30 de dezembro de 2026, não foram localizados novo edital de abertura nem autorização específica nas fontes consultadas. A confirmação depende dos atos oficiais.
 
-Como a banca provável é o Cebraspe, treine com Certo ou Errado desde o começo. O artigo [como o Cebraspe cobra Informática](/cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica/) mostra o estilo, e o guia [como estudar informática para concurso](/como-estudar-informatica-para-concurso/) traz o plano completo, com a parte de nível superior que se aproxima do programa da PF.
+### A PF terá 600 vagas no próximo concurso?
 
-## Perguntas frequentes sobre a previsão do concurso da PF
+A MP criou 600 cargos policiais. A quantidade de vagas de uma futura seleção ainda precisa ser definida e divulgada; não deve ser confundida com o total de cargos criados.
 
-### Quando sai o próximo concurso da Polícia Federal?
+### Qual será a banca do próximo concurso?
 
-Não há data. Pela nossa leitura, o cenário mais provável é um edital a partir do segundo semestre de 2027, depois do fim da validade do concurso atual. A data só fica clara quando a PF publicar a autorização no Diário Oficial.
+Ainda não está confirmada. O Cebraspe organizou a seleção policial de 2025 e serve de referência para o treino enquanto a nova organizadora não for definida.
 
-### O concurso da PF vai ter quantas vagas?
+### Posso estudar pelo edital anterior?
 
-Também não há número oficial. O último edital teve 1.000 vagas imediatas, e o anterior, de 2021, 1.500. Valores maiores que circulam hoje são especulação.
+Sim, como referência provisória do cargo desejado. Quando o novo edital sair, compare o conteúdo item a item, acrescente novidades e redistribua seu tempo. Não suponha que datas, requisitos ou regras de pontuação serão repetidos.
 
-### Qual será a banca do próximo concurso da PF?
+### Onde acompanhar inscrições e novas publicações?
 
-O Cebraspe organizou o de 2025 e é a mais provável. Isso só é definitivo quando o edital sair.
+Na [página oficial de concursos da PF](https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/concursos/), no Diário Oficial da União e, quando definida, na página da organizadora. Confira o nome e o ano do concurso antes de preencher qualquer inscrição.
 
-## Enquanto isso, quais concursos estão abertos?
+## Fontes e atualização
 
-Se você precisa de uma prova mais próxima, a lista de [concurso público 2026](/concurso-publico-2026/) reúne os maiores editais com inscrição aberta e a banca de cada um. Vários são do Cebraspe, então o estudo para a PF também rende neles.
+Informações verificadas em **30 de dezembro de 2026**. Para outras oportunidades, consulte também o panorama de [concursos públicos para 2027](/concursos-publicos-2027/).
 
-A imagem de capa é ilustrativa e foi gerada por inteligência artificial. Ela não mostra um agente ou uma viatura reais da Polícia Federal.
+- [Polícia Federal — concursos e editais oficiais](https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos/concursos/).
+- [Planalto — MP nº 1.405/2026, artigos 13 e 14 e anexo de cargos](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm).
+- [Polícia Federal — anúncio do concurso policial de 2025](https://www.gov.br/pf/pt-br/assuntos/noticias/2025/05/pf-publica-edital-de-concurso-com-1-000-vagas-para-cargos-policiais).
+- [Cebraspe — edital de abertura da seleção policial de 2025](https://cdn.cebraspe.org.br/concursos/PF_25/arquivos/Ed_1_PF_25_Abertura.html).
+- [Folha Dirigida — expectativa do diretor-geral para 2027](https://folha.qconcursos.com/n/concurso-pf-2027-diretor-espera-novo-edital), consultada como fonte jornalística da declaração.
 
-## Fontes e Referências
-
--   Cebraspe. Edital nº 1 do concurso da Polícia Federal (2025), conteúdo programático, estrutura da prova e cronograma: [cebraspe.org.br](http://www.cebraspe.org.br/concursos/pf_25)
--   Polícia Federal. PF publica edital de concurso com 1.000 vagas para cargos policiais: [gov.br/pf](https://www.gov.br/pf/pt-br/assuntos/noticias/2025/05/pf-publica-edital-de-concurso-com-1-000-vagas-para-cargos-policiais)
--   Polícia Federal. Concursos e editais (situação do concurso de 2025): [gov.br/pf](https://www.gov.br/pf/pt-br/acesso-a-informacao/servidores/concursos)
--   Gran Cursos Online. Concurso Polícia Federal, situação atual: [blog.grancursosonline.com.br](https://blog.grancursosonline.com.br/concurso-policia-federal/)
--   Direção Concursos. Concurso PF sem edital em 2026: [direcaoconcursos.com.br](https://www.direcaoconcursos.com.br/noticias/concurso-pf-sem-edital-2026)
--   Concursos no Brasil. Polícia Federal é autorizada a convocar mais de 1.000 aprovados: [concursosnobrasil.com](https://concursosnobrasil.com/noticia/2026/04/23/policia-federal-e-autorizada-a-convocar-mais-de-1-000-aprovados-em-concurso/)
+**Imagem de capa:** fotografia institucional publicada pela Polícia Federal na [notícia do concurso de 2025](https://www.gov.br/pf/pt-br/assuntos/noticias/2025/05/pf-publica-edital-de-concurso-com-1-000-vagas-para-cargos-policiais). Crédito: Polícia Federal. Reprodução com atribuição, sob a licença [CC BY-ND 3.0](https://creativecommons.org/licenses/by-nd/3.0/deed.pt_BR), mantendo o enquadramento original.
