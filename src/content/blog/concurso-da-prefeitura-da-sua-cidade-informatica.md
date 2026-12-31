@@ -41,25 +41,25 @@ A proposta é estudar **uma hora por dia, de segunda a sábado**, com domingo li
 
 Nos dias de conteúdo novo, divida a hora desta forma:
 
-| Tempo | Atividade | Como fazer |
-| --- | --- | --- |
-| 10 minutos | Recuperar o que já estudou | Explique os conceitos da sessão anterior sem consultar o material. No primeiro dia, faça um diagnóstico do que sabe. |
-| 20 minutos | Estudar a aula do assunto | Leia o conteúdo indicado e anote as diferenças que podem gerar confusão. |
-| 15 minutos | Praticar | Execute uma tarefa no programa ou resolva uma situação proposta. |
-| 15 minutos | Resolver e corrigir questões | Faça uma quantidade que permita ler os comentários e registrar os erros. |
+| Tempo | Atividade da sessão |
+| --- | --- |
+| 10 minutos | **Revisão:** explique os conceitos da sessão anterior sem consultar. No primeiro dia, faça um diagnóstico do que sabe. |
+| 20 minutos | **Aula:** leia o conteúdo indicado e anote as diferenças que podem gerar confusão. |
+| 15 minutos | **Prática:** execute uma tarefa no programa ou resolva uma situação proposta. |
+| 15 minutos | **Questões e correção:** resolva uma quantidade que permita ler os comentários e registrar os erros. |
 
 No sábado, use **20 minutos para revisar os erros, 20 para um bloco de questões e 20 para corrigir e ajustar o plano**. O objetivo é descobrir o que ainda precisa de estudo, além de contar acertos.
 
 ### Visão geral do conteúdo
 
-| Semana | Conteúdo principal | Resultado esperado do estudo |
-| --- | --- | --- |
-| 1 | Hardware, sistemas operacionais, arquivos e backup | Diferenciar os componentes e realizar operações básicas com arquivos. |
-| 2 | Editores de texto e colaboração | Formatar um documento e distinguir os recursos de edição e revisão. |
-| 3 | Planilhas eletrônicas | Interpretar referências, fórmulas, filtros e classificação. |
-| 4 | Redes, internet, navegação e e-mail | Explicar a função dos serviços e reconhecer situações de uso. |
-| 5 | Segurança da informação e computação em nuvem | Relacionar ameaças, controles, modelos de serviço e recuperação de dados. |
-| 6 | Apresentações, dados e revisão integrada | Revisar o programa, resolver um simulado e corrigir as dificuldades. |
+| Semana | Conteúdo para estudar |
+| --- | --- |
+| 1 | Hardware, sistemas operacionais, arquivos e backup. |
+| 2 | Editores de texto, formatação de documentos e colaboração. |
+| 3 | Planilhas: referências, fórmulas, filtros e classificação. |
+| 4 | Redes, internet, navegação e correio eletrônico. |
+| 5 | Segurança da informação e computação em nuvem. |
+| 6 | Apresentações, dados, revisão integrada e simulado. |
 
 ## Conteúdo de informática para nível médio: roteiro por semana
 
@@ -165,14 +165,12 @@ Acrescente este complemento **somente se o edital trouxer os temas abaixo**. Se 
 
 Estude entrada, processamento, saída, variáveis, operadores, condições, repetições e funções. Ao analisar um algoritmo, acompanhe o valor das variáveis a cada etapa. Uma condição com E exige que as duas expressões sejam verdadeiras; com OU, basta uma delas.
 
-| Dia | Conteúdo | Atividade |
-| --- | --- | --- |
-| Segunda-feira | Algoritmos e fluxogramas | Descreva os passos de um cadastro e identifique entrada, processamento e saída. |
-| Terça-feira | Variáveis e operadores | Diferencie atribuição, comparação, operadores aritméticos e lógicos. |
-| Quarta-feira | Condições | Acompanhe exemplos com decisões simples e compostas. |
-| Quinta-feira | Repetições | Verifique inicialização, condição de parada e atualização do contador. |
-| Sexta-feira | Funções e estruturas previstas | Estude parâmetros, retorno e a linguagem ou o pseudocódigo indicado no edital. |
-| Sábado | Revisão e questões | Faça testes de mesa e corrija os erros de interpretação. |
+- **Segunda-feira — algoritmos e fluxogramas:** descreva os passos de um cadastro e identifique entrada, processamento e saída.
+- **Terça-feira — variáveis e operadores:** diferencie atribuição, comparação, operadores aritméticos e lógicos.
+- **Quarta-feira — condições:** acompanhe exemplos com decisões simples e compostas.
+- **Quinta-feira — repetições:** verifique inicialização, condição de parada e atualização do contador.
+- **Sexta-feira — funções:** estude parâmetros, retorno e a linguagem ou o pseudocódigo indicado no edital.
+- **Sábado — revisão:** faça testes de mesa, resolva questões e corrija os erros de interpretação.
 
 Por exemplo, um algoritmo que percorre as notas 55, 60 e 80 e conta os valores **maiores ou iguais a 60** deve terminar com o contador em 2. Se a condição for alterada para **maior que 60**, o resultado passa a 1. O limite faz parte da análise.
 
@@ -182,14 +180,12 @@ Se houver análise de algoritmos no edital, estude também crescimento do custo 
 
 Use esta semana para aprofundar os tópicos técnicos exigidos. Em sistemas operacionais, diferencie programas e processos, memória física e virtual. Em dispositivos, revise entrada, saída, interfaces, drivers e impressoras.
 
-| Dia | Conteúdo e aula de apoio | Atividade |
-| --- | --- | --- |
-| Segunda-feira | Arquitetura e [memórias](/aula-hardware-memorias-ram-rom-cache/) | Relacione CPU, RAM, cache, armazenamento e gerenciamento de processos. |
-| Terça-feira | [Periféricos de entrada e saída](/perifericos-entrada-saida-concurso/) | Classifique teclado, scanner, monitor, impressora e tela sensível ao toque; revise drivers e filas de impressão. |
-| Quarta-feira | [Permissões Linux](/permissoes-linux-chmod-concursos/) e compartilhamentos | Compare leitura, escrita e execução; analise usuários, grupos e permissões efetivas. |
-| Quinta-feira | Formatos e importação de dados | Compare CSV, XLSX, JSON e PDF; confira separadores, codificação, datas e zeros à esquerda. |
-| Sexta-feira | Ambientes corporativos e [recuperação de dados](/backup-seguranca-da-informacao/) | Revise contas, grupos, domínio, menor privilégio e recuperação de serviços, conforme o edital. |
-| Sábado | Simulado técnico e correção | Misture os temas adicionais e registre os assuntos que precisam de outra rodada. |
+- **Segunda-feira — arquitetura e [memórias](/aula-hardware-memorias-ram-rom-cache/):** relacione CPU, RAM, cache, armazenamento e gerenciamento de processos.
+- **Terça-feira — [periféricos de entrada e saída](/perifericos-entrada-saida-concurso/):** classifique teclado, scanner, monitor, impressora e tela sensível ao toque. Revise drivers e filas de impressão.
+- **Quarta-feira — [permissões Linux](/permissoes-linux-chmod-concursos/) e compartilhamentos:** compare leitura, escrita e execução e analise usuários, grupos e permissões efetivas.
+- **Quinta-feira — formatos e importação de dados:** compare CSV, XLSX, JSON e PDF. Confira separadores, codificação, datas e zeros à esquerda.
+- **Sexta-feira — ambientes corporativos e [recuperação de dados](/backup-seguranca-da-informacao/):** revise contas, grupos, domínio, menor privilégio e recuperação de serviços, conforme o edital.
+- **Sábado — simulado técnico e correção:** misture os temas adicionais e registre os assuntos que precisam de outra rodada.
 
 **Exercício de aplicação:** uma inscrição como `00123` pode perder os zeros à esquerda se for importada como número. Antes de converter uma base inteira, valide uma amostra e preserve o arquivo original.
 
