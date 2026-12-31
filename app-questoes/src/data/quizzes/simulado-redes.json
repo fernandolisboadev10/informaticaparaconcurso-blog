@@ -1,0 +1,501 @@
+{
+ "questions": [
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Qual é a função do DNS na Internet?",
+   "options": [
+    "Converter nomes de domínio em endereços IP",
+    "Aumentar a largura de banda da rede",
+    "Proteger a rede contra malwares",
+    "Gerenciar cookies no navegador",
+    "Armazenar arquivos em nuvem"
+   ],
+   "answer": "A",
+   "comment": "O DNS (Domain Name System) traduz nomes de domínio, fáceis de lembrar, em endereços IP, que os computadores usam para se localizar na rede."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "O que é a rede WAN?",
+   "options": [
+    "Rede de Área Local",
+    "Rede de longa distância",
+    "Rede sem fio",
+    "Rede de Área Metropolitana",
+    "Rede Privada Virtual"
+   ],
+   "answer": "B",
+   "comment": "WAN significa Wide Area Network, que se refere a redes que cobrem grandes distâncias. As outras opções são definições de outros tipos de rede."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "O protocolo utilizado para a transferência de páginas web entre o servidor e o navegador é o:",
+   "options": [
+    "FTP",
+    "HTTP",
+    "SMTP",
+    "POP3",
+    "DHCP"
+   ],
+   "answer": "B",
+   "comment": "O HTTP define as regras de comunicação entre o navegador e o servidor web. O SMTP envia e-mails, e o FTP transfere arquivos."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual é a principal função do protocolo FTP?",
+   "options": [
+    "Transferir arquivos entre computadores",
+    "Proteger a rede interna",
+    "Enviar e-mails",
+    "Conectar dispositivos em rede",
+    "Acompanhamento de dados na nuvem"
+   ],
+   "answer": "A",
+   "comment": "A opção A é a correta, pois o FTP (File Transfer Protocol) é usado principalmente para a transferência de arquivos entre sistemas. As outras opções não são funções do FTP."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "No contexto da segurança da informação nas redes, o que é phishing?",
+   "options": [
+    "Método de transferência segura de arquivos",
+    "Técnica de fraude para obter dados pessoais",
+    "Protocolo utilizado para enviar e-mails seguros",
+    "Software para proteção contra vírus",
+    "Um tipo de servidor de e-mails"
+   ],
+   "answer": "B",
+   "comment": "Phishing é uma técnica de fraude online que visa enganar usuários para que revelem informações pessoais, como senhas e números de cartões de crédito. As outras definições não estão corretas."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Qual a função do protocolo IMAP em relação ao e-mail?",
+   "options": [
+    "Enviar e-mails",
+    "Armazenar e-mails localmente",
+    "Gerenciar mensagens em um servidor",
+    "Conectar navegadores à internet",
+    "Transferir arquivos entre computadores"
+   ],
+   "answer": "C",
+   "comment": "IMAP (Internet Message Access Protocol) permite que usuários gerenciem e-mails diretamente no servidor. As outras opções não descrevem sua função corretamente."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No contexto da computação em nuvem, o que caracteriza o modelo SaaS (Software as a Service)?",
+   "options": [
+    "O usuário controla a infraestrutura",
+    "O software é instalado localmente",
+    "O software é acessível via internet",
+    "O usuário precisa pagar licenças fixas",
+    "O software não pode ser atualizado"
+   ],
+   "answer": "C",
+   "comment": "O modelo SaaS permite que o usuário acesse o software pela internet, sem a necessidade de instalação local. As outras opções descrevem características de diferentes modelos de serviços de computação em nuvem."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "O que caracteriza a computação em nuvem?",
+   "options": [
+    "Distribuição de software apenas localmente",
+    "Acesso remoto a recursos de TI",
+    "Dependência total de servidores locais",
+    "Uso exclusivo de redes privadas",
+    "Transferência física de dados"
+   ],
+   "answer": "B",
+   "comment": "A resposta correta é a opção B, pois a computação em nuvem se caracteriza pelo acesso remoto a recursos de tecnologia da informação. As outras opções falham em descrever essa característica."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Qual é a principal diferença entre o protocolo IMAP e o protocolo POP3 na recuperação de e-mails?",
+   "options": [
+    "POP3 armazena e-mails no servidor; IMAP não",
+    "IMAP permite acessar e-mails de múltiplos dispositivos; POP3 não",
+    "POP3 é mais seguro que IMAP",
+    "IMAP só permite o envio de e-mails",
+    "Não há diferença entre eles"
+   ],
+   "answer": "B",
+   "comment": "A principal diferença é que o IMAP permite que os e-mails sejam acessados de múltiplos dispositivos, enquanto o POP3, geralmente, baixa e remove os e-mails do servidor."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "Um navegador de internet (browser), como Google Chrome, Mozilla Firefox ou Microsoft Edge, tem como função principal:",
+   "options": [
+    "Interpretar código HTML, CSS e JavaScript para exibir páginas da web ao usuário",
+    "Enviar e receber e-mails diretamente, sem uso de servidores",
+    "Compilar programas escritos em linguagens de programação",
+    "Gerenciar o sistema de arquivos do computador",
+    "Proteger a rede contra vírus, substituindo o antivírus"
+   ],
+   "answer": "A",
+   "comment": "O navegador é o software responsável por requisitar páginas a servidores web e renderizar (interpretar e exibir) o HTML, CSS e JavaScript recebidos."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Qual protocolo é utilizado para enviar e-mails?",
+   "options": [
+    "HTTP",
+    "FTP",
+    "SMTP",
+    "IMAP",
+    "DNS"
+   ],
+   "answer": "C",
+   "comment": "SMTP (Simple Mail Transfer Protocol) é o protocolo padrão para envio de e-mails. HTTP é para web, FTP para transferência de arquivos, IMAP e DNS servem para gerenciar e-mails e resolução de domínios, respectivamente."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Qual a importância de um firewall em redes de computadores?",
+   "options": [
+    "Aumentar a velocidade de conexão",
+    "Criar cópias de segurança",
+    "Bloquear acessos não autorizados",
+    "Gerenciar servidores de e-mail",
+    "Atualizar o software automaticamente"
+   ],
+   "answer": "C",
+   "comment": "Um firewall serve para filtrar e controlar o tráfego da rede, bloqueando acessos não autorizados e protegendo a rede interna. As outras opções não refletem sua função principal."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "O que significa a sigla URL na web?",
+   "options": [
+    "Universal Resource Locator",
+    "Uniform Resource Locator",
+    "Universal Resource Link",
+    "Uniform Resource Link",
+    "United Resource Locator"
+   ],
+   "answer": "B",
+   "comment": "URL significa Uniform Resource Locator, que é um sistema de endereçamento utilizado para localizar recursos na web. As outras opções contêm erros de terminologia."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "Um firewall tem como principal função:",
+   "options": [
+    "Monitorar e controlar o tráfego de rede (entrada e saída), permitindo ou bloqueando conexões com base em regras de segurança predefinidas",
+    "Remover vírus já instalados no computador",
+    "Armazenar backups automáticos de arquivos",
+    "Traduzir endereços IP em nomes de domínio",
+    "Acelerar a velocidade de download de arquivos"
+   ],
+   "answer": "A",
+   "comment": "O firewall atua como uma barreira de filtragem de tráfego de rede, decidindo o que pode entrar e sair com base em regras. Ele não remove vírus já instalados (essa é função do antivírus)."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "O protocolo que acrescenta uma camada de criptografia ao HTTP, por meio de TLS/SSL, é o:",
+   "options": [
+    "FTP",
+    "HTTPS",
+    "SMTP",
+    "DNS",
+    "IMAP"
+   ],
+   "answer": "B",
+   "comment": "O HTTPS protege o caminho dos dados entre o navegador e o servidor. Ele não garante, por si só, que o site seja confiável."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Um ataque de negação de serviço distribuído (DDoS) tem por objetivo:",
+   "options": [
+    "roubar senhas por meio de e-mails falsos",
+    "tornar um serviço indisponível por meio de um volume excessivo de requisições",
+    "criptografar os arquivos da vítima para exigir resgate",
+    "instalar um programa espião no computador",
+    "copiar arquivos de forma automática"
+   ],
+   "answer": "B",
+   "comment": "No DDoS, muitos dispositivos enviam requisições ao mesmo tempo para sobrecarregar o alvo. O pilar atingido é a disponibilidade."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "A sigla VPN (Virtual Private Network) se refere a uma tecnologia que:",
+   "options": [
+    "Cria uma conexão criptografada e privada sobre uma rede pública (como a internet), permitindo acesso seguro a uma rede remota",
+    "Aumenta permanentemente a velocidade da conexão à internet",
+    "Substitui totalmente a necessidade de um antivírus no computador",
+    "É um tipo de navegador especializado em compras online",
+    "Bloqueia fisicamente o acesso à internet de um dispositivo"
+   ],
+   "answer": "A",
+   "comment": "A VPN estabelece um “túnel” criptografado sobre uma rede pública, permitindo que um dispositivo acesse uma rede privada remota (como a rede interna de uma empresa) com segurança."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O Wi-Fi é uma tecnologia de rede local sem fio que segue a família de padrões IEEE 802.11.",
+   "answer": "C",
+   "comment": "O Wi-Fi é a WLAN, rede local sem fio, baseada nos padrões IEEE 802.11."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Qual é um dos principais benefícios da computação em nuvem para empresas?",
+   "options": [
+    "Aumento do custo com licenças de software.",
+    "Necessidade de investimento em hardware.",
+    "Acesso remoto a recursos e escalabilidade.",
+    "Maior vulnerabilidade a ataques.",
+    "Dependência total de provedores de Internet."
+   ],
+   "answer": "C",
+   "comment": "A opção C é a correta, pois a computação em nuvem facilita o acesso a recursos remotamente e permite a escalabilidade. As outras opções são contrárias aos benefícios da nuvem."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Na computação em nuvem, o modelo de serviço que fornece infraestrutura virtualizada, como servidores e armazenamento, para que o cliente gerencie o sistema operacional e as aplicações é o:",
+   "options": [
+    "SaaS",
+    "PaaS",
+    "IaaS",
+    "DaaS",
+    "BPaaS"
+   ],
+   "answer": "C",
+   "comment": "No IaaS, o provedor entrega a infraestrutura e o cliente gerencia o sistema operacional. No PaaS, o provedor entrega a plataforma de desenvolvimento, e no SaaS, o software pronto."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Cookies armazenados por um navegador web são utilizados para rastrear a atividade do usuário e aprimorar a experiência de navegação baseada nas preferências do usuário.",
+   "answer": "C",
+   "comment": "Cookies ajudam a personalizar a experiência do usuário, armazenando informações sobre as atividades e preferências de navegação."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual é a vantagem do uso de computação em nuvem?",
+   "options": [
+    "Maior custo com hardware",
+    "Dependência de acesso à internet",
+    "Dificuldade no gerenciamento de dados",
+    "Aumento da capacidade de armazenamento sem investimento em hardware",
+    "Necessidade de configurar servidores pessoais"
+   ],
+   "answer": "D",
+   "comment": "A resposta correta é a letra D, pois a computação em nuvem permite aumentar a capacidade de armazenamento sem necessidade de investimentos pesados em hardware. As demais opções descrevem desvantagens ou confusões sobre o conceito."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Na URL https://www.exemplo.com.br/contato, o trecho “https” representa:",
+   "options": [
+    "o domínio do site",
+    "o protocolo de comunicação utilizado",
+    "o nome do arquivo acessado",
+    "o endereço IP do servidor",
+    "o nome do usuário"
+   ],
+   "answer": "B",
+   "comment": "O https é o protocolo. O www.exemplo.com.br é o domínio, e /contato é o caminho do recurso no servidor."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual é a principal característica de uma rede Intranet?",
+   "options": [
+    "É uma rede pública e acessível à internet",
+    "É utilizada apenas para comunicação externa",
+    "Acesso restrito a uma organização específica",
+    "Utiliza o protocolo FTP exclusivamente",
+    "Interconecta várias redes de computadores públicas"
+   ],
+   "answer": "C",
+   "comment": "A opção C é a resposta correta, pois a Intranet serve como uma rede interna restrita a membros de uma organização. As outras opções não descrevem corretamente a natureza de uma Intranet."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Na computação em nuvem, o modelo de serviço em que o provedor entrega uma plataforma para desenvolver e executar aplicações, sem que o cliente gerencie a infraestrutura, é o:",
+   "options": [
+    "SaaS",
+    "PaaS",
+    "IaaS",
+    "LAN",
+    "VPN"
+   ],
+   "answer": "B",
+   "comment": "O PaaS (Platform as a Service) entrega a plataforma de desenvolvimento. No SaaS o cliente usa o software pronto, e no IaaS gerencia o sistema operacional."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "A extranet é uma rede que:",
+   "options": [
+    "é aberta a qualquer usuário da internet, sem autenticação",
+    "estende parte da intranet a parceiros, fornecedores ou clientes autorizados, mediante autenticação",
+    "cobre uma cidade inteira",
+    "conecta apenas dispositivos pessoais por Bluetooth",
+    "substitui o uso da internet na empresa"
+   ],
+   "answer": "B",
+   "comment": "A extranet é uma extensão controlada da intranet, com acesso restrito a públicos externos autorizados."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "A conexão Bluetooth entre um smartphone e um fone de ouvido sem fio é um exemplo de rede PAN.",
+   "answer": "C",
+   "comment": "A PAN é a rede de área pessoal, de alcance de poucos metros ao redor de uma pessoa."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Qual é a principal vantagem da virtualização em data centers?",
+   "options": [
+    "Aumento da temperatura",
+    "Redução do custo de hardware",
+    "Aumento do tráfego de rede",
+    "Complexidade na gestão",
+    "Aumento do consumo de energia"
+   ],
+   "answer": "B",
+   "comment": "A virtualização permite que vários ambientes virtuais sejam executados em um único hardware, reduzindo assim os custos com servidores físicos. As outras alternativas são contrárias aos benefícios da virtualização."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "O recurso do navegador que guarda cópias de arquivos de páginas já visitadas, como imagens e scripts, para que elas carreguem mais rápido em futuras visitas é o:",
+   "options": [
+    "cache",
+    "histórico",
+    "firewall",
+    "favoritos",
+    "complemento"
+   ],
+   "answer": "A",
+   "comment": "O cache guarda arquivos temporários para acelerar o carregamento. O histórico apenas registra as páginas visitadas, e os cookies guardam preferências e informações de sessão."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O endereço IP identifica um dispositivo em uma rede e é utilizado para localizá-lo e encaminhar dados até ele.",
+   "answer": "C",
+   "comment": "O IP funciona como o endereço de um dispositivo na rede, e o DNS ajuda a associar nomes a esses endereços."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O protocolo HTTP, por padrão, transmite os dados em texto claro, sem criptografia.",
+   "answer": "C",
+   "comment": "Quem intercepta uma comunicação HTTP consegue ler o conteúdo. O HTTPS acrescenta criptografia por meio do TLS."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "O protocolo responsável por atribuir automaticamente endereços IP aos dispositivos de uma rede é o:",
+   "options": [
+    "DNS",
+    "DHCP",
+    "FTP",
+    "SMTP",
+    "HTTPS"
+   ],
+   "answer": "B",
+   "comment": "O DHCP distribui endereços IP automaticamente. O DNS traduz nomes de domínio em endereços IP."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O modelo TCP/IP é organizado em quatro camadas: acesso à rede, internet, transporte e aplicação.",
+   "answer": "C",
+   "comment": "O TCP/IP condensa as sete camadas do modelo OSI em quatro e é o modelo efetivamente usado na internet."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "O equipamento que interliga redes diferentes e direciona os pacotes entre elas é o:",
+   "options": [
+    "hub",
+    "switch",
+    "roteador",
+    "repetidor",
+    "cabo coaxial"
+   ],
+   "answer": "C",
+   "comment": "O roteador atua na camada de rede e encaminha pacotes entre redes. O switch conecta dispositivos dentro da mesma rede local."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O switch conecta vários dispositivos dentro de uma mesma rede local.",
+   "answer": "C",
+   "comment": "O switch atua na camada de enlace e encaminha os dados ao dispositivo de destino dentro da rede local."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Um endereço IPv4 é formado por:",
+   "options": [
+    "16 bits",
+    "32 bits",
+    "64 bits",
+    "128 bits",
+    "256 bits"
+   ],
+   "answer": "B",
+   "comment": "O IPv4 usa 32 bits, e o IPv6 usa 128 bits."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Os endereços do protocolo IPv6 possuem 128 bits.",
+   "answer": "C",
+   "comment": "O IPv6 foi criado para ampliar a quantidade de endereços disponíveis em relação ao IPv4, que tem 32 bits."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "A topologia de rede mais utilizada nas redes locais modernas, em que os dispositivos se conectam a um equipamento central, é a:",
+   "options": [
+    "barramento",
+    "estrela",
+    "anel",
+    "malha completa",
+    "ponto a ponto"
+   ],
+   "answer": "B",
+   "comment": "Na estrela, o rompimento de um cabo isola apenas um computador, o que facilita a manutenção."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O hub encaminha o sinal apenas para o dispositivo de destino, sem replicá-lo para as demais portas.",
+   "answer": "E",
+   "comment": "O hub replica o sinal para todas as portas, sem inteligência alguma, e opera apenas na camada física."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "A rede de computadores que cobre uma área do tamanho de uma cidade ou de uma região metropolitana é classificada como:",
+   "options": [
+    "PAN",
+    "LAN",
+    "MAN",
+    "WAN",
+    "WLAN"
+   ],
+   "answer": "C",
+   "comment": "A MAN é maior que uma LAN e menor que uma WAN."
+  }
+ ]
+}

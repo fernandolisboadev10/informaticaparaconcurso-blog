@@ -1,0 +1,28 @@
+---
+import '../styles/global.css';
+import { Font } from 'astro:assets';
+import SiteAnalytics from '../components/SiteAnalytics.astro';
+import CookieBanner from '../components/CookieBanner.astro';
+interface Props { title: string; description?: string }
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>{title} · Banco de Questões</title>
+    <Font cssVariable="--f-inter" preload />
+    <Font cssVariable="--f-archivo" />
+    <Font cssVariable="--f-jetbrains-mono" />
+    <Font cssVariable="--f-lexend" />
+    <SiteAnalytics />
+  </head>
+  <body>
+    <header class="container"><a href="https://informaticaparaconcurso.com.br/">← Voltar ao site</a></header>
+    <main id="main-content"><slot /></main>
+    <CookieBanner />
+  </body>
+</html>

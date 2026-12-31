@@ -1,0 +1,501 @@
+{
+ "questions": [
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Google Planilhas (Google Sheets), a função IMPORTRANGE permite importar dados de outra planilha para a planilha atual.",
+   "answer": "C",
+   "comment": "A IMPORTRANGE traz um intervalo de outra planilha do Google Planilhas, desde que o usuário tenha acesso a ela."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual função no Excel retorna o maior valor dentro de um intervalo de células?",
+   "options": [
+    "=MÁXIMO()",
+    "=MÍNIMO()",
+    "=SOMA()",
+    "=TOTAL()",
+    "=VALOR()"
+   ],
+   "answer": "A",
+   "comment": "A função =MÁXIMO() retorna o maior valor de um conjunto de dados. As outras funções servem para outros propósitos, como retornar o menor valor ou somar números."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No PowerPoint, para exibir o modo de exibição de anotações, deve-se selecionar ‘Exibir’ e, em seguida, ‘Mestre das Anotações’.",
+   "answer": "E",
+   "comment": "Para exibir o modo de anotações, deve-se ir em ‘Exibir’ e clicar em ‘Página de Anotações’, não ‘Mestre das Anotações’."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Qual é a função do recurso ‘Mesclar Células’ no Excel?",
+   "options": [
+    "Dividir uma célula em várias partes",
+    "Somar o conteúdo de várias células",
+    "Combinar várias células em uma única célula",
+    "Alterar o tamanho da linha",
+    "Copiar uma célula para outra"
+   ],
+   "answer": "C",
+   "comment": "A alternativa C está correta, uma vez que ‘Mesclar Células’ combina várias células em uma única célula. As outras opções descrevem funções diferentes."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Em apresentações no PowerPoint, qual a função do ‘Mestre de Slides’?",
+   "options": [
+    "Armazenar conteúdos de texto",
+    "Definir a formatação e layout geral dos slides",
+    "Exibir animações de forma automática",
+    "Controlar a transição entre slides",
+    "Gerar gráficos dinâmicos"
+   ],
+   "answer": "B",
+   "comment": "O ‘Mestre de Slides’ é utilizado para definir a formatação e layout dos slides de uma apresentação. As outras opções não descrevem a função do mestre de slides."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No Word, como você pode numeração automática de páginas incluir no rodapé?",
+   "options": [
+    "Inserir -> Número de Página",
+    "Layout -> Páginas",
+    "Design -> Rodapé",
+    "Referências -> Páginas",
+    "Inserir -> Rodapé"
+   ],
+   "answer": "A",
+   "comment": "A opção ‘Inserir -> Número de Página’ permite incluir a numeração no rodapé automaticamente. As outras alternativas não permitem esse comando específico."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Ao inserir a função =PROCV(10;A1:B10;2;FALSO) no Excel, ela busca exatamente o valor 10 na primeira coluna do intervalo.",
+   "answer": "C",
+   "comment": "A função PROCV com o parâmetro FALSO realiza uma busca exata pela primeira coluna do intervalo especificado."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Microsoft Word, o comando que permite alternar a orientação da página entre Retrato e Paisagem está na guia:",
+   "options": [
+    "Página Inicial",
+    "Inserir",
+    "Layout",
+    "Revisão",
+    "Exibir"
+   ],
+   "answer": "C",
+   "comment": "A orientação, as margens e o tamanho do papel ficam na guia Layout. A guia Inserir adiciona elementos como tabelas e imagens."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No Excel, qual é o atalho para inserir uma nova planilha?",
+   "options": [
+    "Ctrl + N",
+    "Shift + F11",
+    "Alt + N",
+    "Ctrl + T",
+    "Shift + Ctrl + P"
+   ],
+   "answer": "B",
+   "comment": "O atalho Shift + F11 cria uma nova planilha dentro da pasta de trabalho do Excel. As outras opções não têm esta função específica."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "No LibreOffice Writer, como você pode adicionar um cabeçalho a um documento?",
+   "options": [
+    "Selecionando a opção ‘Inserir > Cabeçalho e rodapé’",
+    "Clicando com o botão direito do mouse",
+    "Ajustando as margens do documento",
+    "Usando o menu ‘Arquivo’",
+    "Alterando o estilo de parágrafo"
+   ],
+   "answer": "A",
+   "comment": "No LibreOffice Writer, o cabeçalho é adicionado pelo menu Inserir > Cabeçalho e rodapé."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "Para inserir uma quebra de página manual no Word, sem usar o mouse, qual atalho de teclado deve ser utilizado?",
+   "options": [
+    "Shift+Enter",
+    "Ctrl+Shift+Enter",
+    "Alt+Enter",
+    "Enter",
+    "Ctrl+Enter"
+   ],
+   "answer": "E",
+   "comment": "Ctrl+Enter insere uma quebra de página, forçando o texto seguinte a começar em uma nova página. Shift+Enter insere uma quebra de linha (sem novo parágrafo); Enter sozinho cria um novo parágrafo."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No LibreOffice Writer, qual recurso de formatação deve ser aplicado aos títulos para que o índice (sumário) seja gerado automaticamente?",
+   "options": [
+    "Negrito",
+    "Apagar formatação",
+    "Estilo de parágrafo",
+    "Numeração",
+    "Cor do texto"
+   ],
+   "answer": "C",
+   "comment": "Utilizar estilos de parágrafo corretos permite ao usuário criar um índice automático. As outras opções não influenciam a criação de um índice."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "No PowerPoint e no Impress, o recurso de “Transição de Slides” controla:",
+   "options": [
+    "A animação de entrada e saída de elementos dentro de um mesmo slide",
+    "A cor de fundo padrão aplicada a todos os slides da apresentação",
+    "O tempo total de duração da apresentação inteira",
+    "O efeito visual/animação que ocorre na troca entre um slide e o próximo durante a apresentação",
+    "A ordem alfabética dos slides dentro do arquivo"
+   ],
+   "answer": "D",
+   "comment": "Transição de Slides é o efeito aplicado na TROCA entre slides (ex.: dissolver, cortar, empurrar). Já a Animação controla elementos DENTRO de um mesmo slide (ex.: um texto que aparece aos poucos)."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Qual é o formato padrão de arquivo do LibreOffice Impress para apresentações?",
+   "options": [
+    ".docx",
+    ".pptx",
+    ".odp",
+    ".odt",
+    ".xls"
+   ],
+   "answer": "C",
+   "comment": "O formato padrão do LibreOffice Impress é ‘.odp’. Os outros formatos pertencem a outros aplicativos, como o MS Word e Excel."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No PowerPoint, a transição Desvanecer suaviza a passagem de um slide para o slide seguinte.",
+   "answer": "C",
+   "comment": "A transição é o efeito aplicado na troca entre slides, e o Desvanecer faz essa troca de forma gradual."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Excel em português, a fórmula =SOMASE(A1:A10;\">5\";B1:B10) soma os valores do intervalo B1:B10 que correspondem, na mesma linha, a valores maiores que 5 no intervalo A1:A10.",
+   "answer": "C",
+   "comment": "A SOMASE soma apenas os valores que atendem a um critério. Aqui, o critério é testado em A1:A10 e a soma é feita em B1:B10."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No PowerPoint, qual é a função principal dos ‘Notas do Apresentador’?",
+   "options": [
+    "Exibir slide secundário durante a apresentação",
+    "Registrar feedback do público",
+    "Adicionar conteúdo extra para apresentação",
+    "Ajudar o apresentador com dicas específicas",
+    "Facilitar a criação de gráficos"
+   ],
+   "answer": "D",
+   "comment": "As Notas do Apresentador servem para ajudar durante a apresentação, proporcionando informações adicionais que não aparecem para o público. As demais opções não refletem a verdadeira função das notas."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Em um documento do Microsoft Word, qual é a função da ferramenta ‘Espaçamento de Parágrafo’?",
+   "options": [
+    "Aumenta o espaço entre linhas dentro de um parágrafo.",
+    "Aumenta o espaço entre os parágrafos do texto.",
+    "Adiciona bordas ao parágrafo selecionado.",
+    "Altera o tamanho da fonte do parágrafo selecionado.",
+    "Ajusta o recuo do texto na margem do documento."
+   ],
+   "answer": "B",
+   "comment": "A opção B está correta, pois a ferramenta ‘Espaçamento de Parágrafo’ define o espaço entre dois parágrafos. As outras opções falham em descrever corretamente essa função, pois não se referem especificamente ao espaçamento entre parágrafos."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No LibreOffice Impress, qual é a função de adicionar uma animação a um objeto?",
+   "options": [
+    "Criar um novo slide",
+    "Dar ênfase ou destaque ao objeto",
+    "Salvar a apresentação",
+    "Alterar a cor do objeto",
+    "Copiar o objeto para outro slide"
+   ],
+   "answer": "B",
+   "comment": "Adicionar uma animação a um objeto serve para destacar ou dar ênfase a ele durante a apresentação. As outras funções não têm relação direta com animações."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Microsoft PowerPoint, a guia que contém o comando para inserir um vídeo em um slide é:",
+   "options": [
+    "Página Inicial",
+    "Inserir",
+    "Design",
+    "Transições",
+    "Exibição"
+   ],
+   "answer": "B",
+   "comment": "A guia Inserir reúne os comandos para adicionar tabelas, imagens, vídeos, áudio e outros elementos ao slide."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Qual a função do recurso ‘Filtro’ no Microsoft Excel?",
+   "options": [
+    "Oculta dados não selecionados temporariamente",
+    "Aplica formatação específica nas células",
+    "Ordena automaticamente os dados",
+    "Cria gráficos dinâmicos com as informações",
+    "Faz a impressão apenas de linhas selecionadas"
+   ],
+   "answer": "A",
+   "comment": "A função correta do recurso ‘Filtro’ é ocultar dados que não atendem aos critérios selecionados. As outras opções não estão ligadas à função correta do filtro."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Qual recurso do PowerPoint permite adicionar transições entre os slides de uma apresentação?",
+   "options": [
+    "Temas",
+    "Animações",
+    "Slides Mestre",
+    "Transições",
+    "Design"
+   ],
+   "answer": "D",
+   "comment": "O recurso ‘Transições’ no PowerPoint é especificamente destinado a mudar a forma como um slide aparece ou desaparece. As outras opções estão relacionadas a diferentes aspectos do design da apresentação."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Na criação de uma apresentação no PowerPoint, como você pode adicionar uma nova seção a uma apresentação existente?",
+   "options": [
+    "Clicando com o botão direito no painel de slides e escolhendo ‘Nova seção’",
+    "Selecionando ‘Inserir’ e depois ‘Seção’",
+    "Arrastando um slide para a posição de seção",
+    "Clicando em ‘Design’ e escolhendo ‘Adicionar Seção’",
+    "Esse recurso não é disponível no PowerPoint"
+   ],
+   "answer": "A",
+   "comment": "Clicar com o botão direito no painel de slides e selecionar ‘Nova seção’ permite que você inicie uma seção em sua apresentação. As outras opções não são válidas."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Qual é a função da tecla F12 em um documento do Word?",
+   "options": [
+    "Salvar como",
+    "Abrir o arquivo atual",
+    "Inserir uma tabela",
+    "Imprimir o documento",
+    "Fechar o Word"
+   ],
+   "answer": "A",
+   "comment": "A alternativa A está correta, pois a tecla F12 no Word abre a janela ‘Salvar Como’. As outras opções correspondem a ações diferentes ou não têm relação com a tecla F12."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Na planilha do Excel, qual a diferença entre ‘SOMA’ e ‘SOMASE’?",
+   "options": [
+    "SOMA é usada para somar somente inteiros, enquanto SOMASE pode somar qualquer tipo",
+    "SOMA soma um intervalo, enquanto SOMASE soma baseado em critérios especificados",
+    "Ambas funcionam da mesma forma",
+    "SOMA pode incluir referências externas, enquanto SOMASE não",
+    "SOMA é mais rápida que SOMASE"
+   ],
+   "answer": "B",
+   "comment": "A ‘SOMA’ soma intervalos sem critérios, enquanto ‘SOMASE’ inclui critérios para a soma, tornando sua função mais específica."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Para criar um gráfico no Excel, qual é o primeiro passo a ser realizado?",
+   "options": [
+    "Selecionar os dados a serem representados",
+    "Escolher o tipo de gráfico desejado",
+    "Clicar com o botão direito na planilha",
+    "Salvar a planilha",
+    "Inserir uma nova aba"
+   ],
+   "answer": "A",
+   "comment": "O primeiro passo para criar um gráfico é selecionar os dados. As outras opções vêm em etapas posteriores."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No PowerPoint, qual das seguintes opções não é um formato suportado de vídeo para inserção em uma apresentação?",
+   "options": [
+    "MP4",
+    "AVI",
+    "WMV",
+    "MOV",
+    "TXT"
+   ],
+   "answer": "E",
+   "comment": "TXT é um formato de texto e não de vídeo. Os outros formatos são todos suportados pelo PowerPoint."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No Microsoft Word, qual das seguintes opções é a mais apropriada para aplicar um estilo predefinido a um bloco de texto já digitado?",
+   "options": [
+    "Clique na guia ‘Início’ e selecione um estilo no grupo ‘Estilos’.",
+    "Utilize o atalho Ctrl + P para aplicar o estilo.",
+    "Copie o texto e cole no documento com formatação.",
+    "Selecione o texto e altere a fonte diretamente na barra de ferramentas.",
+    "Aplique um novo estilo através do menu ‘Arquivo’."
+   ],
+   "answer": "A",
+   "comment": "A resposta correta é a alternativa A, pois para aplicar um estilo predefinido, devemos acessar a guia ‘Início’ e escolher um estilo do grupo ‘Estilos’. As outras opções não se referem diretamente à aplicação de estilos predefinidos, tornando-as incorretas."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No Excel, o que acontece quando você utiliza a função PROCV?",
+   "options": [
+    "Copia células entre planilhas",
+    "Cria gráficos automaticamente",
+    "Busca um valor em uma coluna e retorna um valor em outra coluna",
+    "Soma valores de uma coluna",
+    "Aplica formatação de células"
+   ],
+   "answer": "C",
+   "comment": "A função PROCV busca um valor em uma coluna e retorna um valor correspondente em outra coluna. As outras opções não representam a funcionalidade do PROCV."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No Microsoft Excel, a guia que contém os comandos Classificar e Filtrar é a:",
+   "options": [
+    "Página Inicial",
+    "Inserir",
+    "Dados",
+    "Exibir",
+    "Layout da Página"
+   ],
+   "answer": "C",
+   "comment": "A guia Dados reúne os recursos de classificação, filtro, validação e importação de dados. O botão Classificar e Filtrar também aparece na guia Página Inicial."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Microsoft Word, o atalho Ctrl + Z desfaz a última ação realizada no documento.",
+   "answer": "C",
+   "comment": "O Ctrl + Z desfaz a última ação, e o Ctrl + Y a refaz ou repete."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No Microsoft Excel, a função que calcula a média aritmética de um intervalo de células é:",
+   "options": [
+    "SOMA",
+    "MÉDIA",
+    "MÁXIMO",
+    "CONT.SE",
+    "PROCV"
+   ],
+   "answer": "B",
+   "comment": "A função MÉDIA soma os valores e divide pela quantidade de células. A SOMA apenas soma."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Excel, uma referência escrita como $A$1 é absoluta e não se altera quando a fórmula é copiada para outras células.",
+   "answer": "C",
+   "comment": "O cifrão trava a coluna e a linha. Sem cifrão, a referência é relativa e se ajusta à nova posição."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Excel, toda fórmula deve ser iniciada com o sinal de:",
+   "options": [
+    "# (jogo da velha)",
+    "= (igual)",
+    "@ (arroba)",
+    "& (e comercial)",
+    "% (porcentagem)"
+   ],
+   "answer": "B",
+   "comment": "O Excel reconhece uma entrada como fórmula quando ela começa com o sinal de igual (também aceita + e -)."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "No Microsoft PowerPoint, a tecla F5 é utilizada para:",
+   "options": [
+    "inserir um novo slide",
+    "iniciar a apresentação a partir do primeiro slide",
+    "salvar a apresentação",
+    "iniciar a apresentação a partir do slide atual",
+    "abrir o slide mestre"
+   ],
+   "answer": "B",
+   "comment": "O F5 inicia do primeiro slide, e o Shift + F5 inicia a partir do slide atual."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Excel, a formatação condicional altera a aparência de uma célula conforme regras definidas, sem modificar o valor nela contido.",
+   "answer": "C",
+   "comment": "A formatação condicional muda cores, ícones e destaques, mas o conteúdo da célula continua o mesmo."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No Excel, a mensagem de erro #DIV/0! indica que:",
+   "options": [
+    "o nome da função foi digitado errado",
+    "a fórmula tenta dividir um valor por zero",
+    "a referência de célula é inválida",
+    "o valor não está disponível",
+    "a coluna é estreita demais"
+   ],
+   "answer": "B",
+   "comment": "O #DIV/0! aparece quando há uma divisão por zero ou por uma célula vazia."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No LibreOffice Calc, o formato padrão de gravação das planilhas é o .ods.",
+   "answer": "C",
+   "comment": "O Calc usa o OpenDocument Spreadsheet (.ods). O Writer usa o .odt e o Impress usa o .odp."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No Microsoft Word, o recurso Controle de Alterações serve para:",
+   "options": [
+    "proteger o documento com senha",
+    "registrar inserções, exclusões e edições feitas por diferentes revisores",
+    "aumentar o tamanho da fonte",
+    "converter o texto em tabela",
+    "inserir uma imagem de fundo"
+   ],
+   "answer": "B",
+   "comment": "O Controle de Alterações facilita a revisão colaborativa, e cada alteração pode ser aceita ou rejeitada."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No Word, a extensão padrão dos documentos de texto das versões mais recentes é:",
+   "options": [
+    ".doc",
+    ".docx",
+    ".odt",
+    ".pdf",
+    ".rtf"
+   ],
+   "answer": "B",
+   "comment": "O .docx é o formato moderno do Word. O .doc é o formato antigo e o .odt é o do Writer, do LibreOffice."
+  }
+ ]
+}

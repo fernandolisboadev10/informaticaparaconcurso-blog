@@ -1,0 +1,512 @@
+/* Tema padrão: escuro (design "Informática para Concurso"). O claro fica disponível pelo botão do cabeçalho
+   (data-theme="light"). */
+:root {
+  color-scheme: dark;
+  --bg: #0b0e14;
+  --surface: #121826;
+  --surface-2: #1b2438;
+  --ink-strong: #ffffff;
+  --ink-deep: #06080d;
+  --ink: #d5dcec;
+  --ink-soft: #a9b4c9;
+  --line: #243049;
+  --line-strong: #2f3d5c;
+  --line-hover: #4a5d8a;
+
+  --violet: #a5b4fc;
+  --violet-soft: #a5b4fc;
+  --violet-deep: #7c8cff;
+
+  --rose: #60a5fa;
+  --rose-soft: #93c5fd;
+
+  --teal: #2dd4bf;
+  --teal-soft: #5eead4;
+
+  /* Botão principal (CTA) */
+  --cta: #2dd4bf;
+  --cta-ink: #04201d;
+
+  --ok: #34d399;
+  --bad: #fb923c;
+
+  --gradient: linear-gradient(135deg, var(--rose-soft), var(--rose));
+
+  --font-display: var(--f-archivo, Arial, sans-serif);
+  --font-body: var(--f-inter, Arial, sans-serif);
+  --font-mono: var(--f-jetbrains-mono, ui-monospace, monospace);
+  --font-read: var(--f-lexend, var(--font-body)), var(--font-body);
+  --link: #a5b4fc;
+  --link-line: rgba(165, 180, 252, 0.22);
+  --code-bg: #1b2438;
+  --code-ink: #ffda44;
+
+  /* Selo "N questões" */
+  --chip-bg: rgba(255, 218, 68, 0.12);
+  --chip-line: rgba(255, 218, 68, 0.28);
+  --chip-ink: #ffda44;
+
+  /* "Cai na prova" highlighter: same solid yellow and dark text in both themes. */
+  --marker: #ffda44;
+  --marker-ink: #1a1a00;
+
+  --measure: 68ch;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f8ff;
+  --surface: #ffffff;
+  --surface-2: #e6eeff;
+  --ink-strong: #101a3d;
+  --ink-deep: #0b1230;
+  --ink: #1c2747;
+  --ink-soft: #5a6788;
+  --line: #d9e4fa;
+  --line-strong: #c3d1f0;
+  --line-hover: #8aa0d8;
+
+  --violet: #2a14b4;
+  --violet-soft: #a5b4fc;
+  --violet-deep: #1b0d82;
+
+  --rose: #2563eb;
+  --rose-soft: #60a5fa;
+
+  --teal: #0d9488;
+  --teal-soft: #5eead4;
+
+  --cta: #0d9488;
+  --cta-ink: #ffffff;
+
+  --ok: #15803d;
+  --bad: #c2410c;
+
+  --link: #0a6bd0;
+  --link-line: rgba(11, 111, 204, 0.13);
+  --code-bg: #e6eeff;
+  --code-ink: #1a2f8f;
+
+  --chip-bg: #ffda44;
+  --chip-line: transparent;
+  --chip-ink: #1a1a00;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--ink-strong);
+  line-height: 1.15;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding-inline: 24px;
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose p, .prose ul, .prose ol {
+  font-family: var(--font-read);
+  color: var(--ink);
+  font-size: 1.15rem;
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.prose li {
+  font-family: var(--font-read);
+}
+
+.prose strong, .prose b {
+  font-weight: 600;
+  color: var(--ink-strong);
+}
+
+.prose a {
+  overflow-wrap: anywhere;
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-color: var(--link-line);
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+.prose a:hover {
+  color: var(--ink-strong);
+  text-decoration-color: currentColor;
+}
+
+/* Destaque amarelo "Cai na prova": mesmo efeito do link, em amarelo */
+.prose .cai-prova {
+  --cai-line: #ffda44;
+  background-image: linear-gradient(var(--cai-line), var(--cai-line));
+  background-repeat: no-repeat;
+  background-position: 0 92%;
+  background-size: 100% 0.5em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 0.2s ease;
+}
+
+.prose .cai-prova:hover {
+  background-size: 100% 100%;
+}
+
+:root:not([data-theme='light']) .prose .cai-prova {
+  --cai-line: rgba(255, 218, 68, 0.45);
+}
+
+:root:not([data-theme='light']) .prose .cai-prova {
+  --cai-line: rgba(255, 218, 68, 0.45);
+}
+
+/* Variante <span class="cai-prova lima">: amarelo vivo, igual nos dois temas (usada nos blocos do simulado Cebraspe) */
+.prose .cai-prova.lima,
+:root:not([data-theme='light']) .prose .cai-prova.lima {
+  --cai-line: #ffda44;
+  background-size: 100% 0.42em;
+}
+
+/* Comando destacado: tira o fundo do code para o marca-texto amarelo aparecer */
+.prose .cai-prova code {
+  background: transparent;
+  padding: 0 2px;
+}
+
+/* Chamada discreta no fim de um artigo: <aside class="post-cta"> com título e um link no texto */
+.prose .post-cta {
+  margin: 32px 0 8px;
+  padding: 14px 18px;
+  border: 1px solid var(--line-strong);
+  border-left: 3px solid var(--cta);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.prose .post-cta .post-cta-title {
+  margin: 0 0 4px;
+  color: var(--ink-strong);
+  font-weight: 600;
+}
+
+.prose .post-cta .post-cta-text {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.95em;
+}
+
+.prose .post-cta--banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 24px 0 32px;
+  padding: 20px 22px;
+  border: 1px solid #d7e2d9;
+  border-left: 3px solid #476d57;
+  border-radius: 12px;
+  background: #f1f5f0;
+}
+
+.prose .post-cta--banner .post-cta-title {
+  color: #25382d;
+  font-size: 1.06rem;
+}
+
+.prose .post-cta--banner .post-cta-text {
+  color: #58645b;
+}
+
+.prose .post-cta--banner .post-cta-button {
+  flex: 0 0 auto;
+  padding: 12px 18px;
+  border-radius: 9px;
+  background: #476d57;
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.prose .post-cta--banner .post-cta-button:hover {
+  background: #355442;
+}
+
+.prose .post-cta--banner .post-cta-button:focus-visible {
+  outline: 3px solid #294233;
+  outline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .prose .post-cta--banner {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 14px;
+  }
+}
+
+.prose h2 {
+  margin-top: 67px;
+  margin-bottom: 17px;
+  font-size: clamp(1.5rem, 2.4vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+/* Keep anchored headings clear of the sticky site header. */
+.prose h2,
+.prose h3 {
+  scroll-margin-top: 88px;
+}
+
+.prose h3 {
+  margin-top: 2em;
+  font-size: 1.25rem;
+  color: var(--ink-strong);
+}
+
+.prose img {
+  height: auto;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  margin: 32px 0;
+}
+
+.prose table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin: 32px 0;
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.prose th,
+.prose td {
+  padding: 12px 14px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  color: var(--ink);
+  font-size: inherit;
+}
+
+.prose th {
+  background: transparent;
+  border-bottom-color: var(--line-strong);
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.prose table {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--bg);
+}
+
+.prose pre {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  padding: 20px 24px;
+  border-radius: 12px;
+  line-height: 1.9;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  background: var(--code-bg);
+  color: var(--code-ink);
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+.prose pre code {
+  color: inherit;
+  background: none;
+  padding: 0;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 12px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button-primary {
+  background: var(--gradient);
+  color: #ffffff;
+}
+
+.button-primary:hover {
+  opacity: 0.92;
+}
+
+.button-ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-strong);
+}
+
+.button-ghost:hover {
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--violet);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--ink-strong);
+  font-weight: 600;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* Copy buttons inside article text and tables (the prompt-card variant keeps its own dark style). */
+.prose .copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 6px 14px;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  color: #ffffff;
+  background: var(--violet-deep);
+  border: 1px solid var(--violet-deep);
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+}
+
+.prose .copy-btn:hover {
+  background: var(--violet);
+  border-color: var(--violet);
+}
+
+.prose .copy-btn:active {
+  transform: translateY(1px);
+}
+
+.prose .copy-btn:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+}
+
+.prose .copy-btn.copied {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #04211d;
+}
+
+.prose .copy-btn.copy-error {
+  background: var(--rose);
+  border-color: var(--rose);
+  color: #ffffff;
+}
+
+:root:not([data-theme='light']) .prose .copy-btn {
+  color: #0b1230;
+  background: var(--violet);
+  border-color: var(--violet);
+}
+
+:root:not([data-theme='light']) .prose .copy-btn:hover {
+  background: var(--violet-soft);
+  border-color: var(--violet-soft);
+}
+
+:root:not([data-theme='light']) .prose .copy-btn {
+  color: #0b1230;
+  background: var(--violet);
+  border-color: var(--violet);
+}
+
+:root:not([data-theme='light']) .prose .copy-btn:hover {
+  background: var(--violet-soft);
+  border-color: var(--violet-soft);
+}
+
+.prose p > .copy-btn {
+  margin: 8px 0;
+}

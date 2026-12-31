@@ -1,0 +1,656 @@
+{
+  "title": "Simulado de Microsoft Office: 50 questões interativas",
+  "mode": "live",
+  "questions": [
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Um manual tem capítulos e subtítulos. Qual procedimento permite gerar um sumário automático com a hierarquia desses títulos?",
+      "options": [
+        "Aplicar negrito aos títulos e itálico aos subtítulos.",
+        "Aplicar os estilos Título 1 e Título 2 aos trechos correspondentes.",
+        "Inserir os nomes dos capítulos no cabeçalho.",
+        "Aplicar recuo de primeira linha aos títulos dos capítulos."
+      ],
+      "answer": "B",
+      "comment": "Os estilos de título fornecem os níveis que o Word usa para montar o sumário automático."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "A página 4 de um relatório deve ficar em paisagem. As páginas anteriores e posteriores devem continuar em retrato. Qual é o procedimento adequado?",
+      "options": [
+        "Inserir uma quebra de página antes da página 4 e aplicar paisagem ao documento inteiro.",
+        "Alterar as margens apenas da página 4.",
+        "Inserir uma quebra de linha antes do título da página 4.",
+        "Isolar a página 4 com quebras de seção e aplicar a orientação à sua seção."
+      ],
+      "answer": "D",
+      "comment": "Cada seção pode ter configuração de página própria. A página em paisagem precisa ficar em uma seção separada das páginas em retrato."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Um revisor precisa registrar cada inclusão e exclusão de texto para que o autor decida se aceita as edições. Qual recurso deve ativar?",
+      "options": [
+        "Controlar Alterações.",
+        "Localizar e Substituir.",
+        "Painel de Navegação.",
+        "Referência Cruzada."
+      ],
+      "answer": "A",
+      "comment": "Controlar Alterações registra as edições e permite que o autor as aceite ou rejeite na revisão."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Um órgão precisa criar 80 ofícios com o mesmo texto e nomes retirados de uma planilha. Qual recurso automatiza a tarefa?",
+      "options": [
+        "Controlar Alterações.",
+        "AutoCorreção.",
+        "Mala direta.",
+        "Comparar Documentos."
+      ],
+      "answer": "C",
+      "comment": "O documento principal fornece o texto fixo. A lista de dados preenche os campos variáveis de cada ofício."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Qual configuração desloca apenas a primeira linha de cada parágrafo para a direita em relação às demais?",
+      "options": [
+        "Recuo à esquerda.",
+        "Recuo de primeira linha.",
+        "Recuo deslocado.",
+        "Espaçamento antes do parágrafo."
+      ],
+      "answer": "B",
+      "comment": "O recuo de primeira linha movimenta somente o início do parágrafo. O recuo à esquerda desloca o bloco e o recuo deslocado afeta as linhas seguintes à primeira."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Um editor precisa trocar todas as ocorrências idênticas de “Setor de Compras” por “Coordenação de Compras”. Qual opção realiza a troca em uma única ação depois de preencher os campos da busca?",
+      "options": [
+        "Localizar Próxima.",
+        "Selecionar Tudo.",
+        "Substituir Tudo.",
+        "Alterar Estilos."
+      ],
+      "answer": "C",
+      "comment": "Substituir Tudo executa a troca em todas as correspondências alcançadas pelos critérios da busca."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Você quer iniciar um capítulo no topo da próxima página, mantendo as configurações da seção atual. Qual recurso atende diretamente ao objetivo?",
+      "options": [
+        "Quebra de página.",
+        "Quebra de linha manual.",
+        "Quebra de seção contínua.",
+        "Quebra de coluna."
+      ],
+      "answer": "A",
+      "comment": "A quebra de página inicia o conteúdo seguinte em outra página e mantém a mesma seção."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Um relatório precisa exibir o número correspondente a cada página no rodapé. Como inserir a numeração automaticamente?",
+      "options": [
+        "Digitar o algarismo 1 no rodapé padrão.",
+        "Inserir o campo Número de Palavras no rodapé.",
+        "Criar uma nota de rodapé em cada página.",
+        "Inserir o recurso Número de Página no rodapé."
+      ],
+      "answer": "D",
+      "comment": "O número de página é um campo que exibe o valor correspondente a cada página. Um algarismo digitado fica como texto."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Qual extensão representa o formato padrão de documento moderno do Word, sem macros?",
+      "options": [
+        ".docm.",
+        ".docx.",
+        ".dotx.",
+        ".xlsx."
+      ],
+      "answer": "B",
+      "comment": ".docx é o formato padrão de documento. .docm permite macros, .dotx é um formato de modelo e .xlsx pertence ao Excel."
+    },
+    {
+      "module": "Word",
+      "type": "mc",
+      "text": "Depois de incluir um novo subtítulo com estilo Título 2 e de alterar o texto de um título existente, como refletir ambas as mudanças no sumário automático?",
+      "options": [
+        "Atualizar o sumário inteiro.",
+        "Atualizar apenas os números de página.",
+        "Atualizar o cabeçalho da seção.",
+        "Alterar o zoom e reabrir o sumário."
+      ],
+      "answer": "A",
+      "comment": "A atualização integral incorpora títulos novos e revisados, além de recalcular os números de página."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A célula C2 contém =B2*$F$1. Qual fórmula aparece em C4 ao copiar C2 para C4?",
+      "options": [
+        "=B4*$F$3.",
+        "=B2*$F$1.",
+        "=B4*$F$1.",
+        "=D4*$F$1."
+      ],
+      "answer": "C",
+      "comment": "A cópia desce duas linhas. B2 passa a B4, enquanto $F$1 mantém coluna e linha fixas."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A célula C3 contém =$A3*B$2. Qual fórmula aparece em D4 depois da cópia?",
+      "options": [
+        "=$B4*C$3.",
+        "=$A3*B$2.",
+        "=$A4*B$3.",
+        "=$A4*C$2."
+      ],
+      "answer": "D",
+      "comment": "A cópia avança uma coluna e uma linha. Em $A3, apenas a linha muda. Em B$2, apenas a coluna muda."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A2:A6 contém os números 4, 6, 7, 9 e 10, nessa ordem. Qual é o resultado de =CONT.SE(A2:A6;\">=7\")?",
+      "options": [
+        "2.",
+        "3.",
+        "4.",
+        "26."
+      ],
+      "answer": "B",
+      "comment": "Os valores 7, 9 e 10 atendem ao critério. CONT.SE conta as ocorrências. A soma desses valores seria 26."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A2:A4 contém Norte, Sul e Norte. B2:B4 contém 120, 90 e 80, respectivamente. Qual fórmula retorna 200?",
+      "options": [
+        "=SOMASE(A2:A4;\"Norte\";B2:B4).",
+        "=SOMA(B2:B4).",
+        "=CONT.SE(A2:A4;\"Norte\").",
+        "=SOMASE(A2:A4;\"Sul\";B2:B4)."
+      ],
+      "answer": "A",
+      "comment": "SOMASE procura Norte na coluna A e soma os valores correspondentes da coluna B, 120 e 80."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A2 contém a nota 7 e B2 contém 75% de frequência. Qual fórmula retorna “Aprovado” somente quando as duas exigências são atendidas, nota mínima 7 e frequência mínima 75%?",
+      "options": [
+        "=SE(OU(A2>=7;B2>=75%);\"Aprovado\";\"Reprovado\").",
+        "=SE(E(A2>=7;B2>=75%);\"Aprovado\";\"Reprovado\").",
+        "=SE(E(A2>7;B2>75%);\"Aprovado\";\"Reprovado\").",
+        "=SE(E(A2>=7;B2>=75%);\"Reprovado\";\"Aprovado\")."
+      ],
+      "answer": "B",
+      "comment": "E exige que as duas comparações sejam verdadeiras. O operador >= inclui os limites informados."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "O cadastro precisa mostrar apenas os registros com situação “Pendente”, mantendo os demais na planilha. Qual recurso usar?",
+      "options": [
+        "Classificação em ordem crescente.",
+        "Remover Duplicatas.",
+        "Formatação Condicional.",
+        "Filtro."
+      ],
+      "answer": "D",
+      "comment": "O filtro oculta temporariamente as linhas que não atendem ao critério e preserva os registros na planilha."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "Uma coluna deve aceitar, na digitação direta, apenas números inteiros entre 1 e 12. Qual recurso deve ser configurado com o alerta de erro do tipo Parar?",
+      "options": [
+        "Congelar Painéis.",
+        "Classificar.",
+        "Validação de Dados.",
+        "Formatação Condicional."
+      ],
+      "answer": "C",
+      "comment": "A validação define o tipo e o intervalo permitido. O alerta Parar bloqueia a confirmação de uma entrada digitada fora da regra."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A fórmula =PROCV(E2;A2:C10;3;FALSO) procura o valor de E2 em que coluna do intervalo e devolve um valor de qual coluna?",
+      "options": [
+        "Procura em A e devolve de C.",
+        "Procura em A e devolve de B.",
+        "Procura em C e devolve de A.",
+        "Procura em E e devolve de C."
+      ],
+      "answer": "A",
+      "comment": "PROCV busca na primeira coluna do intervalo A:C. O índice 3 devolve C, e FALSO exige correspondência exata."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "Qual é o resultado de =2+3*4^2?",
+      "options": [
+        "80.",
+        "50.",
+        "400.",
+        "4000."
+      ],
+      "answer": "B",
+      "comment": "O Excel resolve a potência primeiro, a multiplicação em seguida e a adição por último. O cálculo é 2 + 3 × 16."
+    },
+    {
+      "module": "Excel",
+      "type": "mc",
+      "text": "A2 contém um número, B2 contém o número zero e a fórmula =A2/B2 está em C2. Qual erro o Excel exibe em C2?",
+      "options": [
+        "#REF!.",
+        "#N/D.",
+        "#NOME?.",
+        "#DIV/0!."
+      ],
+      "answer": "D",
+      "comment": "O denominador é zero. O Excel sinaliza essa divisão com #DIV/0!."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Um título precisa aparecer no slide somente após um clique do apresentador. Qual recurso atende ao objetivo?",
+      "options": [
+        "Animação de entrada com início ao clicar.",
+        "Transição configurada ao clique do mouse.",
+        "Alteração do tema do slide.",
+        "Mudança do slide para o layout em branco."
+      ],
+      "answer": "A",
+      "comment": "A animação de entrada atua sobre o título. A transição atua quando a apresentação passa para outro slide."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Uma apresentação precisa usar o mesmo brasão em vários slides vinculados ao mesmo conjunto de layouts. Onde aplicar a mudança de forma centralizada?",
+      "options": [
+        "No Painel de Animação.",
+        "No Modo de Exibição do Apresentador.",
+        "No Slide Mestre ou nos layouts associados.",
+        "Na Classificação de Slides."
+      ],
+      "answer": "C",
+      "comment": "O Slide Mestre e seus layouts permitem gerenciar elementos compartilhados pelos slides que os usam."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Qual recurso determina a disposição dos espaços reservados para título e conteúdo em um slide?",
+      "options": [
+        "Duração da transição.",
+        "Intervalo da apresentação.",
+        "Painel de Animação.",
+        "Layout do slide."
+      ],
+      "answer": "D",
+      "comment": "O layout define onde ficam os espaços reservados e quais tipos de conteúdo podem receber."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "No PowerPoint de desktop para Windows, qual atalho inicia a apresentação no slide atual?",
+      "options": [
+        "F5.",
+        "Shift + F5.",
+        "Ctrl + M.",
+        "Ctrl + S."
+      ],
+      "answer": "B",
+      "comment": "Shift + F5 começa no slide atual. F5 inicia no primeiro slide."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Uma palestrante precisa consultar as próprias anotações em uma tela enquanto o projetor exibe os slides ao público. Qual recurso usar com as telas configuradas?",
+      "options": [
+        "Modo de Exibição de Leitura.",
+        "Classificação de Slides.",
+        "Slide Mestre.",
+        "Modo de Exibição do Apresentador."
+      ],
+      "answer": "D",
+      "comment": "O Modo de Exibição do Apresentador oferece anotações e controles no monitor da palestrante enquanto o público vê a apresentação."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Em uma demonstração, a animação B deve começar automaticamente assim que a animação A terminar. Que opção de início deve ser aplicada a B?",
+      "options": [
+        "Após o anterior.",
+        "Com o anterior.",
+        "Ao clicar.",
+        "Ao passar o mouse sobre o slide."
+      ],
+      "answer": "A",
+      "comment": "Após o anterior inicia B quando A termina. Com o anterior inicia B junto do efeito anterior."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Qual versão do arquivo abre diretamente em modo de apresentação quando iniciada pelo Explorador de Arquivos, em uma instalação compatível?",
+      "options": [
+        ".pptx.",
+        ".ppsx.",
+        ".potx.",
+        ".docx."
+      ],
+      "answer": "B",
+      "comment": ".ppsx é o formato de apresentação de slides. .pptx é o formato normal de apresentação editável e .potx é um formato de modelo."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Qual modo de exibição oferece uma visão em miniaturas adequada para reorganizar vários slides?",
+      "options": [
+        "Modo de Exibição do Apresentador.",
+        "Slide Mestre.",
+        "Classificação de Slides.",
+        "Apresentação de Slides."
+      ],
+      "answer": "C",
+      "comment": "A Classificação de Slides facilita visualizar a sequência e mover slides pela apresentação."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Uma apresentação precisa adotar um conjunto coordenado de fontes, cores e efeitos visuais. Qual recurso aplicar?",
+      "options": [
+        "Layout.",
+        "Transição.",
+        "Seção.",
+        "Tema."
+      ],
+      "answer": "D",
+      "comment": "O tema reúne escolhas visuais que dão unidade à apresentação. O layout organiza espaços e elementos em um slide."
+    },
+    {
+      "module": "PowerPoint",
+      "type": "mc",
+      "text": "Qual recurso permite reordenar os efeitos aplicados a diferentes objetos dentro de um mesmo slide?",
+      "options": [
+        "Painel de Animação.",
+        "Classificação de Slides.",
+        "Guia Transições.",
+        "Modo de Exibição do Apresentador."
+      ],
+      "answer": "A",
+      "comment": "O Painel de Animação lista os efeitos do slide e permite controlar sua ordem e seus tempos."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Uma mensagem deve chegar a 40 pessoas sem expor os endereços dessas 40 pessoas umas às outras. Em que campo inserir a lista?",
+      "options": [
+        "Cc.",
+        "Para.",
+        "Assunto.",
+        "Cco."
+      ],
+      "answer": "D",
+      "comment": "Cco envia uma cópia e oculta os destinatários inseridos nesse campo para os demais."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "O usuário recebeu uma mensagem de Ana com Bruno em Cc. Ele quer enviar uma resposta a Ana e Bruno usando um único comando de resposta. Qual deve escolher?",
+      "options": [
+        "Responder.",
+        "Arquivar.",
+        "Responder a Todos.",
+        "Sinalizar."
+      ],
+      "answer": "C",
+      "comment": "Responder a Todos inclui o remetente e os demais destinatários visíveis. Nesse caso, Ana e Bruno."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Como mover automaticamente para a pasta Protocolos os novos e-mails enviados por um endereço específico?",
+      "options": [
+        "Marcar uma mensagem com sinalizador de acompanhamento.",
+        "Criar uma regra com o remetente como condição e mover para Protocolos como ação.",
+        "Criar um compromisso recorrente no calendário.",
+        "Ordenar a caixa de entrada por remetente."
+      ],
+      "answer": "B",
+      "comment": "A regra verifica a condição e executa a ação nas mensagens correspondentes."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Que ação ajuda a lembrar que uma mensagem recebida ainda precisa de acompanhamento?",
+      "options": [
+        "Sinalizar a mensagem para acompanhamento.",
+        "Mover a mensagem para Rascunhos.",
+        "Alterar o assunto da conversa recebida.",
+        "Adicionar o endereço em Cco."
+      ],
+      "answer": "A",
+      "comment": "O sinalizador marca a mensagem para acompanhamento e pode ajudar a localizá-la entre as pendências."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Uma servidora precisa registrar no próprio calendário um horário reservado para estudo, sem convidar colegas. Que tipo de item é suficiente?",
+      "options": [
+        "Uma reunião com convite enviado a todos.",
+        "Um compromisso pessoal no calendário.",
+        "Uma regra de caixa de entrada.",
+        "Uma categoria de e-mail sem evento associado."
+      ],
+      "answer": "B",
+      "comment": "O compromisso ocupa um horário no calendário da servidora e dispensa o envio de convites."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Um chefe precisa que os participantes recebam um convite e possam aceitar ou recusar o horário. Qual ação atende ao objetivo?",
+      "options": [
+        "Criar um compromisso pessoal e ativar um lembrete.",
+        "Criar uma categoria com o nome de cada participante.",
+        "Sinalizar uma mensagem já recebida.",
+        "Agendar uma reunião com os participantes e enviar o convite."
+      ],
+      "answer": "D",
+      "comment": "A reunião inclui convidados. Eles podem responder ao convite, permitindo acompanhar as confirmações."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Uma comissão se reúne toda terça-feira às 9h durante oito semanas. Qual configuração permite criar a série em uma única operação?",
+      "options": [
+        "Recorrência semanal com término após oito ocorrências.",
+        "Lembrete semanal em uma única reunião sem recorrência.",
+        "Recorrência diária em todos os dias da semana.",
+        "Regra de encaminhamento configurada para terças-feiras."
+      ],
+      "answer": "A",
+      "comment": "A recorrência cria cada ocorrência da série. O lembrete apenas avisa sobre um evento existente."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Um e-mail recebido precisa ser enviado a uma pessoa que não estava entre os destinatários, preservando o contexto da mensagem original. Qual comando usar?",
+      "options": [
+        "Responder.",
+        "Responder a Todos.",
+        "Encaminhar.",
+        "Arquivar."
+      ],
+      "answer": "C",
+      "comment": "Encaminhar permite escolher um novo destinatário e inclui a mensagem original no contexto do envio."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Em condições normais, qual recurso retira uma mensagem da Caixa de Entrada e a coloca na pasta Arquivo?",
+      "options": [
+        "Excluir.",
+        "Marcar como não lida.",
+        "Arquivar.",
+        "Categorizar."
+      ],
+      "answer": "C",
+      "comment": "Arquivar move a mensagem para a pasta correspondente. Excluir normalmente envia a mensagem para Itens Excluídos."
+    },
+    {
+      "module": "Outlook",
+      "type": "mc",
+      "text": "Um setor quer marcar mensagens de compras com uma etiqueta colorida, mantendo essas mensagens em suas pastas atuais. Qual recurso usar?",
+      "options": [
+        "Mover para pasta.",
+        "Categorias.",
+        "Regras de encaminhamento.",
+        "Confirmação de leitura."
+      ],
+      "answer": "B",
+      "comment": "Categorias aplicam rótulos visuais às mensagens sem exigir que elas sejam movimentadas."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Em uma tabela de servidores, qual elemento identifica cada registro de modo exclusivo?",
+      "options": [
+        "Relatório.",
+        "Chave primária.",
+        "Formulário.",
+        "Máscara de entrada."
+      ],
+      "answer": "B",
+      "comment": "A chave primária usa um campo ou conjunto de campos com valor único para identificar o registro."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Cada servidor pertence a um único departamento, e cada departamento pode ter vários servidores. Qual campo funciona como chave estrangeira na tabela Servidores?",
+      "options": [
+        "IdDepartamento, que referencia a chave da tabela Departamentos.",
+        "IdServidor, que identifica o próprio servidor.",
+        "NomeServidor, que recebe o nome completo.",
+        "DataAdmissao, que registra a data de entrada."
+      ],
+      "answer": "A",
+      "comment": "O campo IdDepartamento em Servidores aponta para o departamento correspondente na outra tabela."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Como se classifica a relação de Departamentos para Servidores se um departamento pode ter vários servidores e cada servidor pertence a apenas um departamento?",
+      "options": [
+        "Um para um.",
+        "Muitos para muitos.",
+        "Um para muitos.",
+        "Muitos para um."
+      ],
+      "answer": "C",
+      "comment": "Na direção indicada, um registro de Departamentos se relaciona com vários registros de Servidores."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Com integridade referencial ativa, o que acontece se o usuário tentar cadastrar um servidor com um IdDepartamento inexistente e não nulo?",
+      "options": [
+        "O Access cria automaticamente o departamento ausente.",
+        "O Access troca a chave estrangeira pelo primeiro departamento da tabela.",
+        "O Access transforma a relação em muitos para muitos.",
+        "O Access rejeita o registro com essa referência."
+      ],
+      "answer": "D",
+      "comment": "A integridade referencial impede que a chave estrangeira aponte para um registro que não existe na tabela referenciada."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Qual objeto lista apenas os servidores ativos, exibindo nome e matrícula, com base em um critério aplicado ao campo Situação?",
+      "options": [
+        "Consulta de exclusão.",
+        "Consulta de seleção.",
+        "Consulta de atualização.",
+        "Consulta de criação de tabela."
+      ],
+      "answer": "B",
+      "comment": "A consulta de seleção recupera os registros correspondentes e exibe os campos selecionados sem executar uma alteração nos dados."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Qual objeto é mais adequado para criar uma tela de cadastro com caixas de texto e botões para o usuário inserir registros?",
+      "options": [
+        "Formulário.",
+        "Relatório.",
+        "Módulo.",
+        "Relacionamento."
+      ],
+      "answer": "A",
+      "comment": "Um formulário pode usar controles vinculados a campos para oferecer uma interface de entrada e edição."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Para apresentar registros agrupados por departamento em um documento preparado para impressão, qual objeto usar?",
+      "options": [
+        "Tabela.",
+        "Formulário de cadastro.",
+        "Relatório.",
+        "Janela de relacionamentos."
+      ],
+      "answer": "C",
+      "comment": "Relatórios organizam os dados para leitura, com agrupamentos, cabeçalhos e recursos de impressão."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Um campo armazena códigos postais, como 01234-567. Os códigos devem preservar zeros iniciais e hífens. Qual tipo de dados é o mais apropriado?",
+      "options": [
+        "Número.",
+        "Moeda.",
+        "Numeração Automática.",
+        "Texto Curto."
+      ],
+      "answer": "D",
+      "comment": "Códigos postais funcionam como identificadores textuais. Texto Curto preserva o zero inicial e o hífen."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Qual consulta de ação pode mudar de “Aberto” para “Encerrado” a situação de vários registros que atendam a um critério?",
+      "options": [
+        "Consulta de atualização.",
+        "Consulta de seleção.",
+        "Consulta de acréscimo.",
+        "Consulta de exclusão."
+      ],
+      "answer": "A",
+      "comment": "A atualização altera valores de campos em registros existentes que atendem ao critério informado."
+    },
+    {
+      "module": "Access",
+      "type": "mc",
+      "text": "Qual extensão corresponde ao formato de banco de dados usado por padrão nas versões modernas do Access?",
+      "options": [
+        ".xlsx.",
+        ".accdb.",
+        ".docx.",
+        ".accde."
+      ],
+      "answer": "B",
+      "comment": ".accdb é o formato padrão de banco de dados. .accde corresponde a uma versão compilada, usada em cenários de distribuição."
+    }
+  ]
+}

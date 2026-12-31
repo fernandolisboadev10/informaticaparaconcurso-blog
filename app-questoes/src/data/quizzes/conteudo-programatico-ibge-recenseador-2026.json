@@ -1,0 +1,565 @@
+{
+  "title": "Simulado interativo do IBGE Recenseador com 40 questões",
+  "questions": [
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Leia: “A equipe iniciou as visitas cedo para aproveitar a luz do dia. Depois das chuvas, porém, algumas estradas ficaram intransitáveis e parte das visitas foi adiada.” O que o texto permite concluir?",
+      "options": [
+        "Todas as visitas foram canceladas.",
+        "O início antecipado evitou os atrasos.",
+        "As condições das estradas afetaram o planejamento.",
+        "A chuva ocorreu antes do início das visitas.",
+        "A equipe visitou apenas unidades urbanas."
+      ],
+      "answer": "C",
+      "comment": "A segunda frase liga o estado das estradas ao adiamento de parte das visitas. A palavra “parte” impede concluir que todas foram canceladas."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Em “Após consultar o mapa desatualizado, a equipe precisou retificar o trajeto”, qual palavra mantém o sentido de “retificar”?",
+      "options": [
+        "Confirmar.",
+        "Corrigir.",
+        "Repetir.",
+        "Registrar.",
+        "Encerrar."
+      ],
+      "answer": "B",
+      "comment": "Retificar significa corrigir. Ratificar tem sentido diferente: significa confirmar ou validar."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Em “Os mapas que tinham divergências foram revisados”, qual é a função da oração “que tinham divergências”?",
+      "options": [
+        "Explicar que todos os mapas tinham divergências.",
+        "Identificar quais mapas foram revisados.",
+        "Indicar quando os mapas foram revisados.",
+        "Informar quem revisou os mapas.",
+        "Indicar onde as divergências foram registradas."
+      ],
+      "answer": "B",
+      "comment": "O trecho restringe o grupo aos mapas com divergências. Com vírgulas antes e depois da oração, a informação se aplicaria a todos os mapas mencionados."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Qual opção completa esta sequência de forma coerente? “O recenseador conferiu o endereço no mapa. [lacuna], dirigiu-se ao local indicado.”",
+      "options": [
+        "Apesar disso",
+        "Em contrapartida",
+        "Ao contrário",
+        "Em seguida",
+        "Em vez disso"
+      ],
+      "answer": "D",
+      "comment": "“Em seguida” apresenta a ação posterior à conferência. As expressões das demais alternativas sugerem oposição ou substituição entre as ações."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Qual alternativa apresenta todas as palavras grafadas corretamente?",
+      "options": [
+        "Relatório, possível, entrevista.",
+        "Relatorio, possível, entrevista.",
+        "Relatório, possivel, entrevista.",
+        "Relatório, possível, entrevizta.",
+        "Relátorio, possível, entrevista."
+      ],
+      "answer": "A",
+      "comment": "A sílaba tônica de “relatório” é “tó”. “Possível” recebe acento por ser uma paroxítona terminada em L. “Entrevista” é escrita com S e dispensa acento."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Em “A equipe registrou cuidadosamente as informações”, a palavra “cuidadosamente” pertence a qual classe?",
+      "options": [
+        "Adjetivo.",
+        "Substantivo.",
+        "Pronome.",
+        "Preposição.",
+        "Advérbio."
+      ],
+      "answer": "E",
+      "comment": "É um advérbio de modo porque modifica o verbo “registrou” e indica como a equipe realizou o registro."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Qual frase segue a norma-padrão de concordância verbal e nominal?",
+      "options": [
+        "Restou duas pendências no setor.",
+        "Fazem três dias que a equipe saiu.",
+        "Foram registradas duas novas ocorrências.",
+        "Houveram duas visitas de retorno.",
+        "Segue anexas as fichas preenchidas."
+      ],
+      "answer": "C",
+      "comment": "“Foram registradas” concorda com “duas novas ocorrências”. Com sentido de tempo decorrido ou de existência, “fazer” e “haver” ficam no singular, como em “faz três dias” e “houve duas visitas”."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Qual frase apresenta a regência e o uso do acento grave conforme a norma-padrão?",
+      "options": [
+        "A equipe obedeceu às orientações da supervisão.",
+        "A equipe obedeceu as orientações da supervisão.",
+        "O recenseador chegou à pé ao local.",
+        "A supervisora respondeu à todos os pedidos.",
+        "A supervisora se referiu à uma ocorrência do setor."
+      ],
+      "answer": "A",
+      "comment": "“Obedecer” pede a preposição “a”. Ela se junta ao artigo plural “as” de “as orientações”, formando “às”. Em “a pé” e “a todos” não há esse artigo. Também não há fusão de “a” com o artigo indefinido “uma”."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Qual é a versão na voz passiva de “A supervisora revisou os formulários”?",
+      "options": [
+        "Os formulários revisaram a supervisora.",
+        "Revisaram os formulários da supervisora.",
+        "A supervisora foi revisada pelos formulários.",
+        "Os formulários foram revisados pela supervisora.",
+        "Os formulários seriam revisados pela supervisora."
+      ],
+      "answer": "D",
+      "comment": "O objeto direto “os formulários” passa a sujeito da passiva. “Pela supervisora” indica quem executou a ação, e “foram revisados” conserva o tempo passado da frase original."
+    },
+    {
+      "module": "Língua Portuguesa",
+      "type": "mc",
+      "text": "Leia: “A coordenadora apresentou o roteiro aos recenseadores. Eles anotaram os horários.” A quem o pronome “eles” se refere?",
+      "options": [
+        "À coordenadora.",
+        "Aos recenseadores.",
+        "Ao roteiro.",
+        "Aos horários.",
+        "À apresentação."
+      ],
+      "answer": "B",
+      "comment": "Na segunda frase, “eles” retoma “os recenseadores”, um referente masculino plural já mencionado. “Os horários” aparecem depois como objeto de “anotaram”."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Uma equipe tinha 148 visitas previstas. Concluiu 37 na segunda-feira e 46 na terça-feira. Quantas ainda faltavam?",
+      "options": [
+        "55",
+        "62",
+        "65",
+        "73",
+        "83"
+      ],
+      "answer": "C",
+      "comment": "As visitas concluídas somam 37 + 46 = 83. Restam 148 − 83 = 65."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Duas equipes enviam relatórios a cada 6 e 8 dias, respectivamente. Hoje as duas enviaram relatórios. Daqui a quantos dias voltarão a enviá-los no mesmo dia pela primeira vez?",
+      "options": [
+        "14",
+        "16",
+        "18",
+        "24",
+        "48"
+      ],
+      "answer": "D",
+      "comment": "24 é o menor múltiplo positivo comum a 6 e 8. Embora 48 também seja múltiplo dos dois, ocorre depois."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Um recenseador percorre 3/4 km num trecho e 2/3 km no seguinte. Qual é a distância total?",
+      "options": [
+        "5/7 km",
+        "5/12 km",
+        "1 km",
+        "13/12 km",
+        "17/12 km"
+      ],
+      "answer": "E",
+      "comment": "Com denominador 12, as duas parcelas se tornam 9/12 e 8/12. Somando, o resultado é 17/12 km."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Uma equipe distribuirá 84 visitas entre dois roteiros na proporção de 3 para 4. Quantas visitas vão para o roteiro de maior participação?",
+      "options": [
+        "48",
+        "42",
+        "36",
+        "32",
+        "28"
+      ],
+      "answer": "A",
+      "comment": "A razão tem 7 partes. Cada uma vale 84 ÷ 7 = 12 visitas. O roteiro maior recebe 4 × 12 = 48."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Mantido o ritmo constante, uma equipe visita 18 unidades em 3 horas. Quantas unidades visita em 5 horas?",
+      "options": [
+        "24",
+        "27",
+        "30",
+        "33",
+        "36"
+      ],
+      "answer": "C",
+      "comment": "O ritmo é de 18 ÷ 3 = 6 unidades por hora. Em 5 horas, são 6 × 5 = 30 unidades."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Uma equipe concluiu 30% de 200 visitas previstas pela manhã. À tarde, concluiu mais 20% das visitas que ainda faltavam. Quantas visitas foram concluídas ao todo?",
+      "options": [
+        "60",
+        "72",
+        "80",
+        "88",
+        "100"
+      ],
+      "answer": "D",
+      "comment": "De manhã foram concluídas 60 visitas, e restaram 140. À tarde, 20% de 140 correspondem a 28 visitas. A soma é 88. A alternativa E usa as 200 iniciais como base para as duas porcentagens."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Uma equipe recebeu 70 formulários. No fim do dia, o número de formulários preenchidos era quatro vezes o de formulários em branco. Quantos ficaram em branco?",
+      "options": [
+        "10",
+        "14",
+        "17",
+        "28",
+        "56"
+      ],
+      "answer": "B",
+      "comment": "Se x é o total em branco, o total preenchido é 4x. Logo, x + 4x = 70 e x = 14. Os 56 restantes foram preenchidos."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Um terreno retangular tem 250 m de comprimento e 80 m de largura. Qual é sua área em hectares? Considere 1 hectare = 10.000 m².",
+      "options": [
+        "0,2 ha",
+        "0,8 ha",
+        "1,25 ha",
+        "2 ha",
+        "20 ha"
+      ],
+      "answer": "D",
+      "comment": "A área é 250 × 80 = 20.000 m². Dividindo por 10.000 m² por hectare, obtêm-se 2 hectares."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Em certo dia, o setor A concluiu 18 de 24 visitas, o setor B concluiu 20 de 40 e o setor C concluiu 15 de 20. Quais setores tiveram a mesma proporção de conclusão?",
+      "options": [
+        "A e B.",
+        "B e C.",
+        "A, B e C.",
+        "Nenhum par.",
+        "A e C."
+      ],
+      "answer": "E",
+      "comment": "A e C concluíram 75% de suas respectivas visitas: 18/24 e 15/20 equivalem a 3/4. O setor B concluiu 50%."
+    },
+    {
+      "module": "Matemática",
+      "type": "mc",
+      "text": "Em um mapa de escala 1:25.000, dois pontos estão separados por 4 cm em linha reta. Qual é a distância correspondente no terreno?",
+      "options": [
+        "100 m",
+        "250 m",
+        "625 m",
+        "1 km",
+        "10 km"
+      ],
+      "answer": "D",
+      "comment": "Quatro centímetros no mapa correspondem a 4 × 25.000 = 100.000 cm no terreno. Isso equivale a 1.000 m, ou 1 km."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Ao organizar as primeiras visitas, o recenseador percebe que algumas unidades do setor ficam longe da via principal. Qual conduta está de acordo com o trabalho de campo?",
+      "options": [
+        "Cobrir o setor atribuído conforme a orientação da supervisão, incluindo as unidades de acesso mais difícil.",
+        "Visitar somente as unidades abertas na primeira passagem.",
+        "Concluir a coleta após visitar a maioria do setor.",
+        "Considerar as unidades afastadas parte de outro setor.",
+        "Substituir as unidades afastadas por outras mais próximas."
+      ],
+      "answer": "A",
+      "comment": "A cobertura deve abranger o setor atribuído. A distância da via principal não altera a unidade a ser localizada e visitada, e dificuldades de acesso devem ser tratadas com orientação da supervisão."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Em campo, o recenseador identifica uma diferença entre o acesso indicado no material cartográfico e o acesso encontrado. Como deve proceder?",
+      "options": [
+        "Alterar por conta própria a delimitação oficial do setor.",
+        "Usar um setor vizinho para registrar todas as entrevistas da área.",
+        "Registrar a inconsistência e consultar a supervisão sobre o prosseguimento.",
+        "Manter a informação como se estivesse confirmada.",
+        "Excluir as unidades próximas do ponto divergente."
+      ],
+      "answer": "C",
+      "comment": "O recenseador verifica limites e acessos e registra inconsistências. A supervisão orienta como lidar com a divergência operacional."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Antes da entrevista presencial, como o recenseador deve se apresentar ao informante?",
+      "options": [
+        "Apresentar o DMC como único comprovante.",
+        "Identificar-se com material de identificação fornecido pelo IBGE e manter postura profissional.",
+        "Pedir primeiro as informações de produção e se identificar ao final.",
+        "Usar o crachá de outro integrante da equipe.",
+        "Acionar o supervisor para se identificar em todas as entrevistas."
+      ],
+      "answer": "B",
+      "comment": "O edital prevê apresentação com uniforme, crachá e documento de identificação fornecidos pelo IBGE. A identificação ajuda o informante a reconhecer a coleta oficial."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Qual é o papel do Dispositivo Móvel de Coleta (DMC) durante a entrevista?",
+      "options": [
+        "Funcionar apenas como agenda de visitas.",
+        "Guardar apenas os endereços, se houver conexão.",
+        "Substituir a orientação da supervisão quando existe uma divergência.",
+        "Permitir preencher o questionário eletrônico e seguir seus fluxos e críticas.",
+        "Calcular o resultado final do censo ao encerrar cada visita."
+      ],
+      "answer": "D",
+      "comment": "A entrevista é registrada no questionário eletrônico do DMC. Os fluxos orientam a sequência de perguntas e as críticas ajudam a identificar dados que precisam de verificação."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Uma unidade encontrada durante o percurso não aparece na lista censitária. Qual é o procedimento adequado?",
+      "options": [
+        "Ignorar a unidade até o término da coleta.",
+        "Copiar automaticamente a ficha da unidade mais próxima.",
+        "Cadastrar a unidade sem avaliar os critérios operacionais.",
+        "Transferir o endereço para outro setor sem consulta.",
+        "Verificar se a unidade é recenseável e atualizar a lista conforme as normas operacionais."
+      ],
+      "answer": "E",
+      "comment": "A lista pode receber inclusões, confirmações e exclusões em campo. A decisão exige aplicar os critérios operacionais à unidade encontrada."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O recenseador chega ao local, mas o informante não está disponível para responder. O que deve fazer?",
+      "options": [
+        "Preencher as respostas a partir das observações feitas no local.",
+        "Registrar a ocorrência e seguir o procedimento de agendamento ou retorno.",
+        "Registrar recusa mesmo sem manifestação do informante.",
+        "Encerrar a unidade como se a entrevista estivesse completa.",
+        "Excluir a unidade da lista de coleta."
+      ],
+      "answer": "B",
+      "comment": "Ausência e recusa são situações distintas. Uma vez registrada a ocorrência correta, o recenseador aplica a orientação prevista para agendar ou retornar."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Para qual finalidade o recenseador registra as coordenadas da sede ou da porteira, quando orientado?",
+      "options": [
+        "Determinar a produção do estabelecimento.",
+        "Substituir todas as respostas sobre a unidade.",
+        "Comprovar a titularidade legal da área.",
+        "Apoiar a identificação e a localização da unidade visitada.",
+        "Definir por conta própria um novo limite para o setor."
+      ],
+      "answer": "D",
+      "comment": "O registro geográfico ajuda a localizar a unidade e documentar a operação de campo. O ponto registrado deve seguir a orientação do sistema e da supervisão."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O DMC indica uma inconsistência nas respostas de uma entrevista. Qual deve ser a próxima ação?",
+      "options": [
+        "Consultar a crítica e verificar a informação, buscando orientação ou realizando retorno quando necessário.",
+        "Apagar a entrevista para limpar o alerta.",
+        "Aceitar o primeiro valor sugerido por alguém de fora da entrevista.",
+        "Escolher qualquer valor que elimine a mensagem.",
+        "Transmitir a entrevista como concluída e ignorar a pendência."
+      ],
+      "answer": "A",
+      "comment": "A crítica sinaliza uma divergência a verificar. A correção deve preservar a fidelidade da informação e seguir as orientações operacionais."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Um vizinho pede os dados individuais de produção informados por outro estabelecimento. Como o recenseador deve responder?",
+      "options": [
+        "Entregar os dados se o solicitante mora na localidade.",
+        "Compartilhar os dados apenas verbalmente.",
+        "Permitir uma foto da tela se o nome do informante for cortado.",
+        "Preservar os dados individuais e orientar a consulta às estatísticas públicas do IBGE quando disponíveis.",
+        "Confirmar os dados se o solicitante já souber parte deles."
+      ],
+      "answer": "D",
+      "comment": "O dever de sigilo protege as informações individuais coletadas. Os resultados públicos divulgados pelo IBGE são a fonte adequada para consulta a estatísticas."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "A supervisão solicita que uma resposta seja confirmada antes do fechamento do setor. Qual conduta corresponde às atribuições do recenseador?",
+      "options": [
+        "Encerrar o setor assim que bater a meta de visitas.",
+        "Responder à supervisão só depois da divulgação dos resultados.",
+        "Atender à verificação, voltar à unidade se orientado e corrigir o registro com base na informação confirmada.",
+        "Manter o registro inicial mesmo após comprovar que estava incorreto.",
+        "Enviar ao informante os registros de outras unidades como referência."
+      ],
+      "answer": "C",
+      "comment": "O trabalho inclui verificações de qualidade e correções solicitadas pela supervisão. A produtividade deve ser acompanhada da qualidade das informações registradas."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O roteiro definido pela supervisão indica uma sequência de visitas, mas uma ponte interditada impede o acesso seguinte. Como agir?",
+      "options": [
+        "Eliminar do roteiro as unidades que dependem daquela ponte.",
+        "Entrevistar unidades de outro setor para compensar a interrupção.",
+        "Registrar as visitas como concluídas e retomar a rota no dia seguinte.",
+        "Redefinir os limites do setor com base na extensão da interdição.",
+        "Comunicar o impedimento à supervisão e seguir a orientação sobre a rota."
+      ],
+      "answer": "E",
+      "comment": "O recenseador segue a rota indicada e mantém a supervisão informada sobre ocorrências que afetam o percurso e a cobertura do setor."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Ao final de uma jornada, há questionários concluídos no DMC e coordenadas associadas às visitas. Como deve ser feita a transmissão?",
+      "options": [
+        "Transmitir regularmente questionários e metadados aplicáveis, dentro dos prazos operacionais.",
+        "Esperar o fechamento de todos os setores da área para transmitir os registros.",
+        "Enviar só os questionários e conservar as coordenadas apenas no aparelho.",
+        "Reunir os dados em planilha pessoal e enviá-los no último dia de campo.",
+        "Transmitir apenas quando houver uma solicitação individual para cada entrevista."
+      ],
+      "answer": "A",
+      "comment": "A transmissão regular inclui os questionários e os metadados previstos, como coordenadas e imagens quando aplicáveis."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Antes de sair para as visitas, o recenseador verifica que o DMC usa uma versão antiga do software e dos mapas. Qual é a conduta prevista?",
+      "options": [
+        "Usar o material antigo até que o setor inteiro seja concluído.",
+        "Substituir o aplicativo cadastral por um mapa de sua escolha.",
+        "Atualizar o software e os insumos cartográficos conforme a orientação operacional.",
+        "Compensar a desatualização copiando mapas de outro setor.",
+        "Transferir os questionários para um aplicativo pessoal e descartar a versão do DMC."
+      ],
+      "answer": "C",
+      "comment": "A atualização do DMC abrange software, pacotes de dados e materiais cartográficos para que a equipe trabalhe com as versões vigentes."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Durante a entrevista, o informante fornece um número diferente da estimativa que o recenseador fez ao observar a propriedade. Como lidar com isso?",
+      "options": [
+        "Usar a média entre o valor informado e o valor estimado.",
+        "Registrar fielmente a informação e verificá-la se o questionário indicar inconsistência.",
+        "Copiar o valor registrado em uma propriedade semelhante.",
+        "Trocar a resposta pela estimativa sempre que a diferença parecer pequena.",
+        "Registrar um valor aproximado para evitar a revisão do questionário."
+      ],
+      "answer": "B",
+      "comment": "A coleta exige fidelidade ao relato. Se surgir uma crítica de consistência, o recenseador verifica o dado com base nos procedimentos da operação."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Uma área isolada exige deslocamento em condições difíceis. A equipe recebeu Equipamentos de Proteção Individual (EPIs). Qual ação atende ao edital?",
+      "options": [
+        "Reservar os equipamentos para as reuniões no posto.",
+        "Usar os equipamentos somente quando houver fiscalização no local.",
+        "Deixar os equipamentos no veículo para reduzir o tempo da visita.",
+        "Cumprir as normas de segurança no deslocamento e utilizar os equipamentos fornecidos.",
+        "Pedir ao informante que decida se o recenseador precisa utilizar os equipamentos."
+      ],
+      "answer": "D",
+      "comment": "O edital inclui a segurança nos deslocamentos por áreas rurais ou isoladas e determina o uso dos EPIs fornecidos."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O recenseador encontra sinais de registros fraudulentos durante a coleta. Qual é sua responsabilidade nessa situação?",
+      "options": [
+        "Aguardar o fim do contrato para verificar se os dados alteraram o resultado.",
+        "Divulgar os registros individuais ao público para que a fraude seja avaliada.",
+        "Substituir os registros suspeitos por estimativas e encerrar o assunto.",
+        "Transferir os registros para outro setor para impedir sua divulgação.",
+        "Comunicar as irregularidades e denunciar a fraude identificada pelos canais da operação."
+      ],
+      "answer": "E",
+      "comment": "A comunicação de irregularidades e a denúncia de fraudes fazem parte das atribuições, sempre com respeito ao sigilo das informações coletadas."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "A supervisão convoca a equipe para uma reunião operacional no Posto Censitário em data e horário definidos. Qual conduta corresponde à função?",
+      "options": [
+        "Deixar o comparecimento para depois do fechamento do setor.",
+        "Comparecer ao posto no horário indicado e participar da reunião.",
+        "Enviar apenas o total de entrevistas e dispensar a reunião.",
+        "Comparecer no horário que preferir, desde que seja no mesmo dia.",
+        "Participar apenas se tiver pendências no próprio roteiro."
+      ],
+      "answer": "B",
+      "comment": "O recenseador comparece ao Posto Censitário quando solicitado e participa das reuniões e das demais atividades operacionais determinadas pelo IBGE."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O contrato acabou. O DMC funciona e apresenta apenas desgaste normal pelo uso. O que o recenseador deve fazer?",
+      "options": [
+        "Devolver o aparelho e manter os acessórios para eventual reconvocação.",
+        "Entregar o material a outro recenseador sem formalizar a devolução.",
+        "Devolver o aparelho e todos os demais materiais recebidos, considerando o desgaste natural.",
+        "Aguardar o fim de toda a operação nacional para devolver o equipamento.",
+        "Comprar um equipamento novo e devolver somente o substituto."
+      ],
+      "answer": "C",
+      "comment": "Ao término do contrato, o recenseador devolve todos os materiais recebidos. O edital ressalva o desgaste natural causado pelo uso regular."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "O IBGE convoca um recenseador experiente para auxiliar em um treinamento censitário. Essa atuação é compatível com a função?",
+      "options": [
+        "Sim. O recenseador pode atuar como aluno, instrutor ou apoio quando solicitado.",
+        "Sim, desde que o recenseador elabore sozinho todas as regras da coleta.",
+        "Sim, mas apenas se a atividade for realizada depois do término do contrato.",
+        "Não. O edital restringe a função ao preenchimento de questionários.",
+        "Não. Recenseadores comparecem aos treinamentos apenas para entregar equipamentos."
+      ],
+      "answer": "A",
+      "comment": "O edital prevê participação nos treinamentos e prevê a atuação como aluno, instrutor ou apoio conforme a convocação."
+    },
+    {
+      "module": "Conhecimentos Técnicos",
+      "type": "mc",
+      "text": "Uma equipe atinge a meta diária de entrevistas. No mesmo dia, detecta registros incompletos que ainda podem ser revisados no prazo. O que deve fazer?",
+      "options": [
+        "Validar todos os registros pela quantidade de entrevistas concluídas.",
+        "Substituir dados em branco pela média do setor.",
+        "Adiar as correções até que o resultado do censo seja divulgado.",
+        "Tratar as pendências conforme a orientação da supervisão e preservar o padrão de qualidade.",
+        "Concluir a transmissão e registrar os erros apenas em anotações pessoais."
+      ],
+      "answer": "D",
+      "comment": "O cumprimento da meta não dispensa a revisão. O recenseador precisa observar prazos, índices de produtividade e padrões de qualidade."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+project_id = "informaticaparaconcurso"
+
+[functions.hotmart-student-webhook]
+verify_jwt = false
+entrypoint = "./functions/hotmart-student-webhook/index.ts"

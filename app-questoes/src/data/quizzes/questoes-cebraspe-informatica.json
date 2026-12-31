@@ -1,0 +1,147 @@
+{
+  "title": "Questões Cebraspe de informática",
+  "mode": "instant",
+  "inline": true,
+  "questions": [
+    {
+      "module": "Sistemas",
+      "banca": "Cebraspe · ANM · 2025 · p. 3, item 2",
+      "type": "ce",
+      "informatics": true,
+      "text": "O sistema operacional Windows 10 oferece interface gráfica intuitiva, suporte multitarefa aprimorado e integração com serviços na nuvem, como o OneDrive, a fim de aumentar a produtividade e a conectividade.",
+      "answer": "C",
+      "comment": "O Windows 10 reúne interface gráfica, execução de múltiplas tarefas e integração com o OneDrive. O item descreve recursos do sistema, sem afirmar que todo arquivo esteja automaticamente na nuvem.",
+      "sourcePage": 3,
+      "sourceQuestion": 2,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Sistemas",
+      "banca": "Cebraspe · ICMBio · 2025 · p. 3, item 3",
+      "type": "ce",
+      "informatics": true,
+      "text": "No Windows, o Microsoft Defender SmartScreen é uma ferramenta cuja principal função é bloquear a maioria dos pop-ups, não tendo ele a funcionalidade de verificar sites visitados em listas conhecidas de phishing, por exemplo.",
+      "answer": "E",
+      "comment": "O SmartScreen também verifica a reputação de sites e arquivos, ajudando a identificar phishing e downloads perigosos. A afirmação nega uma função existente.",
+      "sourcePage": 3,
+      "sourceQuestion": 3,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Hardware",
+      "banca": "Autoral · estilo Cebraspe",
+      "type": "ce",
+      "informatics": true,
+      "text": "A memória RAM convencional preserva integralmente os dados nela armazenados após o desligamento do computador, mesmo sem alimentação elétrica.",
+      "answer": "E",
+      "comment": "A RAM convencional é volátil: depende de energia para manter seu conteúdo. Arquivos salvos em SSD ou HD permanecem armazenados após o desligamento.",
+      "sourceKind": "autoral"
+    },
+    {
+      "module": "Hardware",
+      "banca": "Autoral · estilo Cebraspe",
+      "type": "ce",
+      "informatics": true,
+      "text": "Diferentemente de um disco rígido magnético, um SSD armazena dados em memória flash e dispensa partes mecânicas móveis para acessar as informações.",
+      "answer": "C",
+      "comment": "SSDs convencionais usam memória flash e não possuem pratos giratórios nem cabeças mecânicas. Essa característica os distingue dos HDs.",
+      "sourceKind": "autoral"
+    },
+    {
+      "module": "Office",
+      "banca": "Cebraspe · AgSUS · 2026 · p. 39, item 1",
+      "type": "ce",
+      "informatics": true,
+      "text": "O uso de comentários no Word altera instantaneamente o texto original do documento.",
+      "answer": "E",
+      "comment": "Comentários acrescentam observações ao documento. Inserir um comentário não substitui automaticamente o trecho comentado nem equivale a editar o texto original.",
+      "sourcePage": 39,
+      "sourceQuestion": 1,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Office",
+      "banca": "Cebraspe · AgSUS · 2026 · p. 39, item 3",
+      "type": "ce",
+      "informatics": true,
+      "text": "No Word, uso de Estilos (como Título 1, Título 2 e Normal) permite a padronização automática de fontes e espaçamentos em todo o documento, além de facilitar a criação de sumários automáticos.",
+      "answer": "C",
+      "comment": "Estilos aplicam conjuntos de formatação. Os estilos de título também fornecem a estrutura usada para gerar e atualizar um sumário automático.",
+      "sourcePage": 39,
+      "sourceQuestion": 3,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Arquivos",
+      "banca": "Cebraspe · CNMP · 2023 · p. 13, item 33",
+      "type": "ce",
+      "informatics": true,
+      "text": "O Explorador de Arquivos do Windows 10 permite que se compacte e descompacte arquivos com extensão .zip.",
+      "answer": "C",
+      "comment": "O Explorador do Windows 10 oferece suporte nativo a ZIP. Esse recurso permite compactar e extrair arquivos sem instalar um compactador adicional.",
+      "sourcePage": 13,
+      "sourceQuestion": 33,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Arquivos",
+      "banca": "Cebraspe · FUB · 2025 · p. 21, item 57",
+      "type": "ce",
+      "informatics": true,
+      "text": "No Windows 11, ao renomear um arquivo diretamente no Windows Explorer e modificar sua extensão (por exemplo, de .jpg para .png), o sistema operacional ajusta os metadados e a estrutura inicial do arquivo para refletir o novo formato indicado, preservando o conteúdo semântico dos dados.",
+      "answer": "E",
+      "comment": "Renomear altera o nome, sem regravar a estrutura interna da imagem. Para converter JPEG em PNG, é preciso usar uma ferramenta que exporte o conteúdo no formato desejado.",
+      "sourcePage": 21,
+      "sourceQuestion": 57,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Redes",
+      "banca": "Cebraspe · PF · 2025 · p. 106, item 1",
+      "type": "ce",
+      "informatics": true,
+      "text": "LAN é uma rede de computadores geralmente restrita a um único ambiente físico, como um escritório ou uma escola, permitindo a comunicação entre dispositivos locais.",
+      "answer": "C",
+      "comment": "Uma LAN conecta dispositivos em uma área limitada, como um escritório. Ela pode funcionar mesmo sem acesso à internet.",
+      "sourcePage": 106,
+      "sourceQuestion": 1,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Redes",
+      "banca": "Cebraspe · TJPA · 2025 · p. 106, item 2",
+      "type": "ce",
+      "informatics": true,
+      "text": "Em uma rede local comutada, o uso de hubs garante maior desempenho em comparação a switches, pois permite que todos os dispositivos compartilhem os dados simultaneamente em broadcast.",
+      "answer": "E",
+      "comment": "O hub repete sinais nas demais portas e compartilha o meio. O switch aprende endereços MAC e encaminha quadros conforme o destino, reduzindo tráfego desnecessário e colisões em comparação ao hub.",
+      "sourcePage": 106,
+      "sourceQuestion": 2,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Segurança",
+      "banca": "Cebraspe · UDESC · 2026 · p. 165, item 1",
+      "type": "ce",
+      "informatics": true,
+      "text": "A disponibilidade é a característica que garante que a informação estará acessível somente a pessoas autorizadas.",
+      "answer": "E",
+      "comment": "Restringir o acesso a pessoas autorizadas é confidencialidade. Disponibilidade significa manter informações e serviços acessíveis quando necessários.",
+      "sourcePage": 165,
+      "sourceQuestion": 1,
+      "sourceKind": "apostila"
+    },
+    {
+      "module": "Segurança",
+      "banca": "Cebraspe · UDESC · 2026 · p. 165, item 2",
+      "type": "ce",
+      "informatics": true,
+      "text": "A integridade é a característica da informação que define que ela deve estar disponível aos usuários autorizados sempre que necessário.",
+      "answer": "E",
+      "comment": "O enunciado define disponibilidade. Integridade diz respeito à preservação da informação contra alterações indevidas e à manutenção de sua correção.",
+      "sourcePage": 165,
+      "sourceQuestion": 2,
+      "sourceKind": "apostila"
+    }
+  ]
+}

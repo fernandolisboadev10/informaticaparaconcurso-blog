@@ -70,6 +70,7 @@ export default defineConfig({
       filter(page) {
         if (/^\/(?:apostila-ibge-recenseador-2026|gabarito-extraoficial-pm-ma-soldado)\/?$/.test(new URL(page).pathname)) return false;
         if (/^\/apostila\/(?:pagamento|teste-pagamento)\/?$/.test(new URL(page).pathname)) return false;
+        if (/^\/questoes(?:\/|$)/.test(new URL(page).pathname)) return false;
         const m = new URL(page).pathname.match(/^\/categoria\/([^/]+)\/?$/);
         if (!m) return true;
         const names = { 'inteligencia-artificial': 'Inteligência Artificial', jogos: 'Jogos', tutoriais: 'Tutoriais', dicas: 'Dicas', curiosidades: 'Curiosidades', reviews: 'Reviews', apps: 'Apps', concursos: 'Concursos' };

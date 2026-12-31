@@ -1,0 +1,120 @@
+{
+  "title": "Exercícios de revisão",
+  "mode": "instant",
+  "questions": [
+    {
+      "type": "mc",
+      "text": "Ao copiar uma fórmula no Excel, qual referência mantém linha e coluna fixas?",
+      "options": [
+        "A1",
+        "$A$1",
+        "$A1",
+        "A$1"
+      ],
+      "answer": "B",
+      "comment": "O cifrão antes da coluna e da linha torna ambas absolutas."
+    },
+    {
+      "type": "mc",
+      "text": "Qual campo de e-mail oculta os destinatários desse campo dos demais?",
+      "options": [
+        "Para",
+        "Cc",
+        "Cco",
+        "Assunto"
+      ],
+      "answer": "C",
+      "comment": "Cco envia uma cópia oculta aos destinatários desse campo."
+    },
+    {
+      "type": "mc",
+      "text": "Qual serviço resolve nomes de domínio para informações como endereços IP?",
+      "options": [
+        "DNS",
+        "DHCP",
+        "SMTP",
+        "IMAP"
+      ],
+      "answer": "A",
+      "comment": "DNS resolve nomes. DHCP distribui configurações de rede."
+    },
+    {
+      "type": "mc",
+      "text": "Qual modelo de nuvem oferece uma aplicação pronta ao usuário pela rede?",
+      "options": [
+        "IaaS",
+        "PaaS",
+        "LAN",
+        "SaaS"
+      ],
+      "answer": "D",
+      "comment": "SaaS disponibiliza software como serviço."
+    },
+    {
+      "type": "mc",
+      "text": "Qual princípio limita o acesso aos dados a pessoas autorizadas?",
+      "options": [
+        "Disponibilidade",
+        "Confidencialidade",
+        "Integridade",
+        "Escalabilidade"
+      ],
+      "answer": "B",
+      "comment": "Confidencialidade protege a informação contra acesso não autorizado."
+    },
+    {
+      "type": "mc",
+      "text": "Qual figura de fluxograma representa uma decisão?",
+      "options": [
+        "Retângulo",
+        "Elipse",
+        "Losango",
+        "Seta"
+      ],
+      "answer": "C",
+      "comment": "O losango indica uma decisão com caminhos possíveis."
+    },
+    {
+      "type": "mc",
+      "text": "Qual método de busca requer uma coleção ordenada?",
+      "options": [
+        "Busca binária",
+        "Busca linear",
+        "Busca sequencial",
+        "Todas as buscas"
+      ],
+      "answer": "A",
+      "comment": "A busca binária reduz o intervalo de pesquisa em uma coleção ordenada."
+    },
+    {
+      "type": "mc",
+      "text": "Por que importar o código 00123 como texto pode ser importante?",
+      "options": [
+        "Para calcular sua média",
+        "Para convertê-lo em data",
+        "Para compactar o arquivo",
+        "Para preservar os zeros iniciais"
+      ],
+      "answer": "D",
+      "comment": "A interpretação numérica pode transformar 00123 em 123."
+    },
+    {
+      "type": "mc",
+      "text": "Verificar a identidade de um servidor é um exemplo de qual processo?",
+      "options": [
+        "Autorização",
+        "Autenticação",
+        "Backup",
+        "Roteamento"
+      ],
+      "answer": "B",
+      "comment": "A autenticação verifica a identidade. A autorização determina permissões."
+    },
+    {
+      "type": "ce",
+      "text": "Uma tela sensível ao toque pode funcionar como dispositivo de entrada e saída.",
+      "answer": "C",
+      "comment": "A tela exibe informações e recebe comandos por toque."
+    }
+  ]
+}

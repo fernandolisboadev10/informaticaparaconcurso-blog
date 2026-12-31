@@ -1,0 +1,74 @@
+{
+ "questions": [
+  {
+   "banca": "",
+   "type": "ce",
+   "text": "O worm é um tipo de malware que precisa de um programa hospedeiro para se propagar, ao passo que o cavalo de troia se replica de forma autônoma pela rede.",
+   "answer": "E",
+   "comment": "Os conceitos estão trocados. O worm se propaga sozinho pela rede e não precisa de hospedeiro. O cavalo de troia engana o usuário e não se replica por conta própria."
+  },
+  {
+   "banca": "",
+   "type": "ce",
+   "text": "Em uma rotina com backup normal no domingo e backups incrementais de segunda a quinta, a restauração dos dados na sexta-feira exige o backup normal e todos os incrementais feitos até quinta.",
+   "answer": "C",
+   "comment": "O incremental copia só o que mudou desde o último backup de qualquer tipo. Por isso, a restauração usa o backup normal mais toda a sequência de incrementais, na ordem."
+  },
+  {
+   "banca": "",
+   "type": "ce",
+   "text": "Uma intranet é uma rede privada que usa as mesmas tecnologias da Internet e pode ser acessada por funcionários de filiais em outras cidades, por meio de VPN, sem deixar de ser uma intranet.",
+   "answer": "C",
+   "comment": "A intranet se define pelo acesso restrito à organização, e não pelo alcance geográfico. A VPN apenas estende o acesso a usuários autorizados."
+  },
+  {
+   "banca": "",
+   "type": "ce",
+   "text": "Quando o usuário exclui um arquivo de um pen drive com a tecla Delete, o Windows sempre envia esse arquivo para a Lixeira, de onde ele pode ser restaurado ao local original.",
+   "answer": "E",
+   "comment": "O termo “sempre” torna o item errado. Em regra, os arquivos apagados de unidades removíveis, como pen drives, não passam pela Lixeira."
+  },
+  {
+   "banca": "",
+   "type": "ce",
+   "text": "Se a fórmula =B2*$E$1 for copiada da célula C2 para a célula D3, ela passará a ser =C3*$E$1.",
+   "answer": "C",
+   "comment": "A referência relativa B2 acompanha o deslocamento de uma coluna e uma linha e vira C3. Já $E$1 é absoluta e permanece igual."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O vírus depende da execução de um arquivo ou programa hospedeiro para agir, ao passo que o worm é um programa independente que se copia pela rede.",
+   "answer": "C",
+   "comment": "Esse é o critério que resolve boa parte das questões: o vírus precisa de hospedeiro, e o worm se espalha sozinho."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O cavalo de troia (trojan) se replica sozinho e infecta outros arquivos do sistema.",
+   "answer": "E",
+   "comment": "O trojan engana o usuário parecendo um programa legítimo, mas não se replica sozinho nem infecta outros arquivos."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Em uma rotina com backup normal no domingo e backups diferenciais de segunda a quinta, a restauração dos dados na sexta-feira exige o backup normal de domingo e apenas o diferencial de quinta.",
+   "answer": "C",
+   "comment": "O diferencial sempre olha para o último backup normal. Por isso, bastam dois conjuntos: o normal e o último diferencial."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "A extranet é uma rede pública, aberta a qualquer usuário da internet, que dispensa autenticação.",
+   "answer": "E",
+   "comment": "A extranet estende a intranet a parceiros, fornecedores ou clientes autorizados, e o acesso continua controlado por autenticação."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Windows, ao excluir um arquivo com Shift + Delete, ele é removido sem passar pela Lixeira e não há botão para restaurá-lo.",
+   "answer": "C",
+   "comment": "O Delete envia o arquivo para a Lixeira, e o Shift + Delete o exclui sem passar por ela, depois de uma confirmação."
+  }
+ ]
+}

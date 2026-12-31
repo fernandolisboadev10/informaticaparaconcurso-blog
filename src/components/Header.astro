@@ -1,11 +1,11 @@
 ---
 import { categories as categoryList } from '../data/categories';
 
-const studentHref = '/questoes/treinar/';
+const studentHref = 'https://www.geradordequestoes.site/';
 const nav = [
   { label: 'Início', href: '/' },
   ...categoryList.map((c) => ({ label: c.name, href: `/category/${c.slug}/` })),
-  { label: 'Área do aluno', href: studentHref },
+  { label: 'Gerador de questões', href: studentHref },
 ];
 
 const currentHref = Astro.url.pathname;

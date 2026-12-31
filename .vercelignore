@@ -1,0 +1,6 @@
+app-questoes/
+dist/
+.astro/
+node_modules/
+.agents/
+.claude/

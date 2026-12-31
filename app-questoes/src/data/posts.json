@@ -1,0 +1,1485 @@
+[
+  {
+    "id": "aplicativos-para-seguranca-antivirus-firewall-antispyware",
+    "data": {
+      "title": "Antivírus, Firewall e Anti-Spyware: Entenda os Limites de Cada Aplicativo de Segurança",
+      "seoTitle": "Antivírus, Firewall e Anti-Spyware: o que cada um faz",
+      "description": "Entenda a diferença entre antivírus, firewall e anti-spyware, o que cada aplicativo de segurança faz e treine com questões no estilo das bancas.",
+      "category": "Segurança",
+      "date": "2026-07-29T23:17:18.000Z",
+      "updated": "2026-10-26T23:48:00.000Z",
+      "readingTime": "10 min",
+      "image": "./images/aplicativos-para-seguranca.webp",
+      "imageAlt": "aplicativos para segurança",
+      "tags": [
+        "Segurança da Informação",
+        "Antivírus",
+        "Firewall",
+        "Anti-Spyware",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "aula-hardware-memorias-ram-rom-cache",
+    "data": {
+      "title": "Memórias RAM, ROM e Cache: o que mais confunde em concursos",
+      "description": "Entenda a diferença entre memória RAM, ROM e cache em informática para concursos e veja as pegadinhas mais cobradas pelo Cebraspe em questões",
+      "category": "Hardware",
+      "date": "2026-08-15T13:06:36.000Z",
+      "updated": "2026-09-17T19:01:27.000Z",
+      "readingTime": "9 min",
+      "image": "./images/memorias.webp",
+      "imageAlt": "Memórias",
+      "tags": [
+        "Hardware",
+        "Memória RAM",
+        "Memória ROM",
+        "Memória Cache",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "backup-seguranca-da-informacao",
+    "data": {
+      "title": "Backup em Segurança da Informação: Aula Completa para Concursos",
+      "seoTitle": "Backup em Segurança da Informação: Aula para Concursos",
+      "description": "Aprenda backup em segurança da informação com aula objetiva, tipos de backup, regra 3-2-1 e 10 questões ao final do artigo para concursos.",
+      "category": "Segurança",
+      "date": "2026-07-30T22:32:36.000Z",
+      "updated": "2026-07-30T20:12:26.000Z",
+      "readingTime": "7 min",
+      "image": "./images/backup.webp",
+      "imageAlt": "Backup",
+      "tags": [
+        "Backup",
+        "Segurança da Informação",
+        "Regra 3-2-1",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "buscador-e-navegador",
+    "data": {
+      "title": "Buscador x Navegador e Sítios de Busca: Qual a Diferença Que Cai na Prova?",
+      "seoTitle": "Diferença entre Navegador e Buscador: o que Cai na Prova",
+      "description": "Entenda a diferença entre navegador e buscador, como a busca funciona e as pegadinhas que as bancas mais cobram, com exemplos e questões comentadas.",
+      "category": "Redes",
+      "date": "2026-09-17T16:18:46.000Z",
+      "updated": "2026-10-05T14:40:00.000Z",
+      "readingTime": "11 min",
+      "image": "./images/buscador-x-navegador.webp",
+      "imageAlt": "Buscador x Navegador",
+      "tags": [
+        "Navegador",
+        "Buscador",
+        "Internet",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+    "data": {
+      "title": "Cebraspe: como funciona a banca e o que ela cobra em Informática",
+      "seoTitle": "Cebraspe: como Funciona a Banca em Informática",
+      "description": "Cebraspe: veja como funciona a banca, o item Certo ou Errado, a regra do desconto e como estudar Informática para não perder pontos na prova",
+      "category": "Dicas",
+      "date": "2026-10-04T10:00:00.000Z",
+      "updated": "2026-10-04T01:28:41.000Z",
+      "readingTime": "7 min",
+      "image": "./images/Cebraspe.webp",
+      "imageAlt": "Cebraspe",
+      "tags": [
+        "Cebraspe",
+        "Banca",
+        "Certo ou Errado",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "cloud-storage-armazenamento-de-dados-na-nuvem",
+    "data": {
+      "title": "Cloud Storage: o Guia Completo de Armazenamento de Dados na Nuvem para Concursos",
+      "seoTitle": "Cloud Storage: Armazenamento de Dados na Nuvem",
+      "description": "Entenda armazenamento de dados na nuvem para concursos: tipos NIST, vantagens, riscos de segurança e questões comentadas de bancas reais.",
+      "category": "Segurança",
+      "date": "2026-07-30T23:24:59.000Z",
+      "updated": "2026-10-10T13:30:00.000Z",
+      "readingTime": "12 min",
+      "image": "./images/Cloud-Storage.webp",
+      "imageAlt": "Cloud Storage",
+      "tags": [
+        "Cloud Storage",
+        "Computação em Nuvem",
+        "Armazenamento de Dados",
+        "Segurança da Informação"
+      ]
+    }
+  },
+  {
+    "id": "comandos-basicos-do-linux",
+    "data": {
+      "title": "Comandos Básicos do Linux: Guia Passo a Passo para Quem Nunca Usou o Terminal",
+      "seoTitle": "Comandos Básicos do Linux: Passo a Passo para Iniciantes",
+      "description": "Comandos básicos do Linux do zero: navegar, criar, copiar e apagar arquivos. Guia passo a passo com exemplos práticos para iniciantes.",
+      "category": "Sistemas",
+      "date": "2026-08-07T14:54:15.000Z",
+      "updated": "2026-11-06T01:06:00.000Z",
+      "readingTime": "7 min",
+      "image": "./images/linux.webp",
+      "imageAlt": "Comandos Básicos do Linux: Guia Passo a Passo para Quem Nunca Usou o Terminal",
+      "tags": [
+        "Linux",
+        "Comandos do Linux",
+        "Terminal",
+        "Sistemas Operacionais",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "como-estudar-informatica-para-concurso",
+    "data": {
+      "title": "Como Estudar Informática para Concurso: Básico ao Avançado",
+      "seoTitle": "Como Estudar Informática para Concurso: Passo a Passo",
+      "description": "Como estudar informática para concurso do básico ao avançado: ordem certa, prática, questões e tópicos que crescem, como IPv6, IA e criptomoedas.",
+      "category": "Dicas",
+      "date": "2026-10-17T12:20:00.000Z",
+      "updated": "2026-11-02T19:31:00.000Z",
+      "tags": [
+        "como estudar informática para concurso",
+        "plano de estudo",
+        "noções de informática",
+        "concurso público",
+        "caderno de erros",
+        "informática avançada"
+      ],
+      "readingTime": "15 min",
+      "related": [
+        "nocoes-de-informatica",
+        "como-estudar-para-concurso",
+        "informatica-para-concursos-5-duvidas-prova",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica"
+      ],
+      "image": "./images/como-estudar-informatica-para-concurso-simbolos.webp",
+      "imageAlt": "Homem estudando informática para concurso em um notebook, com ícones de Windows, Linux, pacote de escritório, redes, nuvem e inteligência artificial flutuando ao redor e o título Informática para Concursos"
+    }
+  },
+  {
+    "id": "como-estudar-para-concurso",
+    "data": {
+      "title": "Como Estudar para Concurso Faltando Menos de 15 Dias para a Prova",
+      "seoTitle": "Como Estudar para Concurso Faltando Menos de 15 Dias",
+      "description": "Como estudar para concurso faltando menos de 15 dias? Veja o plano dia a dia, o que priorizar, como treinar com questões e os erros",
+      "category": "Dicas",
+      "date": "2026-10-02T17:38:54.000Z",
+      "updated": "2026-10-02T14:58:04.000Z",
+      "readingTime": "12 min",
+      "image": "./images/Como-Estudar-para-Concurso.webp",
+      "imageAlt": "Como Estudar para Concurso",
+      "tags": [
+        "Como Estudar",
+        "Plano de Estudo",
+        "Reta Final",
+        "Concurso Público"
+      ]
+    }
+  },
+  {
+    "id": "compactacao-de-arquivos-zip-rar-7z-concursos",
+    "data": {
+      "title": "Compactação de Arquivos: ZIP, RAR e 7z para Concursos",
+      "description": "Compactação de arquivos para concursos: ZIP, RAR, 7z e GZ/TAR, compressão com e sem perda, senha em ZIP e as pegadinhas mais comuns das bancas.",
+      "category": "Arquivos",
+      "date": "2026-10-24T11:05:00.000Z",
+      "readingTime": "9 min",
+      "image": "./images/compactacao-de-arquivos-zip-rar-7z-concursos.webp",
+      "imageAlt": "Pasta de documentos sendo compactada em um arquivo ZIP na tela de um notebook, com pendrive e HD externo ao lado sobre a mesa",
+      "tags": [
+        "Compactação de Arquivos",
+        "ZIP",
+        "RAR",
+        "7z",
+        "GZ",
+        "TAR",
+        "Arquivos e Pastas",
+        "Noções de Informática"
+      ],
+      "related": [
+        "tipos-de-arquivo",
+        "sistemas-de-arquivos",
+        "informatica-concursos-gerenciamento-arquivos-pastas",
+        "simulado-arquivos"
+      ]
+    }
+  },
+  {
+    "id": "concurso-anpd-2027",
+    "data": {
+      "title": "Concurso ANPD 2027: edital, vagas de TI e cronograma de estudos",
+      "seoTitle": "Concurso ANPD 2027: edital e vagas de TI",
+      "description": "Veja o edital ANPD 2027, as 5 vagas de TI, requisitos, etapas, conteúdo específico e um cronograma de estudos até a prova Cebraspe.",
+      "category": "Concursos",
+      "date": "2026-12-22T15:00:00.000Z",
+      "updated": "2026-12-26T19:48:24.087Z",
+      "readingTime": "8 min",
+      "image": "./images/concurso-anpd-2027-fachada-sem-estudante.png",
+      "imageAlt": "Imagem ilustrativa da fachada identificada como ANPD, com pessoas ao fundo",
+      "draft": false,
+      "tags": [
+        "Concurso ANPD 2027",
+        "Cebraspe",
+        "Tecnologia da Informação",
+        "Proteção de Dados"
+      ],
+      "related": [
+        "concursos-publicos-2027",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "como-estudar-informatica-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "concurso-banco-do-nordeste-2027",
+    "data": {
+      "title": "Concurso Banco do Nordeste 2027: conteúdo de informática e como estudar",
+      "seoTitle": "Concurso Banco do Nordeste 2027: conteúdo de informática",
+      "description": "Concurso Banco do Nordeste 2027: confira a banca FGV, a previsão de informática, o que aguarda edital e um roteiro de estudos para Analista Bancário.",
+      "category": "Concursos",
+      "date": "2026-12-25T23:55:00.000Z",
+      "draft": false,
+      "readingTime": "10 min",
+      "image": "./images/concurso-banco-do-nordeste-2027-fachada.webp",
+      "imageAlt": "Imagem ilustrativa da fachada de uma agência do Banco do Nordeste, com identificação do banco e entrada acessível",
+      "tags": [
+        "Concurso Banco do Nordeste 2027",
+        "BNB 2027",
+        "Informática para Concursos",
+        "FGV",
+        "Analista Bancário",
+        "Competências Digitais"
+      ],
+      "related": [
+        "como-estudar-informatica-para-concurso",
+        "nocoes-de-informatica",
+        "concursos-publicos-2027"
+      ]
+    }
+  },
+  {
+    "id": "concurso-bombeiro-maranhao",
+    "data": {
+      "title": "Concurso Bombeiro Maranhão não terá informática, mas terá inglês: dicas para a prova de domingo",
+      "seoTitle": "Concurso Bombeiro Maranhão: sem Informática, com Inglês",
+      "description": "Concurso Bombeiro Maranhão não terá informática, mas terá inglês. Veja o que o edital cobra, como a prova é estruturada e dicas para domingo.",
+      "category": "Dicas",
+      "date": "2026-10-15T23:55:00.000Z",
+      "readingTime": "6 min",
+      "image": "./images/concurso-bombeiro-maranhao.webp",
+      "imageAlt": "Candidato estudando inglês para o concurso de bombeiro do Maranhão, com capacete de bombeiro sobre a mesa",
+      "tags": [
+        "Bombeiro MA",
+        "CBM MA",
+        "Cebraspe",
+        "Inglês",
+        "Edital"
+      ],
+      "related": [
+        "informatica-cebraspe-pm-ma-2026",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "como-estudar-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "concurso-da-prefeitura-da-sua-cidade-informatica",
+    "data": {
+      "title": "Concurso da Prefeitura da Sua Cidade: Informática para Nível Médio e Superior",
+      "seoTitle": "Concurso da Prefeitura: Informática Nível Médio e Superior",
+      "description": "Estude informática para o concurso da prefeitura da sua cidade com duas apostilas em capítulos, exemplos, exercícios e revisão para nível médio e superior.",
+      "category": "Dicas",
+      "date": "2026-12-29T15:00:00.000Z",
+      "readingTime": "35 min",
+      "image": "./images/concurso-prefeitura-da-sua-cidade-informatica.webp",
+      "imageAlt": "Fachada ilustrativa de uma prefeitura municipal em uma cidade brasileira",
+      "tags": [
+        "Concurso da Prefeitura da Sua Cidade",
+        "Informática",
+        "Nível Médio",
+        "Nível Superior",
+        "Concursos Municipais"
+      ]
+    }
+  },
+  {
+    "id": "concurso-ibge-2026",
+    "data": {
+      "title": "Concurso IBGE 2026: edital, 27.279 vagas e salário de recenseador",
+      "seoTitle": "Concurso IBGE 2026: edital e 27.279 vagas de recenseador",
+      "description": "Veja as 27.279 vagas de recenseador do IBGE, os requisitos, a remuneração por produtividade e o cronograma da seleção organizada pela Cesgranrio.",
+      "category": "Concursos",
+      "date": "2026-11-09T20:42:00.000Z",
+      "updated": "2026-11-27T13:00:00.000Z",
+      "draft": false,
+      "readingTime": "9 min",
+      "tags": [
+        "IBGE 2026",
+        "Recenseador",
+        "Cesgranrio",
+        "Ensino Fundamental",
+        "Censo Agropecuário"
+      ],
+      "image": "./images/concurso-ibge-2026-recenseadora-em-campo.webp",
+      "imageAlt": "Ilustração de uma recenseadora usando um dispositivo de coleta ao lado de uma porteira em área rural",
+      "related": [
+        "conteudo-programatico-ibge-recenseador-2026",
+        "concursos-publicos-2027"
+      ]
+    }
+  },
+  {
+    "id": "concurso-inss-2027",
+    "data": {
+      "title": "Concurso INSS 2027: situação atual e o que estudar pelo último edital",
+      "seoTitle": "Concurso INSS 2027: último edital, matérias e salários",
+      "description": "Concurso INSS 2027 sem edital confirmado: veja a banca do último concurso de Técnico, conteúdo programático, Informática e salários de referência.",
+      "category": "Concursos",
+      "date": "2026-12-19T12:00:00.000Z",
+      "updated": "2026-12-26T20:07:33.189Z",
+      "draft": false,
+      "readingTime": "12 min",
+      "image": "./images/concurso-inss-2027-fachada.png",
+      "imageAlt": "Imagem ilustrativa da fachada de uma unidade do INSS",
+      "tags": [
+        "Concurso INSS 2027",
+        "INSS",
+        "Técnico do Seguro Social",
+        "Analista do Seguro Social",
+        "Conteúdo programático",
+        "Informática"
+      ],
+      "related": [
+        "como-estudar-para-concurso",
+        "como-estudar-informatica-para-concurso",
+        "concursos-publicos-2027"
+      ]
+    }
+  },
+  {
+    "id": "concurso-petrobras-2026",
+    "data": {
+      "title": "Concurso Petrobras 2026: Edital Ainda Não Saiu, o Que se Sabe e Como Estudar",
+      "seoTitle": "Concurso Petrobras 2026: Edital, Banca e Como Estudar",
+      "description": "Concurso Petrobras 2026 ainda sem edital: banca Cesgranrio, PDV de 1.100 saídas, o exemplo da Transpetro e um plano de estudo para começar já.",
+      "category": "Concursos",
+      "date": "2026-10-31T23:40:00.000Z",
+      "updated": "2026-11-01T00:43:00.000Z",
+      "readingTime": "7 min",
+      "tags": [
+        "Petrobras 2026",
+        "Cesgranrio",
+        "Transpetro",
+        "Edital",
+        "Como Estudar"
+      ],
+      "image": "./images/concurso-petrobras-2026.webp",
+      "imageAlt": "Candidato estudando à noite com notebook, apostilas e um capacete de segurança sobre a mesa, ao lado de uma janela com uma plataforma de petróleo ao fundo",
+      "related": [
+        "como-estudar-para-concurso",
+        "nocoes-de-informatica",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica"
+      ]
+    }
+  },
+  {
+    "id": "concurso-pm-pe-2026",
+    "data": {
+      "title": "Concurso PM PE 2026: Edital, 1.250 Vagas de Soldado e Informática",
+      "seoTitle": "Concurso PM PE 2026: Edital, 1.250 Vagas e Informática",
+      "description": "Edital da PM PE 2026 publicado: 1.250 vagas para Soldado, banca AOCP, inscrições até 5 de novembro e o que estudar de Informática para a prova.",
+      "category": "Concursos",
+      "date": "2026-10-12T15:40:00.000Z",
+      "readingTime": "8 min",
+      "tags": [
+        "PM PE 2026",
+        "Soldado",
+        "AOCP",
+        "Edital",
+        "Noções de Informática"
+      ],
+      "image": "./images/concurso-pm-pe-2026.webp",
+      "imageAlt": "Candidato a Soldado da Polícia Militar estudando com notebook, edital impresso e caderno de anotações sobre a mesa",
+      "related": [
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "como-estudar-para-concurso",
+        "nocoes-de-informatica"
+      ]
+    }
+  },
+  {
+    "id": "concurso-policia-civil-cebraspe-informatica",
+    "data": {
+      "title": "Concurso Polícia Civil: destrinchando a Informática da Cebraspe",
+      "seoTitle": "Concurso Polícia Civil: a Informática da Cebraspe",
+      "description": "Concurso Polícia Civil MA (Cebraspe): conteúdo programático de Informática tópico por tópico, 12 questões de múltipla escolha e como estudar.",
+      "category": "Concursos",
+      "date": "2026-10-19T23:55:00.000Z",
+      "updated": "2026-10-19T23:58:00.000Z",
+      "readingTime": "10 min",
+      "tags": [
+        "Concurso Polícia Civil",
+        "PC MA",
+        "Oficial Investigador",
+        "Cebraspe",
+        "Conteúdo Programático",
+        "Edital",
+        "Noções de Informática"
+      ],
+      "image": "./images/Concurso-Policia-Civil-Cebraspe.webp",
+      "imageAlt": "Policial civil sentado à mesa lendo o edital de Informática na tela do computador",
+      "related": [
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "nocoes-de-informatica",
+        "como-estudar-informatica-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "concurso-prf-administrativo-2026",
+    "data": {
+      "title": "Concurso PRF Administrativo 2026: 264 Vagas Solicitadas",
+      "seoTitle": "Concurso PRF Administrativo 2026: 264 vagas solicitadas",
+      "description": "Concurso PRF administrativo 2026 tem 264 vagas solicitadas, segundo o Gran. Veja situação, remuneração, requisitos e como estudar antes do edital.",
+      "category": "Concursos",
+      "date": "2026-11-17T13:10:09.000Z",
+      "draft": false,
+      "readingTime": "8 min",
+      "tags": [
+        "PRF Administrativo",
+        "Agente Administrativo",
+        "Nível Médio",
+        "Concurso Solicitado",
+        "Noções de Informática"
+      ],
+      "image": "./images/concurso-prf-administrativo-2026.webp",
+      "imageAlt": "Candidata estudando com notebook, caderno e livros em uma mesa iluminada pela janela",
+      "related": [
+        "nocoes-de-informatica",
+        "como-estudar-para-concurso",
+        "como-estudar-informatica-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "concurso-receita-federal-2027-fgv",
+    "data": {
+      "title": "Concurso Receita Federal 2027: edital, informática e provas",
+      "seoTitle": "Concurso Receita Federal 2027: edital e Informática",
+      "description": "Edital da Receita Federal publicado: confira vagas, inscrições, prova da FGV e o conteúdo de Fluência em Dados para Auditor e Analista.",
+      "category": "Concursos",
+      "date": "2026-12-08T13:00:00.000Z",
+      "updated": "2026-12-23T01:00:00.000Z",
+      "draft": false,
+      "readingTime": "9 min",
+      "image": "./images/concurso-receita-federal-2027.webp",
+      "imageAlt": "Placa da Receita Federal em primeiro plano e edifício moderno entre árvores sob céu azul",
+      "tags": [
+        "Concurso Receita Federal 2027",
+        "FGV",
+        "Auditor-Fiscal",
+        "Analista-Tributário",
+        "Fluência em Dados",
+        "Informática"
+      ],
+      "related": [
+        "como-estudar-informatica-para-concurso",
+        "concursos-publicos-2027",
+        "informatica-para-concursos-5-duvidas-prova"
+      ]
+    }
+  },
+  {
+    "id": "concurso-trt-8-2026",
+    "data": {
+      "title": "Concurso TRT 8 2026: Edital e o que Cai de Informática na FCC",
+      "seoTitle": "Concurso TRT 8 2026: Edital e Informática na FCC",
+      "description": "Edital do TRT 8 2026 publicado: 24 cargos, banca FCC, inscrições até 5 de novembro e o conteúdo oficial de Informática, com Windows e Google Workspace.",
+      "category": "Concursos",
+      "date": "2026-10-13T10:00:00.000Z",
+      "readingTime": "9 min",
+      "tags": [
+        "TRT 8 2026",
+        "FCC",
+        "Analista Judiciário",
+        "Técnico Judiciário",
+        "Noções de Informática"
+      ],
+      "image": "./images/concurso-trt-8-2026.webp",
+      "imageAlt": "Candidata estudando em uma mesa organizada com notebook, edital impresso, livros de legislação e uma pequena estátua da balança da justiça",
+      "related": [
+        "nocoes-de-informatica",
+        "como-estudar-para-concurso",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica"
+      ]
+    }
+  },
+  {
+    "id": "concursos-publicos-2027",
+    "data": {
+      "title": "Concursos públicos 2027: editais, previsões e como estudar informática",
+      "seoTitle": "Concursos públicos 2027: editais, previsões e estudos",
+      "description": "Concursos públicos 2027: veja editais, previsões, o concurso BNB e links para estudar informática, consultar conteúdos e organizar sua preparação.",
+      "category": "Concursos",
+      "date": "2026-12-21T19:30:00.000Z",
+      "updated": "2026-12-26T00:54:30.504Z",
+      "draft": false,
+      "readingTime": "8 min",
+      "image": "./images/concursos-publicos-2027-sala-de-prova.webp",
+      "imageAlt": "Imagem ilustrativa de candidatos adultos fazendo prova de concurso público em uma sala com carteiras individuais",
+      "tags": [
+        "Concursos públicos 2027",
+        "Concursos 2027",
+        "PLOA 2027",
+        "Editais Abertos",
+        "Informática para Concursos"
+      ],
+      "related": [
+        "concurso-receita-federal-2027-fgv",
+        "concurso-inss-2027",
+        "como-estudar-informatica-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "conteudo-programatico-ibge-recenseador-2026",
+    "data": {
+      "title": "Conteúdo programático do IBGE Recenseador 2026 e 40 questões interativas",
+      "seoTitle": "IBGE Recenseador 2026: conteúdo programático e 40 questões",
+      "description": "Estude o Anexo III do IBGE Recenseador 2026 com exemplos resolvidos e 40 questões interativas e comentadas de Português, Matemática e Conhecimentos Técnicos.",
+      "category": "Concursos",
+      "date": "2026-11-26T15:00:00.000Z",
+      "updated": "2026-12-10T00:00:00.000Z",
+      "readingTime": "6 min",
+      "tags": [
+        "IBGE 2026",
+        "Recenseador",
+        "Cesgranrio",
+        "Censo Agropecuário"
+      ],
+      "image": "./images/ibge-recenseador-2026-visita-em-campo.webp",
+      "imageAlt": "Recenseador jovem de frente, com aparelho de coleta na mão, batendo à porta de uma casa",
+      "related": [
+        "concurso-ibge-2026",
+        "como-estudar-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "excel-em-concursos-publicos",
+    "data": {
+      "title": "Excel para Concursos: o que realmente cai na prova",
+      "description": "Aprenda Excel para concursos públicos com aula objetiva, funções mais cobradas, atalhos, referências e 10 questões ao final do artigo",
+      "category": "Office",
+      "date": "2026-07-30T22:10:23.000Z",
+      "updated": "2026-11-19T02:01:00.000Z",
+      "readingTime": "12 min",
+      "image": "./images/excel.webp",
+      "imageAlt": "Excel",
+      "tags": [
+        "Excel",
+        "Microsoft Office",
+        "Planilhas",
+        "Fórmulas",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "fonte-de-alimentacao-nobreak-estabilizador-concursos",
+    "data": {
+      "title": "Fonte de Alimentação, Nobreak e Estabilizador: Diferenças para Concursos",
+      "seoTitle": "Fonte, Nobreak e Estabilizador: Diferenças em Concursos",
+      "description": "Entenda a função da fonte de alimentação do computador e diferencie nobreak, estabilizador e filtro de linha nas questões de informática.",
+      "category": "Hardware",
+      "date": "2026-11-18T18:00:00.000Z",
+      "updated": "2026-11-18T22:45:00.000Z",
+      "readingTime": "9 min",
+      "draft": false,
+      "image": "./images/fonte-de-alimentacao-nobreak-estabilizador-concursos.webp",
+      "imageAlt": "Fonte ATX com cabos, nobreak com visor e estabilizador com tomadas, lado a lado em uma bancada",
+      "tags": [
+        "Hardware",
+        "Fonte de alimentação",
+        "Nobreak",
+        "Estabilizador",
+        "Concursos"
+      ],
+      "related": [
+        "hardware-para-concursos",
+        "perifericos-entrada-saida-concurso",
+        "simulado-hardware"
+      ]
+    }
+  },
+  {
+    "id": "formulas-do-excel",
+    "data": {
+      "title": "Revisão de Fórmulas do Excel para Concurso 2026",
+      "description": "Revise fórmulas do Excel para o CEBRASPE com 10 questões comentadas: SOMA, MÉDIA, SE, CONT.SE, PROCV e referências. Ideal para concurso 2026.",
+      "category": "Office",
+      "date": "2026-08-19T15:54:36.000Z",
+      "updated": "2026-11-19T02:01:00.000Z",
+      "readingTime": "11 min",
+      "image": "./images/revisao-excel.webp",
+      "imageAlt": "Revisão de Fórmulas do Excel",
+      "tags": [
+        "Excel",
+        "Fórmulas do Excel",
+        "Cebraspe",
+        "Microsoft Office",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "hardware-para-concursos",
+    "data": {
+      "title": "Hardware para Concursos: o que a banca cobra e como estudar cada componente",
+      "seoTitle": "Hardware para Concursos: o que a Banca Cobra",
+      "description": "Hardware para concursos sem decoreba: entenda processador, memórias, armazenamento e periféricos, com as pegadinhas das bancas.",
+      "category": "Hardware",
+      "date": "2026-08-02T14:34:38.000Z",
+      "updated": "2026-09-22T19:17:55.000Z",
+      "readingTime": "16 min",
+      "image": "./images/hardware.webp",
+      "imageAlt": "hardware para concursos",
+      "tags": [
+        "Hardware",
+        "Processador",
+        "Memória",
+        "Componentes do Computador",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "hd-ssd-nvme-armazenamento-concursos",
+    "data": {
+      "title": "HD, SSD e NVMe: Armazenamento de Dados para Concursos",
+      "seoTitle": "HD, SSD e NVMe: Armazenamento de Dados para Concursos",
+      "description": "Entenda HD, SSD, NVMe, pendrive e RAID: como cada armazenamento funciona, as diferenças de velocidade e o que as bancas cobram.",
+      "category": "Hardware",
+      "date": "2026-10-21T17:30:00.000Z",
+      "readingTime": "9 min",
+      "image": "./images/hd-ssd-nvme-armazenamento-concursos.webp",
+      "imageAlt": "HD, SSD M.2 NVMe e pendrive lado a lado, representando os dispositivos de armazenamento de dados do computador",
+      "tags": [
+        "HD",
+        "SSD",
+        "NVMe",
+        "Armazenamento",
+        "RAID",
+        "Hardware",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "informatica-cebraspe-pm-ma-2026",
+    "data": {
+      "title": "10 dicas para gabaritar a prova de Informática da Cebraspe PM MA 2026",
+      "seoTitle": "10 Dicas para Gabaritar Informática Cebraspe PM MA 2026",
+      "description": "10 dicas para gabaritar Informática na Cebraspe PM MA 2026: revisão por blocos, pegadinhas da banca e simulados para a véspera da prova.",
+      "category": "Dicas",
+      "date": "2026-09-28T22:00:10.000Z",
+      "updated": "2026-09-28T19:09:33.000Z",
+      "readingTime": "19 min",
+      "image": "./images/Cebraspe-PM-MA-2026.webp",
+      "imageAlt": "Cebraspe PM MA 2026",
+      "tags": [
+        "PM MA 2026",
+        "Cebraspe",
+        "Dicas de Prova",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "informatica-concursos-gerenciamento-arquivos-pastas",
+    "data": {
+      "title": "Organização de Arquivos, Pastas e Programas para Concursos",
+      "description": "Organização de arquivos, pastas e programas para concursos: caminhos, copiar x mover, atalhos, Lixeira, extensões e as pegadinhas que as bancas cobram.",
+      "category": "Arquivos",
+      "date": "2026-08-06T23:46:34.000Z",
+      "updated": "2026-09-21T19:04:37.000Z",
+      "readingTime": "24 min",
+      "image": "./images/Organizacao-de-Arquivos.webp",
+      "imageAlt": "Organização de Arquivos",
+      "tags": [
+        "Arquivos e Pastas",
+        "Gerenciamento de Arquivos",
+        "Windows",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "informatica-edital-concurso-maranhao-fcc-2026",
+    "data": {
+      "title": "Informática no concurso do Maranhão: conteúdo para nível superior e médio",
+      "seoTitle": "Informática no concurso MA 2026: nível superior e médio",
+      "description": "Veja o conteúdo de Informática do edital FCC do Maranhão organizado por nível superior e médio, com cargos, exceções e roteiro de estudos.",
+      "category": "Concursos",
+      "date": "2026-12-03T18:55:00.000Z",
+      "draft": false,
+      "readingTime": "9 min",
+      "image": "./images/concurso-maranhao-capa.webp",
+      "imageAlt": "Candidatos concentrados fazem uma prova em sala com uma grande bandeira do Maranhão ao fundo",
+      "tags": [
+        "Concurso Maranhão 2026",
+        "SEDUC-MA",
+        "FCC",
+        "Informática",
+        "Nível Médio",
+        "Nível Superior"
+      ],
+      "related": [
+        "concurso-bombeiro-maranhao",
+        "windows-vs-linux-para-concursos",
+        "backup-seguranca-da-informacao"
+      ]
+    }
+  },
+  {
+    "id": "informatica-para-concursos-5-duvidas-prova",
+    "data": {
+      "title": "Informática para concursos: 5 confusões clássicas e como a banca as cobra",
+      "seoTitle": "Informática para Concursos: 5 Confusões Clássicas da Prova",
+      "description": "Malware, backup, redes, Lixeira e Excel: veja as 5 dúvidas de informática para concursos que mais confundem o candidato e como a banca cobra.",
+      "category": "Dicas",
+      "date": "2026-09-29T14:44:38.000Z",
+      "updated": "2026-09-29T11:58:50.000Z",
+      "readingTime": "9 min",
+      "image": "./images/informatica-para-concursos.webp",
+      "imageAlt": "Informática para concursos: 5 confusões clássicas e como a banca as cobra",
+      "tags": [
+        "Pegadinhas de Prova",
+        "Dúvidas Comuns",
+        "Concurso Público",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "libreoffice-para-concursos",
+    "data": {
+      "title": "LibreOffice para Concursos: aula completa com história, programas e atalhos",
+      "seoTitle": "LibreOffice para Concursos: Aula Completa e Atalhos",
+      "description": "LibreOffice para concursos: aprenda a história do BrOffice, os 6 aplicativos da suíte, as extensões ODF e os atalhos que mais caem em provas.",
+      "category": "Office",
+      "date": "2026-09-23T16:57:07.000Z",
+      "updated": "2026-09-23T13:57:08.000Z",
+      "readingTime": "12 min",
+      "image": "./images/libreoffice.webp",
+      "imageAlt": "LibreOffice",
+      "tags": [
+        "LibreOffice",
+        "BrOffice",
+        "Software Livre",
+        "Microsoft Office",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "linux-para-concursos",
+    "data": {
+      "title": "Linux para Concursos: o Guia Completo do que Cai na Prova",
+      "seoTitle": "Linux para Concursos: o que Cai na Prova da Cebraspe",
+      "description": "Entenda por que a Cebraspe cobra tanto Linux, veja kernel, distribuições e comandos essenciais e treine com 10 questões de Certo ou Errado.",
+      "category": "Sistemas",
+      "date": "2026-09-26T15:22:06.000Z",
+      "updated": "2026-11-06T01:06:00.000Z",
+      "readingTime": "17 min",
+      "image": "./images/image-1.webp",
+      "imageAlt": "Pinguim do Linux ao lado de um terminal com os comandos mais cobrados em concursos",
+      "tags": [
+        "Linux",
+        "Kernel",
+        "Distribuições Linux",
+        "Sistemas Operacionais",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "lixeira-do-windows-para-concursos",
+    "data": {
+      "title": "Lixeira do Windows para concursos: Delete, Shift + Delete e restauração",
+      "seoTitle": "Lixeira do Windows para concursos: Delete e restauração",
+      "description": "Entenda quando um arquivo vai para a Lixeira do Windows, o que muda com Shift + Delete e como restaurar itens. Treine com 8 questões comentadas.",
+      "category": "Arquivos",
+      "date": "2026-12-18T19:02:00.000Z",
+      "readingTime": "6 min",
+      "image": "./images/lixeira-do-windows-para-concursos.webp",
+      "imageAlt": "Ilustração de um documento sendo restaurado de uma lixeira digital na tela de um notebook, com um pendrive ao lado",
+      "tags": [
+        "Windows",
+        "Lixeira",
+        "Explorador de Arquivos",
+        "OneDrive",
+        "Noções de Informática"
+      ],
+      "related": [
+        "informatica-concursos-gerenciamento-arquivos-pastas",
+        "windows-10-para-concursos",
+        "simulado-arquivos",
+        "backup-seguranca-da-informacao"
+      ]
+    }
+  },
+  {
+    "id": "malwares-e-ameacas-seguranca-da-informacao",
+    "data": {
+      "title": "Malwares e Ameaças: Introdução Completa para Concursos",
+      "description": "Entenda o que são malwares, quais os principais tipos e como cada um ataca. Guia completo para concursos, com exemplos e questões comentadas.",
+      "category": "Segurança",
+      "date": "2026-07-29T22:50:50.000Z",
+      "updated": "2026-09-15T18:52:01.000Z",
+      "readingTime": "8 min",
+      "image": "./images/Malwares-1.webp",
+      "imageAlt": "Malwares",
+      "tags": [
+        "Malware",
+        "Vírus",
+        "Segurança da Informação",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "microsoft-office-para-concursos",
+    "data": {
+      "title": "Microsoft Office para concursos: o que mais cai e 50 questões interativas",
+      "seoTitle": "Microsoft Office para concursos: o que cai + 50 questões",
+      "description": "Saiba o que estudar de Word, Excel, PowerPoint, Outlook e Access para concursos e pratique com 50 questões interativas com gabarito comentado.",
+      "category": "Office",
+      "date": "2026-12-14T12:25:00.000Z",
+      "readingTime": "10 min",
+      "image": "./images/microsoft-office-para-concursos.webp",
+      "imageAlt": "Ícones de aplicativos do Microsoft Office saindo da tela do notebook em 3D com o destaque +50 questões",
+      "tags": [
+        "Microsoft Office",
+        "Microsoft 365",
+        "Word",
+        "Excel",
+        "PowerPoint",
+        "Outlook",
+        "Access"
+      ],
+      "related": [
+        "microsoft-word-para-concursos",
+        "excel-em-concursos-publicos",
+        "powerpoint-o-que-cai-nos-concursos"
+      ]
+    }
+  },
+  {
+    "id": "microsoft-word-para-concursos",
+    "data": {
+      "title": "Microsoft Word para Concursos: Aula Prática com o que Mais Cai em Prova",
+      "seoTitle": "Microsoft Word para Concursos: o que Mais Cai em Prova",
+      "description": "Revisão de Microsoft Word para concursos: interface, formatação, atalhos em português x inglês, quebra de seção e as pegadinhas das bancas.",
+      "category": "Office",
+      "date": "2026-09-26T00:40:31.000Z",
+      "updated": "2026-10-05T13:40:00.000Z",
+      "readingTime": "15 min",
+      "image": "./images/Word.webp",
+      "imageAlt": "Microsoft Word para Concursos",
+      "tags": [
+        "Word",
+        "Microsoft Office",
+        "Editor de Texto",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "nocoes-de-informatica",
+    "data": {
+      "title": "Noções de Informática para Concursos: o Guia Completo com os 5 Blocos que Caem em Prova",
+      "seoTitle": "Noções de Informática para Concursos: Guia Completo",
+      "description": "Noções de informática para concursos: os 5 blocos, o que muda no nível médio e superior, como cada banca cobra e um roteiro de estudo com simulados.",
+      "category": "Dicas",
+      "date": "2026-09-26T00:59:54.000Z",
+      "updated": "2026-11-01T01:15:00.000Z",
+      "readingTime": "23 min",
+      "image": "./images/nocoes-de-informatica-capa.webp",
+      "imageAlt": "Concurseiro visto de costas escrevendo em um caderno a lista de temas de noções de informática: sistema Windows, sistema Linux, segurança da informação, pacote Office, redes de computadores e inteligência artificial",
+      "tags": [
+        "Noções de Informática",
+        "Concurso Público",
+        "Roteiro de Estudo",
+        "Simulado",
+        "Nível Médio",
+        "Nível Superior"
+      ]
+    }
+  },
+  {
+    "id": "o-que-e-extranet",
+    "data": {
+      "title": "O que é Extranet? Diferença para Intranet e Internet",
+      "description": "O que é extranet: conceito, como funciona o acesso de parceiros, diferença para intranet e internet e as pegadinhas mais cobradas em concursos.",
+      "category": "Redes",
+      "date": "2026-09-13T19:35:26.000Z",
+      "updated": "2026-10-31T13:37:00.000Z",
+      "tags": [
+        "extranet",
+        "intranet",
+        "internet",
+        "redes de computadores",
+        "concurso público"
+      ],
+      "readingTime": "10 min",
+      "image": "./images/extranet.webp",
+      "imageAlt": "O Que É Extranet"
+    }
+  },
+  {
+    "id": "operadores-de-busca",
+    "data": {
+      "title": "Operadores de busca do Google: os comandos que todo concurseiro deve dominar",
+      "seoTitle": "Operadores de Busca do Google: Comandos para Concursos",
+      "description": "Operadores de busca do Google com comandos prontos para copiar e testar no navegador: aspas, site:, filetype: e mais. Ideal para concursos.",
+      "category": "Redes",
+      "date": "2026-09-19T15:24:16.000Z",
+      "updated": "2026-09-26T19:14:50.000Z",
+      "readingTime": "10 min",
+      "image": "./images/operadores-de-busca.webp",
+      "imageAlt": "operadores de busca",
+      "tags": [
+        "Operadores de Busca",
+        "Google",
+        "Internet",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "perifericos-entrada-saida-concurso",
+    "data": {
+      "title": "Periféricos de Entrada e Saída: o que cai em concursos",
+      "description": "Periféricos de entrada e saída em concursos: aprenda a classificar teclado, monitor, scanner, pendrive e multifuncional e evite as pegadinhas",
+      "category": "Hardware",
+      "date": "2026-08-15T13:45:35.000Z",
+      "updated": "2026-10-31T14:00:00.000Z",
+      "readingTime": "8 min",
+      "image": "./images/Perifericos.webp",
+      "imageAlt": "Periféricos de entrada e saída: teclado, mouse, monitor, scanner e impressora",
+      "tags": [
+        "Periféricos",
+        "Entrada e Saída",
+        "Hardware",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "permissoes-linux-chmod-concursos",
+    "data": {
+      "title": "Permissões no Linux: chmod 755, rwx e Questões de Concurso",
+      "seoTitle": "Permissões no Linux (chmod 755) para Concursos",
+      "description": "Permissões no Linux para concursos: como ler o ls -l, calcular o chmod 755, o x em diretórios, chown, umask e 12 questões comentadas.",
+      "category": "Sistemas",
+      "date": "2026-11-05T23:50:00.000Z",
+      "readingTime": "11 min",
+      "tags": [
+        "permissões no Linux",
+        "chmod",
+        "chmod 755",
+        "Linux para concursos",
+        "rwx",
+        "Noções de Informática"
+      ],
+      "image": "./images/permissoes-linux-chmod-concursos.webp",
+      "imageAlt": "Homem estudando permissões no Linux em um notebook, com o pinguim do Linux, ícones de usuário, grupo, cadeado, olho, lápis e engrenagem flutuando ao redor e o título Permissões no Linux chmod 755",
+      "related": [
+        "linux-para-concursos",
+        "comandos-basicos-do-linux",
+        "simulado-sistemas",
+        "windows-vs-linux-para-concursos"
+      ]
+    }
+  },
+  {
+    "id": "powerpoint-o-que-cai-nos-concursos",
+    "data": {
+      "title": "Power Point para concursos: atalhos, temas e como estudar",
+      "description": "Revise o que cai de PowerPoint nos concursos: modos de exibição, formatos de arquivo, atalhos, slide mestre e as pegadinhas que as bancas mais cobram.",
+      "category": "Office",
+      "date": "2026-08-01T03:42:47.000Z",
+      "updated": "2026-10-26T23:48:00.000Z",
+      "readingTime": "10 min",
+      "image": "./images/slide.webp",
+      "imageAlt": "Power Point",
+      "tags": [
+        "PowerPoint",
+        "Microsoft Office",
+        "Apresentações",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "previsao-concurso-policia-federal",
+    "data": {
+      "title": "Previsão concurso Polícia Federal 2027: edital e preparação",
+      "seoTitle": "Previsão concurso Polícia Federal 2027: próximo edital",
+      "description": "Veja a situação do concurso PF 2027, os 600 cargos criados, o que falta para um novo edital e como estudar Informática pelo último concurso Cebraspe.",
+      "category": "Concursos",
+      "date": "2026-11-02T19:45:00.000Z",
+      "updated": "2026-12-30T19:20:22.949Z",
+      "readingTime": "8 min",
+      "tags": [
+        "Previsão Concurso Polícia Federal",
+        "Concurso PF 2027",
+        "Próximo Edital",
+        "Cebraspe",
+        "Agente de Polícia Federal",
+        "Noções de Informática"
+      ],
+      "image": "./images/concurso-policia-federal-fachada-oficial.jpg",
+      "imageAlt": "Fachada de vidro da sede da Polícia Federal em Brasília, com os brasões da instituição nas duas torres",
+      "related": [
+        "concursos-publicos-2027",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "como-estudar-informatica-para-concurso",
+        "nocoes-de-informatica"
+      ]
+    }
+  },
+  {
+    "id": "questoes-cebraspe-informatica",
+    "data": {
+      "title": "Questões Cebraspe: o que revisar em informática para a prova",
+      "seoTitle": "Questões Cebraspe: o que revisar em informática para a prova",
+      "description": "Resolva 12 questões Cebraspe de informática com gabarito comentado. Revise seis temas, evite pegadinhas e treine com correção imediata.",
+      "category": "Dicas",
+      "date": "2026-12-26T20:28:26.604Z",
+      "updated": "2026-12-26T02:19:00.000Z",
+      "draft": false,
+      "readingTime": "8 min",
+      "image": "./images/questoes-cebraspe-informatica.webp",
+      "imageAlt": "Mockup da apostila Questões Cebraspe de Informática sobre uma mesa de estudo com caderno, caneta e luminária",
+      "tags": [
+        "questões Cebraspe",
+        "Informática para concursos",
+        "Certo ou Errado",
+        "Questões comentadas"
+      ],
+      "related": [
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "simulado-cebraspe-informatica",
+        "como-estudar-informatica-para-concurso"
+      ]
+    }
+  },
+  {
+    "id": "redes-de-computadores-para-concursos",
+    "data": {
+      "title": "Redes de Computadores para Concursos: a aula completa para você não errar mais nenhuma questão",
+      "seoTitle": "Redes de Computadores para Concursos: Aula Completa",
+      "description": "Redes de computadores para concursos: tipos de rede, topologias, OSI e TCP/IP, intranet, extranet, HTTP, HTTPS e VPN, com questões comentadas.",
+      "category": "Redes",
+      "date": "2026-09-09T20:52:10.000Z",
+      "updated": "2026-10-05T14:20:00.000Z",
+      "readingTime": "14 min",
+      "image": "./images/Redes-de-Computadores.webp",
+      "imageAlt": "Redes de Computadores para Concursos",
+      "tags": [
+        "Redes de Computadores",
+        "TCP/IP",
+        "Modelo OSI",
+        "Internet",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "regra-3-2-1",
+    "data": {
+      "title": "A regra 3-2-1 de backup: o que o concurseiro precisa saber",
+      "description": "Regra 3-2-1 de backup: entenda o que significam as 3 cópias, 2 mídias e 1 local externo e veja a pegadinha que pode cair na sua prova.",
+      "category": "Segurança",
+      "date": "2026-08-20T16:32:48.000Z",
+      "updated": "2026-12-02T12:01:00.000Z",
+      "readingTime": "5 min",
+      "image": "./images/regra321.webp",
+      "imageAlt": "Regra321 backup",
+      "tags": [
+        "Regra 3-2-1",
+        "Backup",
+        "Segurança da Informação",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "saas-paas-iaas",
+    "data": {
+      "title": "SaaS, PaaS e IaaS: diferenças e como cai em concurso",
+      "description": "SaaS, PaaS e IaaS: entenda a diferença entre os modelos de serviço em nuvem, quem gerencia cada camada e as pegadinhas que cobram na prova.",
+      "category": "Redes",
+      "date": "2026-09-24T03:17:25.000Z",
+      "updated": "2026-10-10T13:45:00.000Z",
+      "readingTime": "8 min",
+      "image": "./images/saas-paas-e-iaas.webp",
+      "imageAlt": "SaaS, PaaS e IaaS",
+      "tags": [
+        "SaaS",
+        "PaaS",
+        "IaaS",
+        "Computação em Nuvem",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "seguranca-da-informacao-para-concursos",
+    "data": {
+      "title": "Segurança da Informação para Concursos: Guia Completo",
+      "seoTitle": "Segurança da Informação para Concursos | Guia Completo",
+      "description": "Segurança da informação para concursos: aprenda a tríade CID, malwares, phishing, criptografia, firewall, backup e as pegadinhas mais cobradas.",
+      "category": "Segurança",
+      "date": "2026-12-23T21:00:00.000Z",
+      "updated": "2026-12-23T22:09:00.000Z",
+      "readingTime": "16 min",
+      "image": "./images/seguranca-da-informacao-destaque-v2.webp",
+      "imageAlt": "Pessoa estudando segurança digital em um notebook com escudo neon violeta e ciano",
+      "tags": [
+        "Segurança da Informação",
+        "Malware",
+        "Criptografia",
+        "Backup",
+        "Firewall",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-arquivos",
+    "data": {
+      "title": "Simulado Arquivos",
+      "description": "Simulado de organização de arquivos com 40 questões comentadas no estilo das bancas. Revise backup, pastas e compactação para o concurso.",
+      "category": "Arquivos",
+      "date": "2026-08-23T16:00:32.000Z",
+      "updated": "2026-10-26T23:36:00.000Z",
+      "readingTime": "15 min",
+      "image": "./images/arquivos.webp",
+      "imageAlt": "Arquivos",
+      "tags": [
+        "Simulado",
+        "Arquivos e Pastas",
+        "Backup",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-cebraspe-informatica",
+    "data": {
+      "title": "Simulado de Informática Cebraspe Nível Superior: 50 Questões",
+      "description": "Simulado de Informática Cebraspe para nível superior: 50 questões de múltipla escolha, com acerto ou erro e comentário na hora, no estilo Polícia Civil.",
+      "category": "Dicas",
+      "date": "2026-10-14T13:00:00.000Z",
+      "updated": "2026-11-06T10:11:00.000Z",
+      "readingTime": "35 min",
+      "tags": [
+        "Simulado",
+        "Cebraspe",
+        "Nível Superior",
+        "Polícia Civil",
+        "Múltipla Escolha",
+        "Noções de Informática"
+      ],
+      "image": "./images/simulado-cebraspe-informatica.webp",
+      "imageAlt": "Mesa de concurseiro ao amanhecer, com folha de respostas marcada, lápis, notebook e xícara de café",
+      "related": [
+        "concurso-policia-civil-cebraspe-informatica",
+        "cebraspe-como-funciona-a-banca-e-o-que-ela-cobra-em-informatica",
+        "simulado-vespera-concurso",
+        "simulado-seguranca-da-informacao",
+        "simulado-redes"
+      ]
+    }
+  },
+  {
+    "id": "simulado-hardware",
+    "data": {
+      "title": "Simulado Hardware",
+      "description": "Simulado de hardware com 40 questões comentadas no estilo das principais bancas. Revise memória, processador e armazenamento para o concurso.",
+      "category": "Hardware",
+      "date": "2026-09-25T23:08:33.000Z",
+      "updated": "2026-09-25T20:08:35.000Z",
+      "readingTime": "18 min",
+      "image": "./images/hardware-1.webp",
+      "imageAlt": "Hardware",
+      "tags": [
+        "Simulado",
+        "Hardware",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-office",
+    "data": {
+      "title": "Simulado Office",
+      "description": "Simulado de Office com 40 questões comentadas no estilo das bancas sobre Word, Excel e PowerPoint. Teste seu preparo para o concurso.",
+      "category": "Office",
+      "date": "2026-08-23T15:55:50.000Z",
+      "updated": "2026-10-26T23:36:00.000Z",
+      "readingTime": "15 min",
+      "image": "./images/office.webp",
+      "imageAlt": "office",
+      "tags": [
+        "Simulado",
+        "Microsoft Office",
+        "Word",
+        "Excel",
+        "PowerPoint"
+      ]
+    }
+  },
+  {
+    "id": "simulado-redes",
+    "data": {
+      "title": "Simulado de Redes de Computadores",
+      "description": "Simulado de redes de computadores com 40 questões comentadas no estilo das principais bancas. Teste seus conhecimentos agora.",
+      "category": "Redes",
+      "date": "2026-08-23T16:03:03.000Z",
+      "updated": "2026-10-26T23:36:00.000Z",
+      "readingTime": "16 min",
+      "image": "./images/redes-1.webp",
+      "imageAlt": "Redes de Computadores",
+      "tags": [
+        "Simulado",
+        "Redes de Computadores",
+        "Internet",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-seguranca-da-informacao",
+    "data": {
+      "title": "Simulado Segurança da Informação",
+      "description": "Simulado de segurança da informação com 40 questões comentadas no estilo das bancas. Revise vírus, backup e criptografia para o concurso.",
+      "category": "Segurança",
+      "date": "2026-09-25T23:08:54.000Z",
+      "updated": "2026-10-26T23:36:00.000Z",
+      "readingTime": "16 min",
+      "image": "./images/seguranca.webp",
+      "imageAlt": "segurança da informação",
+      "tags": [
+        "Simulado",
+        "Segurança da Informação",
+        "Malware",
+        "Criptografia",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-sistemas",
+    "data": {
+      "title": "Simulado Sistemas Operacionais",
+      "description": "Simulado de sistemas operacionais com 40 questões comentadas no estilo das principais bancas. Treine agora e prepare-se para o concurso.",
+      "category": "Sistemas",
+      "date": "2026-09-25T23:11:01.000Z",
+      "updated": "2026-10-26T23:36:00.000Z",
+      "readingTime": "14 min",
+      "image": "./images/sistemas.webp",
+      "imageAlt": "Sistemas Operacionais",
+      "tags": [
+        "Simulado",
+        "Sistemas Operacionais",
+        "Windows",
+        "Linux",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "simulado-vespera-concurso",
+    "data": {
+      "title": "Simulado de Véspera de Concurso: 40 Questões de Informática",
+      "description": "Simulado de véspera de Informática com 40 questões estilo Cebraspe, gabarito comentado na hora em que você marca a resposta e nota de desempenho por módulo.",
+      "category": "Concursos",
+      "date": "2026-10-09T23:30:00.000Z",
+      "updated": "2026-11-06T10:10:00.000Z",
+      "readingTime": "30 min",
+      "tags": [
+        "Simulado",
+        "Véspera de Prova",
+        "Cebraspe",
+        "Noções de Informática"
+      ],
+      "image": "./images/simulado-vespera-concurso.webp",
+      "imageAlt": "Concurseiro estudando à noite, na véspera da prova, com notebook mostrando o gabarito de uma questão, cartão-resposta, relógio e livros sobre a mesa",
+      "related": [
+        "informatica-cebraspe-pm-ma-2026",
+        "simulado-sistemas",
+        "simulado-office",
+        "simulado-redes",
+        "simulado-seguranca-da-informacao"
+      ]
+    }
+  },
+  {
+    "id": "sistema-windows-7-10-11-para-concursos",
+    "data": {
+      "title": "Sistema Operacional Windows para Concursos: Diferenças entre as Versões 7, 10 e 11",
+      "seoTitle": "Windows 7, 10 e 11 para Concursos: Diferenças e Pegadinhas",
+      "description": "Sistema Operacional Windows para concursos: datas de suporte, mudanças visuais, recursos, requisitos e pegadinhas que mais caem em provas.",
+      "category": "Sistemas",
+      "date": "2026-08-10T14:29:45.000Z",
+      "updated": "2026-10-26T23:48:00.000Z",
+      "readingTime": "12 min",
+      "image": "./images/win-7-e-win-10.webp",
+      "imageAlt": "sistema windows",
+      "tags": [
+        "Windows",
+        "Windows 10",
+        "Windows 11",
+        "Sistemas Operacionais",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "sistemas-de-arquivos",
+    "data": {
+      "title": "NTFS, FAT32 e exFAT: Sistemas de Arquivos para Concursos",
+      "description": "Sistemas de arquivos para concursos: diferenças entre NTFS, FAT32, exFAT e ext4, limite de 4 GB, formatação e as pegadinhas que as bancas cobram.",
+      "category": "Arquivos",
+      "date": "2026-10-13T12:30:00.000Z",
+      "readingTime": "9 min",
+      "tags": [
+        "Sistemas de Arquivos",
+        "NTFS",
+        "FAT32",
+        "exFAT",
+        "ext4",
+        "Windows"
+      ],
+      "image": "./images/sistemas-de-arquivos.webp",
+      "imageAlt": "Pendrive e SSD externo sobre uma mesa de madeira ao lado de um notebook e de um caderno de anotações de estudo",
+      "related": [
+        "informatica-concursos-gerenciamento-arquivos-pastas",
+        "tipos-de-arquivo",
+        "simulado-arquivos"
+      ]
+    }
+  },
+  {
+    "id": "tipos-de-arquivo",
+    "data": {
+      "title": "Tipos de Arquivo e Extensões: o que Cai em Concursos",
+      "description": "Organização e gerenciamento de arquivos e pastas para concursos: hierarquia, caminhos e pegadinhas de banca explicadas na prática.",
+      "category": "Arquivos",
+      "date": "2026-08-29T16:23:18.000Z",
+      "updated": "2026-09-21T19:27:56.000Z",
+      "readingTime": "8 min",
+      "image": "./images/tipos-de-arquivos.webp",
+      "imageAlt": "tipos de arquivos",
+      "tags": [
+        "Tipos de Arquivo",
+        "Extensões de Arquivo",
+        "Arquivos e Pastas",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "tipos-redes-computadores-concursos",
+    "data": {
+      "title": "Tipos de Redes de Computadores para Concursos",
+      "description": "Tipos de redes de computadores para concursos! Entenda as diferenças entre PAN, LAN, MAN e WAN e fuja das pegadinhas mais comuns em provas.",
+      "category": "Redes",
+      "date": "2026-08-11T21:08:10.000Z",
+      "updated": "2026-08-12T11:22:37.000Z",
+      "readingTime": "5 min",
+      "image": "./images/Tipos-de-Redes-1.webp",
+      "imageAlt": "Tipos de redes",
+      "tags": [
+        "Redes de Computadores",
+        "LAN",
+        "WAN",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "topologias-de-rede-concursos",
+    "data": {
+      "title": "Topologias de Rede para Concursos: Guia Completo e Direto",
+      "description": "Aprenda as topologias de rede para concursos! Entenda Estrela, Barramento, Anel e Malha de forma didática e fuja das pegadinhas de prova.",
+      "category": "Redes",
+      "date": "2026-08-12T14:43:41.000Z",
+      "updated": "2026-08-12T11:47:12.000Z",
+      "readingTime": "6 min",
+      "image": "./images/Topologia-de-Redes-1.webp",
+      "imageAlt": "Topologia de Redes",
+      "tags": [
+        "Topologias de Rede",
+        "Redes de Computadores",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "windows-10-para-concursos",
+    "data": {
+      "title": "Windows 10: Guia Completo para Concursos Públicos",
+      "description": "Guia completo de Windows 10 para concursos: Menu Iniciar, Central de Ações, Configurações x Painel de Controle, suporte e pegadinhas.",
+      "category": "Sistemas",
+      "date": "2026-09-28T03:32:34.000Z",
+      "updated": "2026-09-28T00:49:17.000Z",
+      "readingTime": "15 min",
+      "image": "./images/Windows-10.webp",
+      "imageAlt": "Windows 10",
+      "tags": [
+        "Windows 10",
+        "Windows",
+        "Sistemas Operacionais",
+        "Noções de Informática"
+      ]
+    }
+  },
+  {
+    "id": "windows-vs-linux-para-concursos",
+    "data": {
+      "title": "Windows vs Linux para Concursos: Diferenças que a Banca Cobra",
+      "seoTitle": "Windows vs Linux para Concursos: Diferenças Cobradas",
+      "description": "Compare Windows e Linux para concursos: arquitetura, comandos, atalhos, Office e tabela comparativa completa. Questões comentadas para fixar.",
+      "category": "Sistemas",
+      "date": "2026-07-29T19:20:32.000Z",
+      "updated": "2026-09-26T20:23:41.000Z",
+      "readingTime": "20 min",
+      "image": "./images/windows-x-linux.webp",
+      "imageAlt": "Windows vs Linux para Concursos",
+      "tags": [
+        "Windows",
+        "Linux",
+        "Sistemas Operacionais",
+        "Noções de Informática"
+      ]
+    }
+  }
+]

@@ -47,9 +47,7 @@ const contextualTopics = new Map([
 ]);
 const topic = contextualTopics.get(slug);
 const sampleQuiz = !!topic && topic.key !== 'nocoes-de-informatica' && !!quiz && !quiz.inline;
-const bankHref = topic
-  ? `/questoes/?assunto=${topic.key}#degustacao`
-  : `/questoes/?materia=${encodeURIComponent(category)}#degustacao`;
+const bankHref = 'https://www.geradordequestoes.site/';
 const inlineQuizSections = quiz?.inline
   ? (await Astro.slots.render('default')).split(/<!--quiz:([^>]+)-->/g)
   : undefined;
@@ -216,7 +214,7 @@ const breadcrumbSchema = {
           </div>
         )}
 
-        {slug !== 'concurso-inss-2027' && <QuestionsBanner href={bankHref} subject={topic?.label} label={topic ? `Continuar treino de ${topic.label}` : undefined} />}
+        {slug !== 'concurso-inss-2027' && <QuestionsBanner href={bankHref} subject={topic?.label} label="Gerador de questões" />}
 
         <AuthorBio />
 

@@ -1,0 +1,131 @@
+---
+import '../../styles/global.css';
+import { Font } from 'astro:assets';
+
+const authUrl = import.meta.env.PUBLIC_SUPABASE_URL;
+const authKey = import.meta.env.PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+const configured = typeof authUrl === 'string' && typeof authKey === 'string' && authKey.startsWith('sb_publishable_');
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Área do aluno · Informática para Concurso</title>
+    <Font cssVariable="--f-inter" preload />
+    <Font cssVariable="--f-archivo" />
+  </head>
+  <body>
+    <main class="student" data-student data-auth-url={configured ? authUrl : undefined} data-auth-key={configured ? authKey : undefined}
+      data-registration={import.meta.env.PUBLIC_STUDENT_REGISTRATION_ENABLED === 'true' ? 'true' : undefined}>
+      <header class="student-nav">
+        <a href="https://informaticaparaconcurso.com.br/">← Voltar ao site</a>
+        <button class="secondary" type="button" data-logout hidden>Sair</button>
+      </header>
+      <h1>Banco de Questões Cebraspe</h1>
+      {!configured && <p class="notice">A área do aluno está em preparação. O treino grátis já está disponível.</p>}
+      <p class="notice" data-status role="status" aria-live="polite"></p>
+      <button class="secondary" type="button" data-check-access hidden>Atualizar acesso</button>
+
+      <section class="card login" data-login hidden aria-labelledby="login-title">
+        <h2 id="login-title">Entre na sua conta</h2>
+        <p>Enviaremos um link de acesso ao e-mail cadastrado.</p>
+        <form data-login-form>
+          <label for="email">Seu e-mail</label>
+          <input type="email" id="email" name="email" autocomplete="email" required maxlength="254" />
+          <button type="submit">Enviar link de acesso</button>
+        </form>
+      </section>
+
+      <div class="workspace" data-workspace hidden>
+        <aside class="card progress" aria-labelledby="progress-title">
+          <h2 id="progress-title">Seu progresso</h2>
+          <dl>
+            <div><dt>Respondidas</dt><dd data-answered>0</dd></div>
+            <div><dt>Acertos</dt><dd data-correct>0</dd></div>
+            <div><dt>Erros para revisar</dt><dd data-errors>0</dd></div>
+          </dl>
+          <p class="muted" data-total></p>
+        </aside>
+        <section class="card trainer" aria-labelledby="trainer-title">
+          <h2 id="trainer-title">Pratique por matéria</h2>
+          <label for="student-module">Matéria</label>
+          <select id="student-module">
+            <option value="">Todas</option>
+            <option value="sistemas">Sistemas Operacionais</option>
+            <option value="documentos">Edição de Documentos</option>
+            <option value="redes">Redes de Computadores</option>
+            <option value="informacoes">Organização e Gerenciamento de Informações</option>
+            <option value="seguranca">Segurança da Informação</option>
+          </select>
+          <div class="actions">
+            <button type="button" data-train>Treinar</button>
+            <button class="secondary" type="button" data-review>Revisar erros</button>
+          </div>
+          <p class="muted" data-mode></p>
+          <form data-question hidden>
+            <p class="source" data-source></p>
+            <fieldset>
+              <legend data-prompt tabindex="-1"></legend>
+              <div data-choices></div>
+            </fieldset>
+            <button type="submit" data-submit>Conferir resposta</button>
+            <div class="feedback" data-feedback hidden role="status" aria-live="polite">
+              <strong data-verdict></strong>
+              <p data-explanation></p>
+            </div>
+            <button type="button" data-next hidden>Próxima questão</button>
+          </form>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
+
+<script>
+  import { createClient } from '@supabase/supabase-js';
+  import { initStudentArea } from '../../scripts/student-bank';
+
+  const root = document.querySelector<HTMLElement>('[data-student]');
+  if (root?.dataset.authUrl && root.dataset.authKey) {
+    const client = createClient(root.dataset.authUrl, root.dataset.authKey, { auth: { flowType: 'pkce' } });
+    initStudentArea(root, client);
+  }
+</script>
+
+<style>
+  :global(body) { background: #0e192d; color: #edf2fc; }
+  .student { width: min(1120px, calc(100% - 32px)); margin: clamp(24px, 6vw, 64px) auto; font-family: var(--f-inter), system-ui, sans-serif; }
+  .student-nav, .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+  .student-nav { justify-content: space-between; min-height: 44px; }
+  a { color: #b8d9ff; }
+  h1, h2 { font-family: var(--f-archivo), system-ui, sans-serif; line-height: 1.15; }
+  h1 { font-size: clamp(2rem, 6vw, 3.5rem); margin-block: 24px 32px; }
+  h2 { font-size: 1.3rem; margin: 0 0 16px; }
+  .notice { color: #d5e3f8; padding: 10px 16px; border-left: 3px solid #ffda44; }
+  .notice:empty, [hidden] { display: none !important; }
+  .workspace { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.25fr); align-items: start; gap: 22px; }
+  .card { border-radius: 12px; padding: clamp(18px, 4vw, 32px); background: #172641; border: 1px solid #314561; }
+  .login { max-width: 540px; }
+  .progress dl { margin: 0; }
+  .progress dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 10px; border-bottom: 1px solid #314561; }
+  .progress dd { margin: 0; font-weight: 700; color: #ffda44; }
+  .muted, .source { color: #bacbe4; font-size: .88rem; }
+  label { display: block; margin-block: 12px 6px; }
+  input[type="email"], select { display: block; box-sizing: border-box; width: 100%; border-radius: 6px; margin-bottom: 14px; padding: 9px 10px; min-height: 44px; color: #172641; background: #fff; font: inherit; }
+  button { min-height: 44px; color: #0e192d; background: #ffda44; border: 1px solid #ffda44; border-radius: 6px; padding: 8px 14px; font: inherit; font-weight: 700; cursor: pointer; }
+  .secondary { color: #edf2fc; background: transparent; border-color: #859bba; }
+  button:disabled { opacity: .6; cursor: default; }
+  :focus-visible { outline: 2px solid #ffda44; outline-offset: 4px; }
+  fieldset { padding: 0; margin: 0 0 18px; border: 0; min-width: 0; }
+  legend { padding: 0; line-height: 1.6; font-weight: 650; }
+  [data-question] { margin-top: 20px; padding-top: 12px; border-top: 1px solid #314561; }
+  .trainer :global(.choice) { display: flex; align-items: baseline; gap: 10px; padding: 11px 12px; border: 1px solid #465c7b; border-radius: 6px; cursor: pointer; }
+  .trainer :global(.choice input) { accent-color: #ffda44; }
+  .trainer :global(.choice.is-correct) { border-color: #76d6b1; }
+  .feedback { border-left: 3px solid #ffda44; padding: 6px 14px; margin: 12px 0; line-height: 1.65; }
+  .feedback p { margin-block: 6px; }
+  @media (max-width: 740px) { .workspace { grid-template-columns: 1fr; } }
+</style>

@@ -9,6 +9,36 @@
       "source": "/apostila/",
       "destination": "/apostilacebraspe",
       "permanent": true
+    },
+    {
+      "source": "/questoes",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
+    },
+    {
+      "source": "/questoes/",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
+    },
+    {
+      "source": "/questoes/treinar",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
+    },
+    {
+      "source": "/questoes/treinar/",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
+    },
+    {
+      "source": "/questoes/aluno",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
+    },
+    {
+      "source": "/questoes/aluno/",
+      "destination": "https://www.geradordequestoes.site/",
+      "permanent": false
     }
   ]
 }

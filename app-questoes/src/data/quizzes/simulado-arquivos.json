@@ -1,0 +1,522 @@
+{
+ "questions": [
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Windows, qual é a função do Explorador de Arquivos?",
+   "options": [
+    "Executar programas automaticamente",
+    "Visualizar o uso da CPU",
+    "Gerenciar armazenamento de arquivos e pastas",
+    "Monitorar a rede",
+    "Realizar backups automáticos"
+   ],
+   "answer": "C",
+   "comment": "A alternativa C é correta, pois a ferramenta ‘Gerenciador de Arquivos’ permite que os usuários gerenciem arquivos e pastas. As demais opções não descrevem a função dessa ferramenta."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Qual dos formatos abaixo é o mais adequado para compartilhar um documento mantendo a sua formatação em qualquer dispositivo?",
+   "options": [
+    ".jpg",
+    ".mp4",
+    ".pdf",
+    ".exe",
+    ".mp3"
+   ],
+   "answer": "C",
+   "comment": "O PDF preserva o layout do documento e pode ser aberto em qualquer dispositivo. JPG é imagem, MP4 é vídeo, EXE é executável e MP3 é áudio."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No contexto de organização de informações, o que é um sistema de gerenciamento de arquivos?",
+   "options": [
+    "Um software de edição de textos",
+    "Uma ferramenta para backup automático",
+    "Um programa que organiza arquivos e pastas",
+    "Um software que apenas copia arquivos",
+    "Um aplicativo de redes sociais"
+   ],
+   "answer": "C",
+   "comment": "A opção C está correta, pois um sistema de gerenciamento de arquivos organiza e permite a manipulação de arquivos e pastas. As outras alternativas não refletem a função de um sistema de gerenciamento de arquivos."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Windows 10, é possível agendar a execução de programas usando o Agendador de Tarefas.",
+   "answer": "C",
+   "comment": "O Agendador de Tarefas do Windows permite programar a execução de programas e scripts em horários definidos pelo usuário. Portanto, o item está certo."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "No Explorador de Arquivos do Windows, ao “recortar” (Ctrl+X) um arquivo e depois “colar” (Ctrl+V) em outra pasta, o resultado é:",
+   "options": [
+    "É criada uma cópia do arquivo no destino, mantendo o original no local de origem",
+    "O arquivo é movido da pasta de origem para a pasta de destino, sendo removido do local original",
+    "O arquivo é excluído permanentemente, sem ser enviado à Lixeira",
+    "O arquivo é compactado automaticamente em um .zip",
+    "É criado um atalho (link) para o arquivo original, sem movê-lo"
+   ],
+   "answer": "B",
+   "comment": "Recortar e colar (Ctrl+X + Ctrl+V) move o arquivo, diferente de copiar e colar (Ctrl+C + Ctrl+V), que duplica o arquivo, mantendo o original no lugar."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Qual comando é usado para listar os arquivos em um diretório no Windows?",
+   "options": [
+    "ls",
+    "dir",
+    "list",
+    "files",
+    "show"
+   ],
+   "answer": "B",
+   "comment": "O comando ‘dir’ é o correto para listar arquivos no Windows. As outras opções não são comandos válidos no CMD do Windows."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Explorador de Arquivos do Windows, o painel exibido à esquerda da janela, que mostra a estrutura hierárquica de unidades e pastas, é chamado de:",
+   "options": [
+    "Painel de Visualização",
+    "Painel de Navegação",
+    "Barra de Status",
+    "Barra de Endereços",
+    "Painel de Detalhes"
+   ],
+   "answer": "B",
+   "comment": "O Painel de Navegação lista o Acesso rápido, as unidades e as pastas. A Barra de Endereços mostra o caminho atual, na parte superior."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "O que é um atalho de desktop no Windows?",
+   "options": [
+    "Um arquivo temporário",
+    "Um link para acessar um arquivo ou programa rapidamente",
+    "Um tipo de diretório",
+    "Um software de segurança",
+    "Um registro de conexão"
+   ],
+   "answer": "B",
+   "comment": "Um atalho de desktop é um link que permite acessar rapidamente um arquivo ou programa. As outras opções não se relacionam com a função de um atalho."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Qual a diferença entre arquivos e pastas?",
+   "options": [
+    "Pastas são menores que arquivos",
+    "Arquivos armazenam dados, enquanto pastas organizam arquivos",
+    "Pastas só podem armazenar arquivos de texto",
+    "Pastas são sempre arquivos compactados",
+    "Arquivos são sempre executáveis e pastas não"
+   ],
+   "answer": "B",
+   "comment": "A alternativa B é a correta, pois descreve exatamente a diferença entre arquivos e pastas. As outras alternativas não representam a realidade sobre arquivos e pastas."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual a função de um diretório em um sistema de arquivos?",
+   "options": [
+    "Executar programas diretamente",
+    "Armazenar arquivos temporários",
+    "Organizar arquivos em grupos",
+    "Aumentar a segurança do sistema",
+    "Proteger arquivos do acesso não autorizado"
+   ],
+   "answer": "C",
+   "comment": "Os diretórios servem para organizar arquivos em grupos, facilitando a localização e o gerenciamento. As outras opções não são funções primárias de diretórios."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Qual é a principal vantagem de usar pastas para organizar arquivos em um computador?",
+   "options": [
+    "Aumentar a velocidade do sistema",
+    "Facilitar o acesso e a localização de arquivos",
+    "Reduzir o espaço ocupado",
+    "Impedir a abertura de arquivos duplicados",
+    "Aumentar a segurança do sistema"
+   ],
+   "answer": "B",
+   "comment": "A principal vantagem de usar pastas é a organização, facilitando o acesso e a localização de arquivos. As outras opções não estão diretamente relacionadas à função das pastas."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "No Prompt de Comando do Windows, o comando utilizado para procurar uma sequência de texto dentro de arquivos é:",
+   "options": [
+    "dir",
+    "search",
+    "explorer",
+    "find",
+    "cmd"
+   ],
+   "answer": "D",
+   "comment": "O comando find procura texto em arquivos. O dir lista arquivos e pastas, e o explorer abre o Explorador de Arquivos."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Um arquivo de texto simples, sem formatação, geralmente possui a extensão:",
+   "options": [
+    ".txt",
+    ".exe",
+    ".mp3",
+    ".jpg",
+    ".zip"
+   ],
+   "answer": "A",
+   "comment": "O .txt guarda apenas caracteres, sem formatação. Programas como o Bloco de Notas criam e editam esse tipo de arquivo."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Qual comando é utilizado no Windows para abrir o Explorador de Arquivos?",
+   "options": [
+    "dir",
+    "explorer",
+    "ls",
+    "cd",
+    "run"
+   ],
+   "answer": "B",
+   "comment": "O comando explorer abre o Explorador de Arquivos do Windows. Os demais são comandos de terminal ou não abrem o explorador."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Em um sistema operacional, as pastas são utilizadas para:",
+   "options": [
+    "Organizar arquivos de forma hierárquica.",
+    "Armazenar apenas programas executáveis.",
+    "Impedir o acesso a arquivos pessoais.",
+    "Reduzir o tempo de abertura dos arquivos.",
+    "Realizar cópias de segurança."
+   ],
+   "answer": "A",
+   "comment": "As pastas são fundamentais para a organização de arquivos, permitindo uma estrutura clara e hierárquica. As outras alternativas estão incorretas, pois, embora algumas possam envolver a gestão de arquivos, não refletem a função primária das pastas."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "O comando df é usado no Windows para verificar o espaço utilizado e o disponível em discos e sistemas de arquivos.",
+   "answer": "E",
+   "comment": "O df é um comando de sistemas Linux e Unix. No Windows, o espaço livre das unidades aparece no Explorador de Arquivos."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Qual dos seguintes comandos é utilizado para abrir um terminal de comandos em sistemas Windows?",
+   "options": [
+    "cmd",
+    "prompt",
+    "command",
+    "execute",
+    "run"
+   ],
+   "answer": "A",
+   "comment": "O comando ‘cmd’ é utilizado para abrir o terminal de comandos no Windows. As outras opções não são comandos válidos desse sistema."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No sistema operacional Linux, qual comando é utilizado para listar arquivos e pastas no diretório atual?",
+   "options": [
+    "dir",
+    "ls",
+    "list",
+    "show",
+    "view"
+   ],
+   "answer": "B",
+   "comment": "A opção B é correta, pois ‘ls’ é o comando que lista arquivos e diretórios em Linux. As outras opções são incorretas ou de outros sistemas operacionais."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Em um sistema de arquivos, o que caracteriza um diretório?",
+   "options": [
+    "Armazena apenas arquivos executáveis",
+    "Contém referências a outros arquivos e diretórios",
+    "É sempre oculto para o usuário",
+    "Não pode ser nomeado pelo usuário",
+    "Não pode conter subdiretórios"
+   ],
+   "answer": "B",
+   "comment": "Um diretório serve para organizar arquivos e pode conter referências a outros arquivos e outros diretórios. As outras opções estão erradas, pois um diretório pode ser visível e personalizável."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "Qual a função da extensão de um arquivo, como .txt ou .jpg?",
+   "options": [
+    "Especificar o tamanho do arquivo",
+    "Indicar a codificação do arquivo",
+    "Definir o tipo e o formato do arquivo",
+    "Aumentar a segurança do arquivo",
+    "Alterar a localização do arquivo"
+   ],
+   "answer": "C",
+   "comment": "A opção C está correta porque a extensão de um arquivo especifica seu tipo e formato, facilitando sua identificação pelo sistema operacional. As demais respostas não correspondem à função real das extensões."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "No Windows, a extensão de arquivo “.exe” identifica tipicamente:",
+   "options": [
+    "Um arquivo executável, capaz de iniciar um programa",
+    "Um arquivo de texto simples",
+    "Um arquivo de imagem comprimida",
+    "Um arquivo de planilha eletrônica",
+    "Um arquivo de áudio"
+   ],
+   "answer": "A",
+   "comment": "A extensão .exe identifica um arquivo executável do Windows: ao ser aberto, ele inicia a execução de um programa."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "O que significa o termo ‘backup’ em informática?",
+   "options": [
+    "Restaurar arquivos",
+    "Proteger arquivos contra vírus",
+    "Criação de cópias de segurança",
+    "Edição de arquivos",
+    "Compilação de programas"
+   ],
+   "answer": "C",
+   "comment": "A opção C é correta, pois ‘backup’ refere-se à criação de cópias de segurança para evitar a perda de dados. As outras opções não descrevem o conceito corretamente."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Ao renomear o arquivo relatorio.txt para relatorio.jpg, o Windows:",
+   "options": [
+    "converte automaticamente o texto em uma imagem",
+    "altera apenas o nome e a extensão, e o conteúdo continua o mesmo, podendo o arquivo deixar de abrir corretamente",
+    "compacta o arquivo no formato ZIP",
+    "move o arquivo para a pasta Imagens",
+    "bloqueia a alteração, porque a extensão não pode ser modificada"
+   ],
+   "answer": "B",
+   "comment": "Mudar a extensão não converte o conteúdo. O arquivo continua sendo o mesmo texto, mas o programa associado à nova extensão pode não conseguir abri-lo."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No Windows, o atalho de teclado que abre o Explorador de Arquivos é:",
+   "options": [
+    "Windows + E",
+    "Windows + L",
+    "Windows + R",
+    "Windows + D",
+    "Ctrl + Esc"
+   ],
+   "answer": "A",
+   "comment": "O Windows + E abre o Explorador de Arquivos. O Windows + L bloqueia a sessão, o Windows + R abre o Executar e o Windows + D mostra a Área de Trabalho."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "No Windows, a tecla de atalho utilizada para renomear o arquivo ou a pasta selecionada é:",
+   "options": [
+    "Ctrl + R",
+    "F2",
+    "Alt + R",
+    "Shift + R",
+    "Ctrl + N"
+   ],
+   "answer": "B",
+   "comment": "A opção B é correta; ao pressionar F2, o Windows permite que o usuário renomeie arquivos selecionados. As outras alternativas não têm essa função."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Explorador de Arquivos do Windows 10, a combinação de teclas que cria uma nova pasta na pasta atual é:",
+   "options": [
+    "Ctrl + Shift + N",
+    "Ctrl + N",
+    "Ctrl + P",
+    "Alt + F4",
+    "Shift + F10"
+   ],
+   "answer": "A",
+   "comment": "O Ctrl + Shift + N cria uma nova pasta. O Ctrl + N abre uma nova janela do Explorador."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "Um arquivo marcado com o atributo Somente leitura no Windows:",
+   "options": [
+    "pode ser aberto e lido, mas não pode ser alterado sem que o atributo seja removido ou sem salvá-lo com outro nome",
+    "não pode ser aberto por nenhum programa",
+    "é excluído automaticamente ao ser aberto",
+    "fica oculto na pasta",
+    "é convertido para o formato PDF"
+   ],
+   "answer": "A",
+   "comment": "O atributo Somente leitura protege o arquivo contra alterações acidentais, mas não impede a leitura."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "mc",
+   "text": "Ao excluir um arquivo do disco rígido local no Windows usando apenas a tecla Delete (sem combinar com Shift), o arquivo é:",
+   "options": [
+    "Apagado permanentemente e de forma imediata, sem possibilidade de recuperação",
+    "Automaticamente enviado para um serviço de armazenamento em nuvem",
+    "Movido para a Lixeira, podendo ser restaurado posteriormente",
+    "Compactado e renomeado automaticamente",
+    "Bloqueado para edição, mas mantido na pasta original"
+   ],
+   "answer": "C",
+   "comment": "Por padrão, excluir um arquivo local com Delete o move para a Lixeira, de onde pode ser restaurado. Usar Shift+Delete é que causa exclusão permanente, pulando a Lixeira."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "Que tipo de arquivo é normalmente utilizado para criar documentos de texto no Microsoft Word?",
+   "options": [
+    ".exe",
+    ".docx",
+    ".jpg",
+    ".mp3",
+    ".html"
+   ],
+   "answer": "B",
+   "comment": "O .docx é o formato padrão dos documentos do Word nas versões mais recentes. O .doc é o formato antigo, usado nas versões anteriores a 2007."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No Prompt de Comando do Windows, o comando utilizado para criar uma nova pasta é:",
+   "options": [
+    "mkdir",
+    "newdir",
+    "create",
+    "makedir",
+    "folder"
+   ],
+   "answer": "A",
+   "comment": "O mkdir (ou md) cria uma pasta. No Linux, o comando tem o mesmo nome."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "No Windows, o nome de um arquivo ou de uma pasta não pode conter caracteres como \\ / : * ? \" < > |.",
+   "answer": "C",
+   "comment": "Esses caracteres têm funções especiais no sistema e são proibidos em nomes de arquivos e pastas."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "No Explorador de Arquivos do Windows, o atalho Ctrl + A tem a função de:",
+   "options": [
+    "abrir o arquivo selecionado",
+    "selecionar todos os itens da pasta atual",
+    "adicionar um novo arquivo",
+    "ampliar a janela",
+    "copiar o item selecionado"
+   ],
+   "answer": "B",
+   "comment": "O Ctrl + A seleciona todos os itens da pasta ou todo o texto de um documento. O Ctrl + C copia."
+  },
+  {
+   "banca": "Estilo FCC",
+   "type": "mc",
+   "text": "Para excluir um arquivo permanentemente no Windows, sem enviá-lo para a Lixeira, o usuário deve selecioná-lo e pressionar:",
+   "options": [
+    "Delete",
+    "Ctrl + Z",
+    "Shift + Delete",
+    "Alt + F4",
+    "Ctrl + X"
+   ],
+   "answer": "C",
+   "comment": "O Shift + Delete exclui sem passar pela Lixeira, e o Windows pede confirmação. Apenas Delete envia o arquivo para a Lixeira."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Os arquivos excluídos de um pendrive não são enviados para a Lixeira do Windows, sendo removidos definitivamente.",
+   "answer": "C",
+   "comment": "A Lixeira guarda apenas arquivos apagados de discos locais. Em mídias removíveis e unidades de rede, a exclusão é permanente."
+  },
+  {
+   "banca": "Estilo Vunesp",
+   "type": "mc",
+   "text": "Um arquivo com a extensão .zip é, normalmente, um arquivo:",
+   "options": [
+    "de planilha eletrônica",
+    "compactado, que pode conter outros arquivos e pastas",
+    "de imagem sem compressão",
+    "executável do sistema",
+    "de áudio"
+   ],
+   "answer": "B",
+   "comment": "A extensão .zip identifica arquivos compactados, que reúnem e reduzem o tamanho de arquivos e pastas."
+  },
+  {
+   "banca": "Estilo Cesgranrio",
+   "type": "mc",
+   "text": "No Microsoft Excel, a extensão padrão de uma pasta de trabalho (arquivo de planilha) das versões mais recentes é:",
+   "options": [
+    ".docx",
+    ".pptx",
+    ".xlsx",
+    ".txt",
+    ".odt"
+   ],
+   "answer": "C",
+   "comment": "O .docx é do Word, o .pptx do PowerPoint e o .odt do Writer, do LibreOffice."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Em uma mesma pasta do Windows, é possível manter dois arquivos com exatamente o mesmo nome e a mesma extensão.",
+   "answer": "E",
+   "comment": "Dentro de uma mesma pasta, cada arquivo precisa ter um nome único. Ao tentar duplicar, o Windows oferece substituir ou manter os dois com nomes diferentes."
+  },
+  {
+   "banca": "Estilo IADES",
+   "type": "mc",
+   "text": "O endereço C:\\Users\\Maria\\Documentos\\relatorio.docx representa um exemplo de:",
+   "options": [
+    "atalho de teclado",
+    "caminho (path) completo de um arquivo",
+    "extensão de arquivo executável",
+    "endereço de e-mail",
+    "URL de um site"
+   ],
+   "answer": "B",
+   "comment": "O caminho indica a unidade (C:), as pastas percorridas e o nome do arquivo com sua extensão."
+  },
+  {
+   "banca": "Estilo Cebraspe",
+   "type": "ce",
+   "text": "Ao copiar um arquivo para outra unidade de disco, o arquivo original permanece no local de origem.",
+   "answer": "C",
+   "comment": "Copiar cria um duplicado e mantém o original. Já recortar e colar move o arquivo."
+  },
+  {
+   "banca": "Estilo FGV",
+   "type": "mc",
+   "text": "No Windows, ao arrastar um arquivo com o botão esquerdo do mouse de uma pasta para outra pasta no mesmo disco, ocorre, por padrão:",
+   "options": [
+    "a cópia do arquivo",
+    "a movimentação do arquivo",
+    "a criação de um atalho",
+    "a exclusão definitiva do arquivo",
+    "a compactação do arquivo"
+   ],
+   "answer": "B",
+   "comment": "No mesmo disco, arrastar move o arquivo. Entre unidades diferentes, arrastar copia."
+  }
+ ]
+}
